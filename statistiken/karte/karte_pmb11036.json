@@ -76,10 +76,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       }
     },
     {
@@ -96,10 +96,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       },
       "to": {
         "name": "Frankgasse 1",
@@ -128,10 +128,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       }
     },
     {
@@ -148,10 +148,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       },
       "to": {
         "name": "Frankgasse 1",
@@ -251,7 +251,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
+      },
       "to": {
         "name": "Frankgasse 1",
         "ref": "pmb168934",
@@ -273,10 +278,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       },
       "to": {
         "name": "Frankgasse 1",
@@ -299,10 +304,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       },
       "to": {
         "name": "Frankgasse 1",
@@ -376,8 +381,18 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
-      "to": null
+      "from": {
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
+      },
+      "to": {
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
+      }
     },
     {
       "id": "L00727",
@@ -392,7 +407,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
+      },
       "to": {
         "name": "Frankgasse 1",
         "ref": "pmb168934",
@@ -414,10 +434,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
       },
       "to": {
         "name": "Frankgasse 1",
@@ -440,10 +460,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Burgtheater",
+        "ref": "pmb14",
+        "lat": 48.210333,
+        "lon": 16.361139
       },
       "to": {
         "name": "Frankgasse 1",
@@ -466,10 +486,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
       },
       "to": {
         "name": "Frankgasse 1",
@@ -518,10 +538,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
       },
       "to": {
         "name": "Frankgasse 1",
@@ -544,10 +564,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
       },
       "to": {
         "name": "Frankgasse 1",
@@ -596,10 +616,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -647,8 +667,18 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
-      "to": null
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
+      "to": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      }
     },
     {
       "id": "L01511",
@@ -663,7 +693,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -684,7 +719,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -705,7 +745,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -726,7 +771,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -748,10 +798,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -773,7 +823,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -795,10 +850,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -821,10 +876,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -847,12 +902,17 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
       },
-      "to": null
+      "to": {
+        "name": "Edmund-Weiß-Gasse 7",
+        "ref": "pmb168940",
+        "lat": 48.2304,
+        "lon": 16.33472
+      }
     },
     {
       "id": "L01730",
@@ -868,10 +928,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -894,10 +954,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -920,10 +980,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -946,10 +1006,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -972,10 +1032,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -998,16 +1058,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
-        "name": "Seis am Schlern",
-        "ref": "pmb988",
-        "lat": 46.54133,
-        "lon": 11.55868
+        "name": "Villa Heufler",
+        "ref": "pmb467",
+        "lat": 46.54555,
+        "lon": 11.560026
       }
     },
     {
@@ -1024,10 +1084,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -1206,10 +1266,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -1232,10 +1292,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -1258,10 +1318,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Porzellangasse 48",
+        "ref": "pmb199320",
+        "lat": 48.223542,
+        "lon": 16.361714
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -1284,10 +1344,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Franzosenschanze 4",
-        "ref": "pmb234399",
-        "lat": 47.74443,
-        "lon": 13.385272
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
       },
       "to": {
         "name": "Waldhof, Dependance des Südbahnhotels Semmering",
@@ -1310,10 +1370,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Franzosenschanze 4",
+        "ref": "pmb234399",
+        "lat": 47.74443,
+        "lon": 13.385272
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -1336,10 +1396,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Lichtenfelsgasse 7",
-        "ref": "pmb234454",
-        "lat": 48.209934,
-        "lon": 16.356392
+        "name": "Österreich",
+        "ref": "pmb41240",
+        "lat": 47.33333,
+        "lon": 13.33333
       },
       "to": {
         "name": "Sternwartestraße 71",

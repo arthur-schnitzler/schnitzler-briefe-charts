@@ -4,7 +4,7 @@
     {
       "id": "pmb14",
       "name": "Burgtheater",
-      "count": 2
+      "count": 9
     },
     {
       "id": "pmb167789",
@@ -14,7 +14,7 @@
     {
       "id": "pmb168",
       "name": "Berlin",
-      "count": 2
+      "count": 1
     },
     {
       "id": "pmb168815",
@@ -24,22 +24,22 @@
     {
       "id": "pmb168934",
       "name": "Frankgasse 1",
-      "count": 18
+      "count": 20
     },
     {
       "id": "pmb168940",
       "name": "Edmund-Weiß-Gasse 7",
-      "count": 22
+      "count": 23
+    },
+    {
+      "id": "pmb199320",
+      "name": "Porzellangasse 48",
+      "count": 7
     },
     {
       "id": "pmb234399",
       "name": "Franzosenschanze 4",
-      "count": 3
-    },
-    {
-      "id": "pmb234454",
-      "name": "Lichtenfelsgasse 7",
-      "count": 1
+      "count": 9
     },
     {
       "id": "pmb252271",
@@ -49,11 +49,21 @@
     {
       "id": "pmb33",
       "name": "St. Gilgen",
-      "count": 10
+      "count": 3
+    },
+    {
+      "id": "pmb41240",
+      "name": "Österreich",
+      "count": 9
     },
     {
       "id": "pmb45258",
       "name": "München",
+      "count": 1
+    },
+    {
+      "id": "pmb467",
+      "name": "Villa Heufler",
       "count": 1
     },
     {
@@ -64,16 +74,11 @@
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 26
+      "count": 11
     },
     {
       "id": "pmb677",
       "name": "Breslau",
-      "count": 1
-    },
-    {
-      "id": "pmb988",
-      "name": "Seis am Schlern",
       "count": 1
     }
   ],
@@ -88,11 +93,18 @@
     },
     {
       "from": "pmb168934",
-      "to": "pmb50",
-      "weight": 3,
+      "to": "pmb14",
+      "weight": 2,
       "titles": [
         "Arthur Schnitzler an Max Burckhard, 14. 1. 1894",
-        "Arthur Schnitzler an Max Burckhard, [Mitte Februar 1894?]",
+        "Arthur Schnitzler an Max Burckhard, [Mitte Februar 1894?]"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb50",
+      "weight": 1,
+      "titles": [
         "Arthur Schnitzler an Max Burckhard, 21. 11. 1894"
       ]
     }
@@ -107,35 +119,84 @@
       ]
     },
     {
-      "from": "pmb168934",
+      "from": "pmb14",
       "to": "pmb168934",
-      "weight": 1,
+      "weight": 5,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, [nach dem 18. 1. 1898]"
+        "Max Burckhard an Arthur Schnitzler, 12. 2. 1894",
+        "Max Burckhard an Arthur Schnitzler, 2. 7. 1894",
+        "Max Burckhard an Arthur Schnitzler, 15. 9. 1895",
+        "Max Burckhard an Arthur Schnitzler, 25. 6. 1896",
+        "Max Burckhard an Arthur Schnitzler, [27.? 12. 1897]"
       ]
     },
     {
-      "from": "pmb168",
+      "from": "pmb168934",
       "to": "pmb168934",
+      "weight": 4,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, [19. 11.? 1897]",
+        "Max Burckhard an Arthur Schnitzler, [nach dem 18. 1. 1898]",
+        "Max Burckhard an Arthur Schnitzler, 5. 2. 1898",
+        "Max Burckhard an Arthur Schnitzler, [5. 12. 1899]"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb168940",
       "weight": 1,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, [16. 1. 1898]"
+        "Max Burckhard an Arthur Schnitzler, 2. 1. 1904"
+      ]
+    },
+    {
+      "from": "pmb199320",
+      "to": "pmb168815",
+      "weight": 1,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, 25. 11. 1910"
+      ]
+    },
+    {
+      "from": "pmb199320",
+      "to": "pmb168940",
+      "weight": 6,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, 26. 1. 1907",
+        "Max Burckhard: Widmungsexemplar Das Theater für Arthur Schnitzler, 27. 12. 1907",
+        "Max Burckhard an Arthur Schnitzler, 31. 12. 1907",
+        "Max Burckhard an Arthur Schnitzler, 20. 11. 1908",
+        "Max Burckhard an Arthur Schnitzler, 8. 4. 1910",
+        "Max Burckhard: Widmungsexemplar Jene Asra,… für Arthur Schnitzler, 23. 4. 1910"
+      ]
+    },
+    {
+      "from": "pmb234399",
+      "to": "pmb168815",
+      "weight": 1,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, 12. 9. 1911"
       ]
     },
     {
       "from": "pmb234399",
       "to": "pmb168940",
-      "weight": 1,
+      "weight": 6,
       "titles": [
+        "Max Burckhard an Arthur Schnitzler, 30. 11. 1905",
+        "Max Burckhard an Arthur Schnitzler, 3. 1. 1907",
+        "Max Burckhard: Widmungsexemplar Quer durch das Leben für Arthur Schnitzler, 14. 11. 1907",
+        "Max Burckhard an Arthur Schnitzler, 23. 11. 1907",
+        "Max Burckhard an Arthur Schnitzler, 7. 6. 1908",
         "Max Burckhard an Arthur Schnitzler, 12. 7. 1909"
       ]
     },
     {
       "from": "pmb234399",
-      "to": "pmb252271",
+      "to": "pmb467",
       "weight": 1,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, 23. 8. 1911"
+        "Max Burckhard an Arthur Schnitzler, 14. 7. 1908"
       ]
     },
     {
@@ -147,26 +208,12 @@
       ]
     },
     {
-      "from": "pmb234454",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Max Burckhard: Widmungsexemplar Scala Santa für Arthur Schnitzler, 8. 11. 1911"
-      ]
-    },
-    {
       "from": "pmb33",
       "to": "pmb168940",
-      "weight": 8,
+      "weight": 2,
       "titles": [
         "Max Burckhard an Arthur Schnitzler, 24. [12. 1904]",
-        "Max Burckhard an Arthur Schnitzler, 30. 11. 1905",
-        "Max Burckhard an Arthur Schnitzler, 3. 1. 1907",
-        "Max Burckhard: Widmungsexemplar Quer durch das Leben für Arthur Schnitzler, 14. 11. 1907",
-        "Max Burckhard an Arthur Schnitzler, 23. 11. 1907",
-        "Max Burckhard an Arthur Schnitzler, 7. 6. 1908",
-        "Max Burckhard an Arthur Schnitzler, 15. 9. 1909",
-        "Max Burckhard an Arthur Schnitzler, 8. 4. 1910"
+        "Max Burckhard an Arthur Schnitzler, 15. 9. 1909"
       ]
     },
     {
@@ -178,11 +225,40 @@
       ]
     },
     {
-      "from": "pmb33",
-      "to": "pmb988",
+      "from": "pmb41240",
+      "to": "pmb168815",
       "weight": 1,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, 14. 7. 1908"
+        "Max Burckhard: Widmungsexemplar Scala Santa für Arthur Schnitzler, 8. 11. 1911"
+      ]
+    },
+    {
+      "from": "pmb41240",
+      "to": "pmb168940",
+      "weight": 6,
+      "titles": [
+        "Max Burckhard: Widmungsexemplar Rat Schrimpf für Arthur Schnitzler, [13. 4. 1905?]",
+        "Max Burckhard: Widmungsexemplar Quer durch Juristerei und Leben für Arthur Schnitzler, [nach dem 10. 6. 1905]",
+        "Max Burckhard: Widmungsexemplar Franz Stelzhamer Charakterbilder für Arthur Schnitzler, 27. 10. 1905",
+        "Max Burckhard: Widmungsexemplar Franz Stelzhamer und die oberösterreichische Dialektdichtung für Arthur Schnitzler, [27. 10. 1905?]",
+        "Max Burckhard: Widmungsexemplar Im Paradiese für Arthur Schnitzler, 2[2?]. 12. 1906",
+        "Max Burckhard an Arthur Schnitzler, [Juni 1907?]"
+      ]
+    },
+    {
+      "from": "pmb41240",
+      "to": "pmb252271",
+      "weight": 1,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, 23. 8. 1911"
+      ]
+    },
+    {
+      "from": "pmb41240",
+      "to": "pmb41240",
+      "weight": 1,
+      "titles": [
+        "Max Burckhard an Arthur Schnitzler, [1905?]"
       ]
     },
     {
@@ -203,43 +279,24 @@
     },
     {
       "from": "pmb50",
-      "to": "pmb168815",
-      "weight": 2,
-      "titles": [
-        "Max Burckhard an Arthur Schnitzler, 25. 11. 1910",
-        "Max Burckhard an Arthur Schnitzler, 12. 9. 1911"
-      ]
-    },
-    {
-      "from": "pmb50",
       "to": "pmb168934",
-      "weight": 11,
+      "weight": 7,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, 12. 2. 1894",
-        "Max Burckhard an Arthur Schnitzler, 2. 7. 1894",
         "Max Burckhard an Arthur Schnitzler, [31. 10. 1894]",
         "Max Burckhard an Arthur Schnitzler, [4. 11. 1894]",
-        "Max Burckhard an Arthur Schnitzler, 15. 9. 1895",
-        "Max Burckhard an Arthur Schnitzler, 25. 6. 1896",
+        "Max Burckhard an Arthur Schnitzler, [22. 11. 1894]",
         "Max Burckhard an Arthur Schnitzler, [18. 1. 1897]",
-        "Max Burckhard an Arthur Schnitzler, [19. 11.? 1897]",
-        "Max Burckhard an Arthur Schnitzler, [27.? 12. 1897]",
-        "Max Burckhard an Arthur Schnitzler, 5. 2. 1898",
-        "Max Burckhard an Arthur Schnitzler, [5. 12. 1899]"
+        "Max Burckhard an Arthur Schnitzler, [23. 6. 1897]",
+        "Max Burckhard: Widmungsexemplar Simon Thums für Arthur Schnitzler, [2. 10. 1897?]",
+        "Max Burckhard an Arthur Schnitzler, [16. 1. 1898]"
       ]
     },
     {
       "from": "pmb50",
       "to": "pmb168940",
-      "weight": 7,
+      "weight": 1,
       "titles": [
-        "Max Burckhard an Arthur Schnitzler, 2. 1. 1904",
-        "Max Burckhard an Arthur Schnitzler, 26. 1. 1907",
-        "Max Burckhard: Widmungsexemplar Das Theater für Arthur Schnitzler, 27. 12. 1907",
-        "Max Burckhard an Arthur Schnitzler, 31. 12. 1907",
-        "Max Burckhard an Arthur Schnitzler, 20. 11. 1908",
-        "Max Burckhard an Arthur Schnitzler, 14. 10. 1909",
-        "Max Burckhard: Widmungsexemplar Jene Asra,… für Arthur Schnitzler, 23. 4. 1910"
+        "Max Burckhard an Arthur Schnitzler, 14. 10. 1909"
       ]
     },
     {

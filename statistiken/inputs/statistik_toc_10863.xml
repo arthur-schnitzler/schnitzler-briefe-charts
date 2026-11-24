@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-11-20Z</date>
+            <date>2026-11-24Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_10863.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -10962,7 +10962,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1897-12-30" n="01">30. 12. 1897</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1897-12-30">30. 12. 1897</date>
@@ -11000,7 +11000,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-01-04" n="01">4. 1. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -11023,7 +11023,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="karte" ana="briefkarte"/>
-               <measure unit="zeichenanzahl" quantity="192"/>
+               <measure unit="zeichenanzahl" quantity="191"/>
             </item>
             <item corresp="L00759">
                <title level="a">Arthur Schnitzler an Richard Beer-Hofmann, 7. 1. 1898</title>
@@ -11031,7 +11031,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-01-07" n="01">7. 1. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-01-07">7. 1. 1898</date>
@@ -11065,13 +11065,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-01-07" n="02">[7.?] 1. 1898</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-01-07" notAfter="1898-01-09">[7. 1. 1898
                   – 11. 1. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11169,9 +11169,11 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date notBefore="1898-02-01" notAfter="1898-02-28" n="01">[Februar 1898]</date>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11196,12 +11198,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-02-04" n="01">4. 2. 1898</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-02-04" notAfter="1898-02-08">[4. 2. 1898
                   – 8. 2. 1898?]</date>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11226,7 +11229,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-02-07" n="01">7. 2. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-02-07">7. 2. 1898</date>
@@ -11239,7 +11242,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-02-07">7. 2. 1898</date>
-                     <placeName ref="#pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
+                     <placeName ref="#pmb190427" evidence="internal">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11264,18 +11267,18 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-02-23" n="01">23. 2. 1898</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-02-23" notAfter="1898-02-25">[23. 2. 1898
                   – 27. 2. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
                      <ref subtype="previous_letter" type="withinCollection" target="L00775">Schnitzler an Beer-Hofmann, 7. 2. 1898</ref>
-                     <ref subtype="next_letter" type="withinCollection" target="L00777">Schnitzler an Beer-Hofmann, 25. 2. 1898</ref>
+                     <ref subtype="next_letter" type="withinCollection" target="L00777">Schnitzler an Beer-Hofmann, 2[4?]. 2. 1898</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
                           source="correspondence_10863"
@@ -11283,19 +11286,19 @@
                      <ref subtype="next_letter"
                           type="withinCorrespondence"
                           source="correspondence_10863"
-                          target="L00777">Schnitzler an Beer-Hofmann, 25. 2. 1898</ref>
+                          target="L00777">Schnitzler an Beer-Hofmann, 2[4?]. 2. 1898</ref>
                   </correspContext>
                </correspDesc>
                <objectType corresp="brief"/>
                <measure unit="zeichenanzahl" quantity="325"/>
             </item>
             <item corresp="L00777">
-               <title level="a">Arthur Schnitzler an Richard Beer-Hofmann, 25. 2. 1898</title>
+               <title level="a">Arthur Schnitzler an Richard Beer-Hofmann, 2[4?]. 2. 1898</title>
                <correspDesc>
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date when="1898-02-25" n="01">25. 2. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <date when="1898-02-24" n="01">2[4?]. 2. 1898</date>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-02-25">25. 2. 1898</date>
@@ -11330,7 +11333,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-02-26" n="01">26. 2. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-02-26">26. 2. 1898</date>
@@ -11347,12 +11350,12 @@
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
-                     <ref subtype="previous_letter" type="withinCollection" target="L00777">Schnitzler an Beer-Hofmann, 25. 2. 1898</ref>
+                     <ref subtype="previous_letter" type="withinCollection" target="L00777">Schnitzler an Beer-Hofmann, 2[4?]. 2. 1898</ref>
                      <ref subtype="next_letter" type="withinCollection" target="L02839">Goldmann an Schnitzler, 28. 2. [1898]</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
                           source="correspondence_10863"
-                          target="L00777">Schnitzler an Beer-Hofmann, 25. 2. 1898</ref>
+                          target="L00777">Schnitzler an Beer-Hofmann, 2[4?]. 2. 1898</ref>
                      <ref subtype="next_letter"
                           type="withinCorrespondence"
                           source="correspondence_10863"
@@ -11482,7 +11485,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-04-01" n="01">1. 4. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-04-01">1. 4. 1898</date>
@@ -11634,7 +11637,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-06-02" n="01">2. 6. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-06-02">2. 6. 1898</date>
@@ -11678,7 +11681,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-06-03" notAfter="1898-06-07">[3. 6. 1898
                   – 7. 6. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11703,7 +11706,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-06-04" n="01">4. 6. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-06-04">4. 6. 1898</date>
@@ -11783,7 +11786,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-06-16" notAfter="1898-06-20">[16. 6. 1898
                   – 20. 6. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11808,7 +11811,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-06-17" n="01">17. 6. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -11845,7 +11848,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-06-19" notAfter="1898-06-23">[19. 6. 1898
                   – 23. 6. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11870,7 +11873,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-06-28" n="01">28. 6. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-06-28">28. 6. 1898</date>
@@ -11944,7 +11947,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-07-04">4. 7. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -11969,7 +11972,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-07-06" n="01">6. 7. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-07-06">6. 7. 1898</date>
@@ -12007,7 +12010,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-07-10" n="01">10. 7. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-07-10">10. 7. 1898</date>
@@ -12051,7 +12054,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-07-13" notAfter="1898-07-17">[13. 7. 1898
                   – 17. 7. 1898?]</date>
-                     <placeName ref="#pmb860">Graz</placeName>
+                     <placeName ref="#pmb34018" evidence="conjecture">Hotel Elefant [Graz]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12076,7 +12079,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-07-15" n="01">15. 7. 1898</date>
-                     <placeName ref="#pmb34018">Hotel Elefant [Graz]</placeName>
+                     <placeName ref="#pmb34018" evidence="external">Hotel Elefant [Graz]</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-07-15">15. 7. 1898</date>
@@ -12523,7 +12526,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1898-12-16" n="01">16. 12. 1898</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1898-12-16">16. 12. [1898]</date>
@@ -12561,12 +12564,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-12-19" n="01">19. 12. 1898</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-12-19" notAfter="1898-12-21">[19. 12. 1898 – 23. 12. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12596,6 +12599,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1898-12-23" notAfter="1898-12-27">[23. 12. 1898 – 27. 12. 1898?]</date>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12620,12 +12624,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1898-12-24" n="01">24. 12. 1898</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1898-12-24" notAfter="1898-12-26">[24. 12. 1898 – 28. 12. 1898?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12650,7 +12654,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-01-05" n="01">5. 1. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-01-05">5. 1. 1899</date>
@@ -12688,7 +12692,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-02-07" n="01">7. 2. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-02-07">[7]. 2. 1899</date>
@@ -12723,13 +12727,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1899-02-24" n="02">24. 2. 1899</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb190427" evidence="conjecture">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-02-24" notAfter="1899-02-26">[24. 2. 1899
                   – 28. 2. 1899?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12760,7 +12764,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-04-29" notAfter="1899-05-03">[29. 4. 1899
                   – 3. 5. 1899?]</date>
-                     <placeName ref="#pmb168">Berlin</placeName>
+                     <placeName ref="#pmb545" evidence="conjecture">Hotel Savoy [Berlin]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12791,7 +12795,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-05-30" notAfter="1899-06-03">[30. 5. 1899
                   – 3. 6. 1899?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12816,7 +12820,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-06-01" n="01">1. 6. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-06-02">2. 6. 1899</date>
@@ -12854,13 +12858,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1899-06-16" n="01">16. [6.] 1899</date>
-                     <placeName ref="#pmb34824">Seeboden am Millstättersee</placeName>
+                     <placeName ref="#pmb40788" evidence="conjecture">Villa Platzer</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-06-17" notAfter="1899-06-21">[17. 6. 1899
                   – 21. 6. 1899?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12885,13 +12889,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-06-21" n="01">21. 6. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1899-06-22" notAfter="1899-06-26">[22. 6. 1899
                   – 26. 6. 1899?]</date>
-                     <placeName ref="#pmb34824">Seeboden am Millstättersee</placeName>
+                     <placeName ref="#pmb40788" evidence="conjecture">Villa Platzer</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -12916,7 +12920,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-06-21" n="02">21. 6. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-06-21">21. 6. 1899</date>
@@ -13030,7 +13034,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-07-06" n="01">6. 7. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-07-06">6. 7. 1899</date>
@@ -13068,7 +13072,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-07-11" n="01">11. 7. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-07-11">11. 7. 1899</date>
@@ -13106,7 +13110,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1899-07-11" n="03">11. 7. 1899</date>
-                     <placeName ref="#pmb34824">Seeboden am Millstättersee</placeName>
+                     <placeName ref="#pmb40788" evidence="conjecture">Villa Platzer</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -13175,7 +13179,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-07-13" n="01">13. 7. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-07-13">13. 7. 1899</date>
@@ -13213,12 +13217,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1899-07-14" n="02">14. 7. 1899</date>
-                     <placeName ref="#pmb34824">Seeboden am Millstättersee</placeName>
+                     <placeName ref="#pmb40788" evidence="conjecture">Villa Platzer</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-07-14" notAfter="1899-07-18">[14. 7. 1899
                   – 18. 7. 1899?]</date>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -13243,7 +13248,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-07-16" n="01">16. 7. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-07-16">16. 7. [1899]</date>
@@ -13332,7 +13337,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1899-07-21">21. 7. 1899</date>
-                     <placeName ref="#pmb34824">Seeboden am Millstättersee</placeName>
+                     <placeName ref="#pmb40788" evidence="internal">Villa Platzer</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -13616,7 +13621,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-08-23" n="01">23. 8. 1899</date>
-                     <placeName ref="#pmb213">Bad Ischl</placeName>
+                     <placeName ref="#pmb414" evidence="conjecture">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -13885,7 +13890,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1899-09-13" notAfter="1899-09-17">[13. 9. 1899
                   – 17. 9. 1899?]</date>
-                     <placeName evidence="conjecture" ref="#pmb45258">München</placeName>
+                     <placeName ref="#pmb510717" evidence="conjecture">Postamt München I Provisorum [1899]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -14418,7 +14423,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-10-08" n="01">8. 10. 1899</date>
-                     <placeName ref="#pmb545">Hotel Savoy [Berlin]</placeName>
+                     <placeName ref="#pmb545" evidence="conjecture">Hotel Savoy [Berlin]</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-10-08">8. 10. 1899</date>
@@ -14820,7 +14825,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date notBefore="1899-12-18" notAfter="1899-12-19" n="01">[18. oder 19]. 12. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-12-19">19. 12. 1899</date>
@@ -14858,7 +14863,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1899-12-24" n="01">24. 12. 1899</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1899-12-24">[24. 12. 1899]</date>
@@ -15078,7 +15083,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-02-17" n="01">17. 2. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1900-02-17">17. 2. 1900</date>
@@ -15158,13 +15163,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1900-02-22" n="01">22. 2. 1900</date>
-                     <placeName ref="#pmb45279">Sanremo</placeName>
+                     <placeName ref="#pmb45279" evidence="internal">Sanremo</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1900-02-23" notAfter="1900-02-27">[23. 2. 1900
                   – 27. 2. 1900?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -15189,13 +15194,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-03-02" n="01">2. 3. 1900</date>
-                     <placeName ref="#pmb470">Edlach an der Rax</placeName>
+                     <placeName ref="#pmb714" evidence="internal">Hotel Edlacherhof</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1900-03-03" notAfter="1900-03-07">[3. 3. 1900 –
             7. 3. 1900?]</date>
-                     <placeName ref="#pmb263">Florenz</placeName>
+                     <placeName ref="#pmb511093" evidence="internal">L’ufficio postale principale di Firenze</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -15483,7 +15488,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-05-28" n="01">28. 5. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1900-05-28">28. 5. 1900</date>
@@ -15493,7 +15498,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1900-05-28" notAfter="1900-05-30">[28. 5. 1900
                   – 1. 6. 1900?]</date>
-                     <placeName ref="#pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
+                     <placeName ref="#pmb190427" evidence="internal">Wollzeile 15 (»Berthahof«)</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -15518,7 +15523,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-06-19" n="01">19. 6. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1900-06-19">19. 6. 1900</date>
@@ -15556,13 +15561,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1900-06-20" n="01">20. 6. 1900</date>
-                     <placeName ref="#pmb34401">Altaussee</placeName>
+                     <placeName ref="#pmb34401" evidence="internal">Altaussee</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1900-06-21" notAfter="1900-06-25">[21. 6. 1900
                   – 25. 6. 1900?]</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -15625,7 +15630,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-06-26" n="01">26. 6. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1900-06-26">26. 6. 1900</date>
@@ -15701,7 +15706,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-07-07" n="01">7. 7. 1900</date>
-                     <placeName ref="#pmb44982">Kurhaus Rudolfsbad</placeName>
+                     <placeName ref="#pmb44982" evidence="internal">Kurhaus Rudolfsbad</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1900-07-08">8. 7. 1900</date>
@@ -15744,7 +15749,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-07-15">15. 7. 1900</date>
-                     <placeName ref="#pmb483">Reichenau an der Rax</placeName>
+                     <placeName ref="#pmb44982" evidence="conjecture">Kurhaus Rudolfsbad</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -15894,7 +15899,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-07-26" n="01">26. 7. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -15924,7 +15929,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1900-07-27" n="01">27. 7. 1900</date>
-                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                     <placeName ref="#pmb365208" evidence="internal">9/3 Post- und Telegraphenamt 72</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>

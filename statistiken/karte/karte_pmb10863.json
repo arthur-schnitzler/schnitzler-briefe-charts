@@ -6004,10 +6004,10 @@
         "lon": 10.74609
       },
       "to": {
-        "name": "",
+        "name": "Købmagergades Postkontor",
         "ref": "pmb623960",
-        "lat": null,
-        "lon": null
+        "lat": 55.680472601,
+        "lon": 12.578057534
       }
     },
     {
@@ -6082,10 +6082,10 @@
         "lon": 12.586111
       },
       "to": {
-        "name": "",
+        "name": "Centralpostkontoret [bis 1903]",
         "ref": "pmb623964",
-        "lat": null,
-        "lon": null
+        "lat": 59.32924347060144,
+        "lon": 18.06365620437481
       }
     },
     {
@@ -6440,10 +6440,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "",
+        "name": "Kurpark [Baden bei Wien]",
         "ref": "pmb92195",
-        "lat": null,
-        "lon": null
+        "lat": 48.012864,
+        "lon": 16.23114
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7200,10 +7200,10 @@
         "lon": 16.373056
       },
       "to": {
-        "name": "",
+        "name": "10, rue de la bourse",
         "ref": "pmb623994",
-        "lat": null,
-        "lon": null
+        "lat": 48.869676,
+        "lon": 2.339369
       }
     },
     {
@@ -7636,10 +7636,10 @@
         "ref": "pmb10863"
       },
       "from": {
-        "name": "",
+        "name": "7/2 Post- und Telegraphenamt 62",
         "ref": "pmb624019",
-        "lat": null,
-        "lon": null
+        "lat": 48.201584,
+        "lon": 16.354847
       },
       "to": {
         "name": "Eglmoosgasse 22",
@@ -8260,10 +8260,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8337,8 +8337,18 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
-      "to": null
+      "from": {
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
+      },
+      "to": {
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
+      }
     },
     {
       "id": "L00772",
@@ -8354,12 +8364,17 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
-      "to": null
+      "to": {
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
+      }
     },
     {
       "id": "L00775",
@@ -8401,10 +8416,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8415,9 +8430,9 @@
     },
     {
       "id": "L00777",
-      "title": "Arthur Schnitzler an Richard Beer-Hofmann, 25. 2. 1898",
+      "title": "Arthur Schnitzler an Richard Beer-Hofmann, 2[4?]. 2. 1898",
       "type": "von schnitzler",
-      "date": "1898-02-25",
+      "date": "1898-02-24",
       "sender": {
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
@@ -8979,10 +8994,10 @@
         "lon": 13.98892
       },
       "to": {
-        "name": "Graz",
-        "ref": "pmb860",
-        "lat": 47.06667,
-        "lon": 15.43333
+        "name": "Hotel Elefant [Graz]",
+        "ref": "pmb34018",
+        "lat": 47.070941,
+        "lon": 15.432787
       }
     },
     {
@@ -9332,10 +9347,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9363,7 +9378,12 @@
         "lat": 48.21533,
         "lon": 16.35736
       },
-      "to": null
+      "to": {
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
+      }
     },
     {
       "id": "L00871",
@@ -9379,10 +9399,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9457,10 +9477,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Wollzeile 15 (»Berthahof«)",
+        "ref": "pmb190427",
+        "lat": 48.208656,
+        "lon": 16.375924
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9489,10 +9509,10 @@
         "lon": 13.5
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Savoy [Berlin]",
+        "ref": "pmb545",
+        "lat": 52.521572,
+        "lon": 13.388194
       }
     },
     {
@@ -9561,10 +9581,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Seeboden am Millstättersee",
-        "ref": "pmb34824",
-        "lat": 46.818888888889,
-        "lon": 13.518333
+        "name": "Villa Platzer",
+        "ref": "pmb40788",
+        "lat": 46.8105,
+        "lon": 13.515
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9593,10 +9613,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Seeboden am Millstättersee",
-        "ref": "pmb34824",
-        "lat": 46.818888888889,
-        "lon": 13.518333
+        "name": "Villa Platzer",
+        "ref": "pmb40788",
+        "lat": 46.8105,
+        "lon": 13.515
       }
     },
     {
@@ -9743,10 +9763,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Seeboden am Millstättersee",
-        "ref": "pmb34824",
-        "lat": 46.818888888889,
-        "lon": 13.518333
+        "name": "Villa Platzer",
+        "ref": "pmb40788",
+        "lat": 46.8105,
+        "lon": 13.515
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9821,12 +9841,17 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Seeboden am Millstättersee",
-        "ref": "pmb34824",
-        "lat": 46.818888888889,
-        "lon": 13.518333
+        "name": "Villa Platzer",
+        "ref": "pmb40788",
+        "lat": 46.8105,
+        "lon": 13.515
       },
-      "to": null
+      "to": {
+        "name": "Frankgasse 1",
+        "ref": "pmb168934",
+        "lat": 48.21533,
+        "lon": 16.35736
+      }
     },
     {
       "id": "L00945",
@@ -9900,10 +9925,10 @@
         "lon": 14.057955
       },
       "to": {
-        "name": "Seeboden am Millstättersee",
-        "ref": "pmb34824",
-        "lat": 46.818888888889,
-        "lon": 13.518333
+        "name": "Villa Platzer",
+        "ref": "pmb40788",
+        "lat": 46.8105,
+        "lon": 13.515
       }
     },
     {
@@ -10102,10 +10127,10 @@
         "ref": "pmb10863"
       },
       "from": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       },
       "to": {
         "name": "Villa Platzer",
@@ -10290,10 +10315,10 @@
         "lon": 11.63749
       },
       "to": {
-        "name": "München",
-        "ref": "pmb45258",
-        "lat": 48.13743,
-        "lon": 11.57549
+        "name": "Postamt München I Provisorum [1899]",
+        "ref": "pmb510717",
+        "lat": 48.140946,
+        "lon": 11.57636
       }
     },
     {
@@ -11194,16 +11219,16 @@
         "ref": "pmb10863"
       },
       "from": {
-        "name": "Edlach an der Rax",
-        "ref": "pmb470",
-        "lat": 47.69255,
-        "lon": 15.80915
+        "name": "Hotel Edlacherhof",
+        "ref": "pmb714",
+        "lat": 47.689132,
+        "lon": 15.805582
       },
       "to": {
-        "name": "Florenz",
-        "ref": "pmb263",
-        "lat": 43.77925,
-        "lon": 11.24626
+        "name": "L’ufficio postale principale di Firenze",
+        "ref": "pmb511093",
+        "lat": 43.7688430266974,
+        "lon": 11.25531721778768
       }
     },
     {
@@ -11590,10 +11615,10 @@
         "lon": 13.763333
       },
       "to": {
-        "name": "Reichenau an der Rax",
-        "ref": "pmb483",
-        "lat": 47.7,
-        "lon": 15.83333
+        "name": "Kurhaus Rudolfsbad",
+        "ref": "pmb44982",
+        "lat": 47.69852,
+        "lon": 15.84453
       }
     },
     {
@@ -11714,10 +11739,10 @@
         "ref": "pmb10863"
       },
       "from": {
-        "name": "Frankgasse 1",
-        "ref": "pmb168934",
-        "lat": 48.21533,
-        "lon": 16.35736
+        "name": "9/3 Post- und Telegraphenamt 72",
+        "ref": "pmb365208",
+        "lat": 48.216197,
+        "lon": 16.356623
       },
       "to": {
         "name": "Altaussee",

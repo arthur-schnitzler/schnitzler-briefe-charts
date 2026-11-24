@@ -14,7 +14,7 @@
     {
       "id": "pmb237241",
       "name": "Ottakringer Straße 114",
-      "count": 4
+      "count": 42
     },
     {
       "id": "pmb34498",
@@ -24,7 +24,7 @@
     {
       "id": "pmb386",
       "name": "Universität Wien",
-      "count": 2
+      "count": 1
     },
     {
       "id": "pmb413",
@@ -39,59 +39,50 @@
     {
       "id": "pmb470",
       "name": "Edlach an der Rax",
-      "count": 4
+      "count": 1
     },
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 29
+      "count": 4
+    },
+    {
+      "id": "pmb714",
+      "name": "Hotel Edlacherhof",
+      "count": 3
     }
   ],
   "links_from_schnitzler": [
     {
       "from": "pmb168815",
       "to": "pmb237241",
-      "weight": 1,
+      "weight": 6,
       "titles": [
-        "Arthur Schnitzler an Albert Ehrenstein, 25. 12. 1910"
-      ]
-    },
-    {
-      "from": "pmb168815",
-      "to": "pmb386",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Albert Ehrenstein, 6. 5. 1911"
-      ]
-    },
-    {
-      "from": "pmb168815",
-      "to": "pmb50",
-      "weight": 3,
-      "titles": [
+        "Arthur Schnitzler an Albert Ehrenstein, 9. 10. 1910",
+        "Arthur Schnitzler an Albert Ehrenstein, 25. 12. 1910",
         "Arthur Schnitzler an Albert Ehrenstein, 31. 1. 1911",
         "Arthur Schnitzler an Albert Ehrenstein, 9. 2. 1911",
+        "Arthur Schnitzler an Albert Ehrenstein, 6. 5. 1911",
         "Arthur Schnitzler an Albert Ehrenstein, [zwischen 23. und 25.] 5. 1912"
       ]
     },
     {
       "from": "pmb168940",
       "to": "pmb237241",
-      "weight": 2,
+      "weight": 12,
       "titles": [
-        "Arthur Schnitzler an Albert Ehrenstein, 5. 6. 1906",
-        "Arthur Schnitzler an Albert Ehrenstein, 19. 12. 1906"
-      ]
-    },
-    {
-      "from": "pmb168940",
-      "to": "pmb50",
-      "weight": 4,
-      "titles": [
+        "Arthur Schnitzler an Charlotte Ehrenstein, 29. 1. 1906",
         "Arthur Schnitzler an Charlotte Ehrenstein, [vor dem 21. 5.? 1906]",
+        "Arthur Schnitzler an Albert Ehrenstein, 5. 6. 1906",
+        "Arthur Schnitzler an Albert Ehrenstein, 19. 12. 1906",
+        "Arthur Schnitzler an Albert Ehrenstein, 24. 1. 1908",
         "Arthur Schnitzler an Albert Ehrenstein, 20. 10. 1908",
         "Arthur Schnitzler an Albert Ehrenstein, 9. 11. 1908",
-        "Arthur Schnitzler an Albert Ehrenstein, 20. 1. 1909"
+        "Arthur Schnitzler an Albert Ehrenstein, 20. 1. 1909",
+        "Arthur Schnitzler an Albert Ehrenstein, 29. 3. 1909",
+        "Arthur Schnitzler an Albert Ehrenstein, 7. 5. 1909",
+        "Arthur Schnitzler an Albert Ehrenstein, 23. 11. 1909",
+        "Arthur Schnitzler an Albert Ehrenstein, 12. 2. 1910"
       ]
     },
     {
@@ -101,9 +92,67 @@
       "titles": [
         "Arthur Schnitzler an Albert Ehrenstein, 26. 1. 1909"
       ]
+    },
+    {
+      "from": "pmb470",
+      "to": "pmb237241",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Albert Ehrenstein, 7. 7. 1909"
+      ]
+    },
+    {
+      "from": "pmb714",
+      "to": "pmb237241",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Albert Ehrenstein, 24. 7. 1909"
+      ]
     }
   ],
   "links_to_schnitzler": [
+    {
+      "from": "pmb237241",
+      "to": "pmb168815",
+      "weight": 2,
+      "titles": [
+        "Albert Ehrenstein an Arthur Schnitzler, 31. 12. 1910",
+        "Albert Ehrenstein an Arthur Schnitzler, 17. 5. 1911"
+      ]
+    },
+    {
+      "from": "pmb237241",
+      "to": "pmb168940",
+      "weight": 17,
+      "titles": [
+        "Albert Ehrenstein an Arthur Schnitzler, 3. 12. 1905",
+        "Albert Ehrenstein an Arthur Schnitzler, 21. 12. 1905",
+        "Adolf Treibl an Arthur Schnitzler, 18. 1. 1906",
+        "Charlotte Ehrenstein an Arthur Schnitzler, [22. 1.? 1906]",
+        "Charlotte Ehrenstein an Arthur Schnitzler, [Mitte Februar 1906?]",
+        "Charlotte Ehrenstein an Arthur Schnitzler, [16. 3.? 1906]",
+        "Albert Ehrenstein an Arthur Schnitzler, 30. 11. 1906",
+        "Albert Ehrenstein an Arthur Schnitzler, 10. 10. 1908",
+        "Albert Ehrenstein an Arthur Schnitzler, 20. 10. 1908",
+        "Albert Ehrenstein an Arthur Schnitzler, 15. 1. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 24. 1. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 6. 5. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 17. 10. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 6. 11. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 22. 11. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 25. 11. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 10. 2. 1910"
+      ]
+    },
+    {
+      "from": "pmb237241",
+      "to": "pmb714",
+      "weight": 2,
+      "titles": [
+        "Albert Ehrenstein an Arthur Schnitzler, 1. 7. 1909",
+        "Albert Ehrenstein an Arthur Schnitzler, 13. 7. 1909"
+      ]
+    },
     {
       "from": "pmb34498",
       "to": "pmb168815",
@@ -138,45 +187,13 @@
     },
     {
       "from": "pmb50",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Albert Ehrenstein an Arthur Schnitzler, 31. 12. 1910"
-      ]
-    },
-    {
-      "from": "pmb50",
       "to": "pmb168940",
-      "weight": 19,
+      "weight": 4,
       "titles": [
-        "Albert Ehrenstein an Arthur Schnitzler, 3. 12. 1905",
         "Adolf Treibl an Arthur Schnitzler, 15. 1. 1906",
-        "Adolf Treibl an Arthur Schnitzler, 18. 1. 1906",
         "Adolf Treibl an Arthur Schnitzler, [22.? 1. 1906]",
-        "Charlotte Ehrenstein an Arthur Schnitzler, [22. 1.? 1906]",
-        "Charlotte Ehrenstein an Arthur Schnitzler, [Mitte Februar 1906?]",
-        "Charlotte Ehrenstein an Arthur Schnitzler, [16. 3.? 1906]",
-        "Albert Ehrenstein an Arthur Schnitzler, 30. 11. 1906",
         "Albert Ehrenstein an Arthur Schnitzler, 16. 1. 1908",
-        "Albert Ehrenstein an Arthur Schnitzler, 10. 10. 1908",
-        "Albert Ehrenstein an Arthur Schnitzler, 20. 10. 1908",
-        "Albert Ehrenstein an Arthur Schnitzler, 24. 1. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 27. 3. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 6. 5. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 17. 10. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 6. 11. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 22. 11. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 25. 11. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 10. 2. 1910"
-      ]
-    },
-    {
-      "from": "pmb50",
-      "to": "pmb470",
-      "weight": 2,
-      "titles": [
-        "Albert Ehrenstein an Arthur Schnitzler, 1. 7. 1909",
-        "Albert Ehrenstein an Arthur Schnitzler, 13. 7. 1909"
+        "Albert Ehrenstein an Arthur Schnitzler, 27. 3. 1909"
       ]
     }
   ]
