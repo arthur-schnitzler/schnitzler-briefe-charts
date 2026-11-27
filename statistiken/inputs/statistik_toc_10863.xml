@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-11-25Z</date>
+            <date>2026-11-27Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_10863.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -20743,7 +20743,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-05-11" n="01">11. 5. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-05-11">11. 5. 1905</date>
@@ -20819,7 +20819,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1905-05-25" n="01">25. 5. 1905</date>
-                     <placeName ref="#pmb231810">Willergasse 2</placeName>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -20850,7 +20850,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-05-26" n="02">26. 5. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-05-26">26. 5. 1905</date>
@@ -20925,7 +20925,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1905-06-26" n="01">26. 6. 1905</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-06-26">26. 6. 1905</date>
@@ -20963,7 +20963,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-06-26" n="02">26. 6. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-06-26">26. 6. 1905</date>
@@ -21001,7 +21001,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-06-28" n="01">28. 6. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-06-28">28. 6. 1905</date>
@@ -21039,7 +21039,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-07-17" n="01">17. 7. 1905</date>
-                     <placeName ref="#pmb44982">Kurhaus Rudolfsbad</placeName>
+                     <placeName ref="#pmb44982" evidence="internal">Kurhaus Rudolfsbad</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-07-17">17. 7. 1905</date>
@@ -21074,13 +21074,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1905-07-25" n="01">25. 7. 1905</date>
-                     <placeName ref="#pmb231810">Willergasse 2</placeName>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1905-07-26" notAfter="1905-07-30">[26. 7. 1905
                   – 30. 7. 1905?]</date>
-                     <placeName ref="#pmb483">Reichenau an der Rax</placeName>
+                     <placeName ref="#pmb44982" evidence="conjecture">Kurhaus Rudolfsbad</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21105,7 +21105,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-07-30" n="01">30. 7. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-07-31">31. 7. 1905</date>
@@ -21174,13 +21174,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1905-08-15" n="01">Mitte August 1905</date>
-                     <placeName ref="#pmb985">Fulpmes</placeName>
+                     <placeName ref="#pmb751" evidence="internal">Grand Hotel Stubai</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1905-08-16" notAfter="1905-08-20">[16. 8. 1905
                   – 20. 8. 1905?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21205,14 +21205,14 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-09-14" n="01">14. 9. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-09-14">14. 9. 1905</date>
                      <placeName ref="#pmb365223">18/1 Post- und Telegraphenamt 110</placeName>
                   </correspAction>
                   <correspAction type="redirected">
-                     <placeName ref="#pmb173">Rodaun</placeName>
+                     <placeName ref="#pmb231810">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="delivered">
                      <placeName ref="#pmb462">Venedig</placeName>
@@ -21285,12 +21285,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1905-10-07" n="03">[7. 10. 1905]</date>
-                     <placeName ref="#pmb231810">Willergasse 2</placeName>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-10-07">[7. 10. 1905]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21315,7 +21315,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1905-10-07" n="04">7. 10. 1905</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1905-10-08">8. 10. 1905</date>
@@ -21328,7 +21328,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1905-10-08" notAfter="1905-10-12">[8. 10. 1905
                   – 12. 10. 1905?]</date>
-                     <placeName ref="#pmb231810">Willergasse 2</placeName>
+                     <placeName ref="#pmb231810" evidence="internal">Willergasse 2</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21353,12 +21353,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1906-01-30" n="01">30. 1. 1906</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1906-01-30" notAfter="1906-02-03">[30. 1. 1906
                   – 3. 2. 1906?]</date>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21383,6 +21384,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1906-05-15" n="01">[15.?] 5. 1906</date>
+                     <placeName ref="#pmb231810" evidence="conjecture">Willergasse 2</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -21448,7 +21450,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1906-06-24" n="01">24. 6. 1906</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1906-06-24">24. 6. 1906</date>
@@ -21461,7 +21463,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1906-06-25" notAfter="1906-06-29">[25. 6. 1906
                   – 29. 6. 1906?]</date>
-                     <placeName ref="#pmb231810">Willergasse 2</placeName>
+                     <placeName ref="#pmb231810" evidence="internal">Willergasse 2</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21820,7 +21822,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1906-12-17" n="01">17. 12. 1906</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -21850,7 +21852,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-01-15" n="01">[Mitte Januar 1907?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -21881,7 +21883,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-02-20" n="01">20. 2. 1907</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -21912,13 +21914,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-03-30" n="01">30. 3. 1907</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1907-03-30" notAfter="1907-04-01">[30. 3. 1907
                   – 3. 4. 1907?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21943,12 +21945,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-05-19" n="02">[19. 5. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-05-19">[19. 5. 1907]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -21973,7 +21975,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-05-19" n="03">[19. 5. 1907?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -22003,7 +22005,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1907-06-12" n="01">[12. 6. 1907?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -22108,7 +22110,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-07-14" n="01">14. 7. 1907</date>
-                     <placeName ref="#pmb723">Wildbad Waldbrunn</placeName>
+                     <placeName ref="#pmb723" evidence="internal">Wildbad Waldbrunn</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1907-07-15">15. 7. 1907</date>
@@ -22149,7 +22151,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1907-07-27" notAfter="1907-07-31">[27. 7. 1907
                   – 31. 7. 1907?]</date>
-                     <placeName ref="#pmb428">Welsberg-Taisten</placeName>
+                     <placeName ref="#pmb723" evidence="conjecture">Wildbad Waldbrunn</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22222,7 +22224,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1907-07-31" notAfter="1907-08-04">[31. 7. 1907
                   – 4. 8. 1907?]</date>
-                     <placeName ref="#pmb428">Welsberg-Taisten</placeName>
+                     <placeName ref="#pmb723" evidence="conjecture">Wildbad Waldbrunn</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22328,13 +22330,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-08-23" n="01">23. 8. 1907</date>
-                     <placeName ref="#pmb909">Velden am Wörthersee</placeName>
+                     <placeName ref="#pmb40118" evidence="internal">Etablissement Ernst Wahliss</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1907-08-24" notAfter="1907-08-28">[24. 8. 1907
                   – 28. 8. 1907?]</date>
-                     <placeName ref="#pmb428">Welsberg-Taisten</placeName>
+                     <placeName ref="#pmb723" evidence="conjecture">Wildbad Waldbrunn</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22359,7 +22361,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-08-25" n="01">25. 8. 1907</date>
-                     <placeName ref="#pmb723">Wildbad Waldbrunn</placeName>
+                     <placeName ref="#pmb723" evidence="internal">Wildbad Waldbrunn</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1907-08-25">25. 8. 1907</date>
@@ -22372,7 +22374,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-08-26">26. 8. 1907</date>
-                     <placeName ref="#pmb909">Velden am Wörthersee</placeName>
+                     <placeName ref="#pmb40118" evidence="conjecture">Etablissement Ernst Wahliss</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22397,7 +22399,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-08-29" n="01">29. 8. 1907</date>
-                     <placeName ref="#pmb909">Velden am Wörthersee</placeName>
+                     <placeName ref="#pmb40118" evidence="conjecture">Etablissement Ernst Wahliss</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -22470,12 +22472,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-09-27" n="01">[27. 9. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-09-27">[27. 9. 1907]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22538,7 +22540,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-10-07" n="03">7. 10. 1907</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -22569,12 +22571,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-10-10" n="01">10. 10. 1907</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1907-10-10" notAfter="1907-10-12">[10. 10. 1907 – 14. 10. 1907?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22637,12 +22639,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1907-10-18" n="01">[18. 10. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-10-18">[18. 10. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22667,7 +22669,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-10-19" n="01">19. 10. 1907</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -22697,12 +22699,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1907-10-19" n="02">[19. 10. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-10-19">19. 10. 1907</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22727,12 +22729,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1907-10-25" n="01">[25. 10. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1907-10-25" notAfter="1907-10-27">[25. 10. 1907 – 29. 10. 1907?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22795,12 +22797,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-12-07" n="01">[7. 12. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-12-07">[7. 12. 1907]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22825,12 +22827,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1907-12-07" n="02">7. 12. 1907</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-12-07">7. 12. 1907</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22855,12 +22857,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1907-12-11" n="01">[11. 12. 1907]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1907-12-11" notAfter="1907-12-13">[11. 12. 1907 – 15. 12. 1907?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22885,10 +22887,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date notBefore="1908-01-01" notAfter="1908-12-31" n="01">[1908?]</date>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date notBefore="1908-01-01" notAfter="1908-12-31">[1908?]</date>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -22913,7 +22917,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1908-01-17" n="01">[17. 1. 1908]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -23084,7 +23088,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-04-17" n="01">17. 4. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -23369,7 +23373,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-09-16" n="01">16. 9. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1908-09-16">16. 9. 1908</date>
@@ -23405,12 +23409,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1908-10-23" n="01">[23. 10. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1908-10-23">[23. 10. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23435,7 +23439,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-05" n="01">5. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1908-11-06">6. 11. 1908</date>
@@ -23470,7 +23474,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-17" n="02">[17.? 11. 1908]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -23500,7 +23504,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-18" n="01">18. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1908-11-18">18. 11. 1908</date>
@@ -23534,12 +23538,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-27" n="01">27. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1908-11-27">27. 11. 1908</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23564,7 +23568,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-28" n="01">28. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -23594,12 +23598,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1908-11-28" n="02">[28. 11. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1908-11-28">[28. 11. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23624,7 +23628,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-28" n="03">28. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1908-11-28">28. 11. 1908</date>
@@ -23633,7 +23637,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1908-11-28" notAfter="1908-11-30">[28. 11. 1908 – 2. 12. 1908?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23658,12 +23662,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-28" n="04">2[8]. 11. 1908</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1908-11-28" notAfter="1908-11-30">[28. 11. 1908 – 2. 12. 1908?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23688,12 +23692,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1908-11-30" n="01">[30. 11. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1908-11-30">[30. 11. 1908?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23718,12 +23722,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1908-11-30" n="02">[30. 11. 1908?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-11-30">[30. 11. 1908?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23748,7 +23752,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1908-12-03" n="01">[3. 12. 1908?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -23778,12 +23782,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1908-12-27" n="02">[27.? 12. 1908]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1908-12-27">[27.? 12. 1908]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23808,7 +23812,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-01-07" n="01">7. 1. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -23838,12 +23842,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1909-01-17" n="01">[17. 1. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-01-17">[17. 1. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23904,13 +23908,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1909-06-09" n="01">[9. 6. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1909-06-09">[9. 6. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -23935,12 +23939,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-06-11" n="01">11. 6. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-06-11">11. 6. 1909</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24001,13 +24005,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-06-26" n="01">26. 6. 1909</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1909-06-26" notAfter="1909-06-28">[26. 6. 1909
                   – 30. 6. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24032,12 +24036,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-06-26" n="02">[26. 6. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-06-26">[26. 6. 1909?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24111,7 +24115,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-07-14">14. 7. 1909</date>
-                     <placeName ref="#pmb714">Hotel Edlacherhof</placeName>
+                     <placeName ref="#pmb714" evidence="conjecture">Hotel Edlacherhof</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24171,7 +24175,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-07-31" n="01">31. 7. 1909</date>
-                     <placeName ref="#pmb714">Hotel Edlacherhof</placeName>
+                     <placeName ref="#pmb714" evidence="internal">Hotel Edlacherhof</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <placeName ref="#pmb470">Edlach an der Rax</placeName>
@@ -24180,7 +24184,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1909-08-01" notAfter="1909-08-05">[1. 8. 1909
                   – 5. 8. 1909?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24205,13 +24209,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-08-04" n="01">4. 8. 1909</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="conjecture" notBefore="1909-08-05" notAfter="1909-08-09">[5. 8. 1909
-                  – 9. 8. 1909?]</date>
-                     <placeName ref="#pmb470">Edlach an der Rax</placeName>
+                     <date evidence="conjecture" notBefore="1909-08-05" notAfter="1909-08-09">[5. 8. 1909 –
+            9. 8. 1909?]</date>
+                     <placeName ref="#pmb714" evidence="conjecture">Hotel Edlacherhof</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24385,7 +24389,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-09-14" n="02">14. 9. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -24417,6 +24421,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-09-21" n="01">21. 9. 1909</date>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -24485,12 +24490,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-11-06" n="01">[6. 11. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-11-06">[6. 11. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24515,12 +24520,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-11-30" n="02">30. 11. 1909</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1909-11-30" notAfter="1909-12-02">[30. 11. 1909 – 4. 12. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24545,12 +24550,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-12-07" n="01">7. 12. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-12-07">7. 12. 1909</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24575,12 +24580,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-12-09" n="01">9. 12. 1909</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-12-09">9. 12. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24610,7 +24615,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1909-12-10" notAfter="1909-12-12">[10. 12. 1909 – 14. 12. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24636,13 +24641,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1909-12-12" n="01">[12. 12. 1909]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1909-12-12">12. 12. 1909</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24667,12 +24672,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-12-13" n="01">[13. 12. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-12-13">[13. 12. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24698,13 +24703,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1909-12-15" n="01">[15. 12. 1909]?</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date evidence="conjecture" notBefore="1909-12-15" notAfter="1909-12-17">[15. 12. 1909 – 19. 12. 1909?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24729,12 +24734,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-12-16" n="01">16. 12. 1909</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-12-16">16. 12. 1909</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24751,7 +24756,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="karte" ana="briefkarte"/>
-               <measure unit="zeichenanzahl" quantity="463"/>
+               <measure unit="zeichenanzahl" quantity="464"/>
             </item>
             <item corresp="L01904">
                <title level="a">Arthur Schnitzler an Richard Beer-Hofmann, [16. 12. 1909?]</title>
@@ -24759,12 +24764,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1909-12-16" n="02">[16. 12. 1909?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1909-12-16">[16. 12. 1909?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24789,12 +24794,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-01-18" n="02">18. 1. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-01-18">18. 1. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24819,12 +24824,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1910-01-19" n="02">[19. 1. 1910]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1910-01-19">[19. 1. 1910]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24884,12 +24889,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-03-06" n="01">6. 3. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-03-06">6. 3. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24914,12 +24919,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-03-06" n="02">6. 3. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-03-06">6. 3. 1910</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24944,12 +24949,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-03-20" n="01">20. 3. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-03-20">20. 3. 1910</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -24974,12 +24979,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-03-20" n="02">20. 3. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-03-20">20. 3. 1910</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25004,12 +25009,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-05-14" n="01">14. 5. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-05-14">14. 5. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25034,12 +25039,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-05-17" n="01">[17. 5. 1910?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-05-17">[17. 5. 1910?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25064,12 +25069,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-05-17" n="02">[17. 5. 1910]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-05-17">[17. 5. 1910]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25320,12 +25325,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-06-19" n="01">19. 6. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-06-19">19. 6. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25388,7 +25393,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-06-29" n="01">29. 6. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="internal">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1910-06-29">29. 6. 1910</date>
@@ -25403,7 +25408,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-07-06">6. 7. 1910</date>
-                     <placeName ref="#pmb250767">Rettenbachweg 5</placeName>
+                     <placeName ref="#pmb250767" evidence="internal">Rettenbachweg 5</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25428,13 +25433,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-07-07" n="01">7. 7. 1910</date>
-                     <placeName ref="#pmb250767">Rettenbachweg 5</placeName>
+                     <placeName ref="#pmb250767" evidence="conjecture">Rettenbachweg 5</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1910-07-08" notAfter="1910-07-12">[8. 7. 1910
                   – 12. 7. 1910?]</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25496,13 +25501,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-07-12" n="01">12. 7. 1910</date>
-                     <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1910-07-13" notAfter="1910-07-17">[13. 7. 1910
                   – 17. 7. 1910?]</date>
-                     <placeName ref="#pmb213">Bad Ischl</placeName>
+                     <placeName ref="#pmb250767" evidence="conjecture">Rettenbachweg 5</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25562,7 +25567,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-07-23" n="01">23. 7. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1910-07-23">23. 7. 1910</date>
@@ -25572,7 +25577,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1910-07-24" notAfter="1910-07-28">[24. 7. 1910
                   – 28. 7. 1910?]</date>
-                     <placeName ref="#pmb250767">Rettenbachweg 5</placeName>
+                     <placeName ref="#pmb250767" evidence="internal">Rettenbachweg 5</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25742,12 +25747,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-10-09" n="01">9. 10. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-10-09">9. 10. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25809,12 +25814,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-10-23" n="01">23. 10. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-10-23">23. 10. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25839,12 +25844,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-10-23" n="02">23. 10. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-10-23">23. 10. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25869,13 +25874,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-11-03" n="01">3. 11. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1910-11-03" notAfter="1910-11-05">[3. 11. 1910
                   – 7. 11. 1910?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25900,12 +25905,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-11-03" n="02">3. 11. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-11-03">3. 11. 1910</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25930,12 +25935,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-11-22" n="01">22. 11. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-11-22">22. 11. 1910</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25960,12 +25965,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-12-22" n="01">[22. 12. 1910]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-12-22">[22. 12. 1910]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -25990,12 +25995,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-12-22" n="02">22. 12. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-12-22">22. 12. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26020,12 +26025,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-12-27" n="01">[27. 12. 1910]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-12-27">[27. 12. 1910]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26050,12 +26055,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-12-27" n="02">27. 12. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1910-12-27">27. 12. 1910</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26080,13 +26085,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1911-02-05" n="01">5. 2. 1911</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1911-02-05" notAfter="1911-02-07">[5. 2. 1911
                   – 9. 2. 1911?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26111,12 +26116,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1911-06-15" n="01">15. 6. 1911</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1911-06-15">15. 6. 1911</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26141,12 +26146,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1911-06-15" n="02">15. 6. 1911</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1911-06-15">15. 6. 1911</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26176,7 +26181,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1911-09-10">[10.? 9. 1911]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26201,12 +26206,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1911-10-09" n="01">9. 10. 1911</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1911-10-09">9. 10. 1911</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26304,12 +26309,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date when="1911-11-30" n="01">[30. 11. 1911?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1911-11-30" notAfter="1911-12-02">[30. 11. 1911 – 4. 12. 1911?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="external">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26335,13 +26340,13 @@
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1911-12-01" n="01">1. 12. 1911</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1911-12-01" notAfter="1911-12-03">[1. 12. 1911
                   – 5. 12. 1911?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26367,12 +26372,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2173">Schnitzler, Olga</persName>
                      <date notBefore="1912-01-01" notAfter="1912-12-31" n="01">[1912?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date notBefore="1912-01-01" notAfter="1912-12-31" evidence="conjecture">[1912?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26397,6 +26402,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1912-02-14" n="01">14. 2. 1912</date>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
