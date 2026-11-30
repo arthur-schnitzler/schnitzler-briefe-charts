@@ -2,6 +2,11 @@
   "correspondent": "Brandes, Georg",
   "nodes": [
     {
+      "id": "pmb1091",
+      "name": "Badehotellet",
+      "count": 1
+    },
+    {
       "id": "pmb1095",
       "name": "Hôtel Lutetia",
       "count": 1
@@ -22,6 +27,11 @@
       "count": 1
     },
     {
+      "id": "pmb1112",
+      "name": "Hotel Timeo",
+      "count": 2
+    },
+    {
       "id": "pmb1120",
       "name": "Hotel Krantz",
       "count": 1
@@ -29,6 +39,21 @@
     {
       "id": "pmb1121",
       "name": "Hotel Royal [Budapest]",
+      "count": 1
+    },
+    {
+      "id": "pmb1123",
+      "name": "Schloss Strzebowitz",
+      "count": 4
+    },
+    {
+      "id": "pmb1126",
+      "name": "Hotel Øresund",
+      "count": 1
+    },
+    {
+      "id": "pmb1128",
+      "name": "Villa San Remigio",
       "count": 1
     },
     {
@@ -74,7 +99,7 @@
     {
       "id": "pmb168940",
       "name": "Edmund-Weiß-Gasse 7",
-      "count": 2
+      "count": 3
     },
     {
       "id": "pmb212",
@@ -84,7 +109,7 @@
     {
       "id": "pmb213",
       "name": "Bad Ischl",
-      "count": 3
+      "count": 1
     },
     {
       "id": "pmb230",
@@ -99,7 +124,7 @@
     {
       "id": "pmb238114",
       "name": "Havnegade 55",
-      "count": 3
+      "count": 41
     },
     {
       "id": "pmb30",
@@ -107,9 +132,14 @@
       "count": 3
     },
     {
+      "id": "pmb333628",
+      "name": "Gasthof und Pension Waldsacker",
+      "count": 3
+    },
+    {
       "id": "pmb36300",
       "name": "Kopenhagen",
-      "count": 43
+      "count": 25
     },
     {
       "id": "pmb36456",
@@ -119,7 +149,7 @@
     {
       "id": "pmb38096",
       "name": "Opatija",
-      "count": 4
+      "count": 3
     },
     {
       "id": "pmb405596",
@@ -129,17 +159,12 @@
     {
       "id": "pmb41010",
       "name": "Kurhotellet",
-      "count": 2
-    },
-    {
-      "id": "pmb41075",
-      "name": "Ostrava",
-      "count": 2
+      "count": 5
     },
     {
       "id": "pmb414",
       "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
-      "count": 1
+      "count": 3
     },
     {
       "id": "pmb43471",
@@ -157,19 +182,24 @@
       "count": 1
     },
     {
-      "id": "pmb44205",
-      "name": "Pallanza",
-      "count": 1
-    },
-    {
       "id": "pmb44328",
       "name": "Skagen",
       "count": 1
     },
     {
+      "id": "pmb467",
+      "name": "Villa Heufler",
+      "count": 2
+    },
+    {
       "id": "pmb50",
       "name": "Wien",
       "count": 2
+    },
+    {
+      "id": "pmb640",
+      "name": "Pension Quitta",
+      "count": 1
     },
     {
       "id": "pmb667",
@@ -190,34 +220,17 @@
       "id": "pmb842",
       "name": "Karlovy Vary",
       "count": 1
-    },
-    {
-      "id": "pmb906",
-      "name": "Taormina",
-      "count": 1
-    },
-    {
-      "id": "pmb946",
-      "name": "Vahrn",
-      "count": 3
-    },
-    {
-      "id": "pmb958",
-      "name": "Skodsborg",
-      "count": 2
-    },
-    {
-      "id": "pmb959",
-      "name": "Marienlyst",
-      "count": 3
-    },
-    {
-      "id": "pmb988",
-      "name": "Seis am Schlern",
-      "count": 2
     }
   ],
   "links_from_schnitzler": [
+    {
+      "from": "pmb1091",
+      "to": "pmb238114",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 7. 8. 1896"
+      ]
+    },
     {
       "from": "pmb1138",
       "to": "pmb36300",
@@ -299,48 +312,101 @@
     },
     {
       "from": "pmb168934",
-      "to": "pmb36300",
-      "weight": 7,
+      "to": "pmb1112",
+      "weight": 1,
       "titles": [
+        "Arthur Schnitzler an Georg Brandes, 27. 3. 1898"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb1123",
+      "weight": 2,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 11. 5. 1901",
+        "Arthur Schnitzler an Georg Brandes, 14. 5. 1901"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb238114",
+      "weight": 17,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 12. 6. 1894",
+        "Arthur Schnitzler an Georg Brandes, 25. 4. 1896",
+        "Arthur Schnitzler an Georg Brandes, 25. 6. 1896",
+        "Arthur Schnitzler an Georg Brandes, 8. 10. 1896",
         "Arthur Schnitzler an Georg Brandes, 11. 1. 1897",
+        "Arthur Schnitzler an Georg Brandes, 3. 2. 1897",
+        "Arthur Schnitzler an Georg Brandes, 31. 12. 1897",
         "Arthur Schnitzler an Georg Brandes, 4. 1. 1899",
         "Arthur Schnitzler an Georg Brandes, 12. 1. 1899",
+        "Arthur Schnitzler an Georg Brandes, 24. 2. 1899",
         "Arthur Schnitzler an Georg Brandes, 8. 5. 1899",
         "Arthur Schnitzler an Georg Brandes, 19. 5. 1899",
+        "Arthur Schnitzler an Georg Brandes, 8. 6. 1899",
         "Arthur Schnitzler an Georg Brandes, 15. 6. 1899",
+        "Arthur Schnitzler an Georg Brandes, 11. 2. 1900",
+        "Arthur Schnitzler an Georg Brandes, 25. 4. 1901",
+        "Arthur Schnitzler an Georg Brandes, 11. 6. 1901"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb36300",
+      "weight": 1,
+      "titles": [
         "Arthur Schnitzler an Georg Brandes, 3. 5. 1900"
       ]
     },
     {
+      "from": "pmb168940",
+      "to": "pmb238114",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 13. 3. 1906"
+      ]
+    },
+    {
       "from": "pmb212",
-      "to": "pmb36300",
+      "to": "pmb238114",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Edith Brandes, 4. 7. 1901"
       ]
     },
     {
-      "from": "pmb213",
-      "to": "pmb36300",
+      "from": "pmb333628",
+      "to": "pmb238114",
       "weight": 1,
       "titles": [
-        "Arthur Schnitzler an Georg Brandes, 18. 7. 1897"
+        "Arthur Schnitzler an Edith Brandes, 22. 7. 1901"
       ]
     },
     {
       "from": "pmb41010",
       "to": "pmb238114",
-      "weight": 1,
+      "weight": 2,
       "titles": [
+        "Arthur Schnitzler an Georg Brandes, 13. 7. 1906",
         "Arthur Schnitzler an Georg Brandes, 25. 7. 1906"
       ]
     },
     {
-      "from": "pmb414",
+      "from": "pmb41010",
       "to": "pmb36300",
       "weight": 1,
       "titles": [
-        "Arthur Schnitzler an Georg Brandes, 9. 7. 1897"
+        "Arthur Schnitzler an Georg Brandes, 11. 7. 1906"
+      ]
+    },
+    {
+      "from": "pmb414",
+      "to": "pmb238114",
+      "weight": 2,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 9. 7. 1897",
+        "Arthur Schnitzler an Georg Brandes, 18. 7. 1897"
       ]
     },
     {
@@ -349,6 +415,14 @@
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Georg Brandes, 1. 5. 1926"
+      ]
+    },
+    {
+      "from": "pmb467",
+      "to": "pmb238114",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Georg Brandes, 4. 7. 1908"
       ]
     },
     {
@@ -365,23 +439,6 @@
       "weight": 1,
       "titles": [
         "Paul Goldmann und Arthur Schnitzler an Georg Brandes, 21. 8. 1901"
-      ]
-    },
-    {
-      "from": "pmb946",
-      "to": "pmb36300",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Edith Brandes, 22. 7. 1901"
-      ]
-    },
-    {
-      "from": "pmb959",
-      "to": "pmb36300",
-      "weight": 2,
-      "titles": [
-        "Arthur Schnitzler an Georg Brandes, 11. 7. 1906",
-        "Arthur Schnitzler an Georg Brandes, 13. 7. 1906"
       ]
     }
   ],
@@ -403,6 +460,14 @@
       ]
     },
     {
+      "from": "pmb1112",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 16. 3. 1898"
+      ]
+    },
+    {
       "from": "pmb1120",
       "to": "pmb168934",
       "weight": 1,
@@ -416,6 +481,31 @@
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, 3. 4. [1900]"
+      ]
+    },
+    {
+      "from": "pmb1123",
+      "to": "pmb168934",
+      "weight": 2,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 10. 5. [1901]",
+        "Georg Brandes an Arthur Schnitzler, 13. 5. [1901]"
+      ]
+    },
+    {
+      "from": "pmb1126",
+      "to": "pmb333628",
+      "weight": 1,
+      "titles": [
+        "Edith Brandes an Arthur Schnitzler, 15. 7. 1901"
+      ]
+    },
+    {
+      "from": "pmb1128",
+      "to": "pmb467",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, [25. 6. 1908]"
       ]
     },
     {
@@ -453,9 +543,24 @@
     {
       "from": "pmb238114",
       "to": "pmb168934",
-      "weight": 1,
+      "weight": 7,
       "titles": [
-        "Georg Brandes an Arthur Schnitzler, 16. 1. 1897"
+        "Georg Brandes an Arthur Schnitzler, 26. 5. 1894",
+        "Georg Brandes an Arthur Schnitzler, 22. 4. 1896",
+        "Georg Brandes an Arthur Schnitzler, 16. 1. 1897",
+        "Georg Brandes an Arthur Schnitzler, 28. 12. 1897",
+        "Georg Brandes an Arthur Schnitzler, 7. 1. 1899",
+        "Georg Brandes an Arthur Schnitzler, 10. 3. 1899",
+        "Georg Brandes an Arthur Schnitzler, 11. 5. 1899"
+      ]
+    },
+    {
+      "from": "pmb238114",
+      "to": "pmb168940",
+      "weight": 2,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, [März 1904]",
+        "Georg Brandes an Arthur Schnitzler, 11. 3. 1906"
       ]
     },
     {
@@ -464,6 +569,39 @@
       "weight": 1,
       "titles": [
         "Edith Brandes an Arthur Schnitzler, 26. 6. 1901"
+      ]
+    },
+    {
+      "from": "pmb238114",
+      "to": "pmb30",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 16. 6. 1901"
+      ]
+    },
+    {
+      "from": "pmb238114",
+      "to": "pmb333628",
+      "weight": 1,
+      "titles": [
+        "Edith Brandes an Arthur Schnitzler, 31. 7. 1901"
+      ]
+    },
+    {
+      "from": "pmb238114",
+      "to": "pmb41010",
+      "weight": 2,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 11. 7. 1906",
+        "Georg Brandes an Arthur Schnitzler, 24. 7. 1906"
+      ]
+    },
+    {
+      "from": "pmb238114",
+      "to": "pmb414",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, [13. 7. 1897]"
       ]
     },
     {
@@ -487,54 +625,18 @@
     {
       "from": "pmb36300",
       "to": "pmb168934",
-      "weight": 6,
+      "weight": 3,
       "titles": [
-        "Georg Brandes an Arthur Schnitzler, 26. 5. 1894",
-        "Georg Brandes an Arthur Schnitzler, 22. 4. 1896",
         "Georg Brandes an Arthur Schnitzler, 6. 10. 1896",
-        "Georg Brandes an Arthur Schnitzler, 28. 12. 1897",
         "Georg Brandes an Arthur Schnitzler, 22. 1. 1899",
         "Georg Brandes an Arthur Schnitzler, 12. 6. 1899"
       ]
     },
     {
-      "from": "pmb36300",
-      "to": "pmb213",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, [13. 7. 1897]"
-      ]
-    },
-    {
-      "from": "pmb36300",
-      "to": "pmb30",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 16. 6. 1901"
-      ]
-    },
-    {
-      "from": "pmb36300",
-      "to": "pmb41010",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 24. 7. 1906"
-      ]
-    },
-    {
-      "from": "pmb36300",
-      "to": "pmb959",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 11. 7. 1906"
-      ]
-    },
-    {
       "from": "pmb38096",
       "to": "pmb168934",
-      "weight": 2,
+      "weight": 1,
       "titles": [
-        "Georg Brandes an Arthur Schnitzler, 17. 5. 1901",
         "Georg Brandes an Arthur Schnitzler, 22. 5. 1901"
       ]
     },
@@ -594,15 +696,6 @@
       ]
     },
     {
-      "from": "pmb41075",
-      "to": "pmb168934",
-      "weight": 2,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 10. 5. [1901]",
-        "Georg Brandes an Arthur Schnitzler, 13. 5. [1901]"
-      ]
-    },
-    {
       "from": "pmb43471",
       "to": "pmb38096",
       "weight": 1,
@@ -616,14 +709,6 @@
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, 19. 10. 1911"
-      ]
-    },
-    {
-      "from": "pmb44205",
-      "to": "pmb988",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, [25. 6. 1908]"
       ]
     },
     {
@@ -643,27 +728,19 @@
       ]
     },
     {
+      "from": "pmb640",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 17. 5. 1901"
+      ]
+    },
+    {
       "from": "pmb842",
       "to": "pmb714",
       "weight": 1,
       "titles": [
         "Paul Goldmann, Eva Goldmann und Georg Brandes an Arthur Schnitzler, 26. 7. 1909"
-      ]
-    },
-    {
-      "from": "pmb906",
-      "to": "pmb168934",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 16. 3. 1898"
-      ]
-    },
-    {
-      "from": "pmb958",
-      "to": "pmb946",
-      "weight": 1,
-      "titles": [
-        "Edith Brandes an Arthur Schnitzler, 15. 7. 1901"
       ]
     }
   ]

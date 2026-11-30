@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-11-27Z</date>
+            <date>2026-11-30Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_10863.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -26433,12 +26433,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1912-02-14" n="02">14. 2. 1912</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1912-02-14">14. 2. 1912</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26541,7 +26541,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1912-05-15">15. 5. 1912</date>
-                     <placeName ref="#pmb462">Venedig</placeName>
+                     <placeName ref="#pmb310" evidence="external">Grand Hotel Bauer-Grünwald</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26566,13 +26566,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1912-05-23" n="03">23. 5. 1912</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1912-05-23" notAfter="1912-05-25">[23. 5. 1912
                   – 27. 5. 1912?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26923,12 +26923,12 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <persName ref="#pmb10860">Beer-Hofmann, Paula</persName>
                      <date when="1912-11-29" n="01">29. 11. 1912</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1912-11-29">29. 11. 1912</date>
-                     <placeName ref="#pmb168">Berlin</placeName>
+                     <placeName ref="#pmb208" evidence="conjecture">Kleines Theater</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -26945,7 +26945,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="telegramm"/>
-               <measure unit="zeichenanzahl" quantity="142"/>
+               <measure unit="zeichenanzahl" quantity="140"/>
             </item>
             <item corresp="L02115">
                <title level="a">Richard und Paula Beer-Hofmann an Arthur Schnitzler,
@@ -27696,7 +27696,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date notAfter="1914-07-15" notBefore="1914-07-01" n="01">[Erste Hälfte
                   Juli? 1914]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -28012,7 +28012,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1914-08-22" n="01">22. 8. 1914</date>
-                     <placeName ref="#pmb655">Hotel Kaiserkrone</placeName>
+                     <placeName ref="#pmb655" evidence="internal">Hotel Kaiserkrone</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1914-08-22">22. 8. [1914]</date>
@@ -28082,7 +28082,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1915-06-30" n="01">[30.? 6. 1915]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
@@ -28113,12 +28113,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1915-08-03" n="01">[3. 8. 1915]</date>
-                     <placeName ref="#pmb213">Bad Ischl</placeName>
+                     <placeName ref="#pmb655" evidence="conjecture">Hotel Kaiserkrone</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1915-08-03">[3. 8. 1915]</date>
-                     <placeName ref="#pmb213">Bad Ischl</placeName>
+                     <placeName ref="#pmb263384" evidence="conjecture">Villa Viola</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -28465,7 +28465,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1917-07-19" notAfter="1917-07-23">[19. 7. 1917
                   – 23. 7. 1917?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -28490,7 +28490,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1917-07-23" n="01">23. 7. 1917</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="delivered">
                      <date when="1917-07-25">25. 7. 1917</date>
@@ -28499,7 +28499,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1917-07-25">25. 7. 1917</date>
-                     <placeName ref="#pmb43462">Villa Kupferschmied</placeName>
+                     <placeName ref="#pmb43462" evidence="internal">Villa Kupferschmied</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -28627,7 +28627,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1918-04-12" n="01">12. 4. 1918</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1918-04-12">12. 4. 1918</date>
@@ -28636,7 +28636,7 @@
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1918-04-12" notAfter="1918-04-14">[12. 4. 1918
                   – 16. 4. 1918?]</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -28867,7 +28867,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1920-07-12" n="01">12. 7. 1920</date>
-                     <placeName ref="#pmb415">Bad Aussee</placeName>
+                     <placeName ref="#pmb415" evidence="internal">Bad Aussee</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -28898,7 +28898,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1920-07-16" n="01">16. 7. 1920</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1920-07-16">16. 7. 1920</date>
@@ -28933,12 +28933,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1921-01-29" n="01">29. 1. 1921</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1921-01-29" notAfter="1921-02-02">[29. 1. 1921
                   – 2. 2. 1921?]</date>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29037,9 +29038,9 @@
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
-                     <date evidence="conjecture" notBefore="1922-05-05" notAfter="1922-05-09">[5. 5. 1922
-                  – 9. 5. 1922?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <date evidence="conjecture" notBefore="1922-05-05" notAfter="1922-05-09">[5. 5. 1922 –
+            9. 5. 1922?]</date>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29056,7 +29057,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="brief"/>
-               <measure unit="zeichenanzahl" quantity="306"/>
+               <measure unit="zeichenanzahl" quantity="305"/>
             </item>
             <item corresp="L02382">
                <title level="a">Arthur Schnitzler an Richard Beer-Hofmann, 15. 5. 1922</title>
@@ -29099,13 +29100,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1922-07-28" n="01">28. 7. 1922</date>
-                     <placeName ref="#pmb53150">Feldafing</placeName>
+                     <placeName ref="#pmb53152" evidence="internal">Hotel Kaiserin Elisabeth [Feldafing]</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1922-07-29" notAfter="1922-08-02">[29. 7. 1922
                   – 2. 8. 1922?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29205,12 +29206,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1923-12-14" n="01">14. 12. 1923</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1923-12-14" notAfter="1923-12-16">[14. 12. 1923 – 18. 12. 1923?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29235,13 +29236,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1924-01-21" n="01">21. 1. 1924</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1924-01-21" notAfter="1924-01-23">[21. 1. 1924
                   – 25. 1. 1924?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29266,13 +29267,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1924-02-27" n="01">27. 2. 1924</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date evidence="conjecture" notBefore="1924-02-27" notAfter="1924-02-29">[27. 2. 1924
                   – 2. 3. 1924?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29507,7 +29508,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb13923">Beer-Hofmann, Gabriel</persName>
                      <date when="1926-10-12" n="01">12. 10. 1926</date>
-                     <placeName ref="#pmb506">Hamburg</placeName>
+                     <placeName ref="#pmb45924" evidence="internal">Hotel Reichshof</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -29537,13 +29538,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2668">Beer-Hofmann, Miriam</persName>
                      <date when="1927-06-08" n="01">8. 6. 1927</date>
-                     <placeName ref="#pmb168">Berlin</placeName>
+                     <placeName ref="#pmb168" evidence="internal">Berlin</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1927-06-09" notAfter="1927-06-13">[9. 6. 1927
                   – 13. 6. 1927?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29568,12 +29569,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1927-07-17" n="01">17. 7. 1927</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1927-07-17">17. 7. 1927</date>
-                     <placeName ref="#pmb235251">Hasenauerstraße 59</placeName>
+                     <placeName ref="#pmb235251" evidence="internal">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29598,12 +29599,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1927-07-17" n="02">17. 7. 1927</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1927-07-17">17. 7. 1927</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29698,7 +29699,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10863">Beer-Hofmann, Richard</persName>
                      <date when="1929-08-28" n="01">28. 8. 1929</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb235251" evidence="conjecture">Hasenauerstraße 59</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -29802,13 +29803,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1931-01-14" n="01">14. 1. 1931</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb13923">Beer-Hofmann, Gabriel</persName>
-                     <date evidence="conjecture" notBefore="1931-01-15" notAfter="1931-01-19">[15. 1. 1931
-                  – 19. 1. 1931?]</date>
-                     <placeName ref="#pmb44053">New York City</placeName>
+                     <date evidence="conjecture" notBefore="1931-01-20" notAfter="1931-01-30">[20. 1. 1931
+                  – 30. 1. 1931?]</date>
+                     <placeName ref="#pmb50094" evidence="internal">Mayflower Hotel</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10863">Beer-Hofmann, Richard</ref>
@@ -29825,7 +29826,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="brief"/>
-               <measure unit="zeichenanzahl" quantity="343"/>
+               <measure unit="zeichenanzahl" quantity="342"/>
             </item>
             <item corresp="L02548">
                <title level="a">Richard Beer-Hofmann an Arthur Schnitzler, 14. 9. 1931</title>

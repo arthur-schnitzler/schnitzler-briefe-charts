@@ -74,7 +74,7 @@
     {
       "id": "pmb168",
       "name": "Berlin",
-      "count": 8
+      "count": 7
     },
     {
       "id": "pmb168765",
@@ -117,9 +117,14 @@
       "count": 1
     },
     {
+      "id": "pmb208",
+      "name": "Kleines Theater",
+      "count": 1
+    },
+    {
       "id": "pmb213",
       "name": "Bad Ischl",
-      "count": 10
+      "count": 9
     },
     {
       "id": "pmb224",
@@ -139,7 +144,7 @@
     {
       "id": "pmb235251",
       "name": "Hasenauerstraße 59",
-      "count": 132
+      "count": 143
     },
     {
       "id": "pmb239882",
@@ -209,7 +214,7 @@
     {
       "id": "pmb263384",
       "name": "Villa Viola",
-      "count": 2
+      "count": 3
     },
     {
       "id": "pmb288554",
@@ -224,7 +229,7 @@
     {
       "id": "pmb310",
       "name": "Grand Hotel Bauer-Grünwald",
-      "count": 4
+      "count": 5
     },
     {
       "id": "pmb33",
@@ -657,11 +662,6 @@
       "count": 14
     },
     {
-      "id": "pmb44053",
-      "name": "New York City",
-      "count": 1
-    },
-    {
       "id": "pmb44097",
       "name": "Las Palmas de Gran Canaria",
       "count": 1
@@ -742,9 +742,14 @@
       "count": 1
     },
     {
+      "id": "pmb45924",
+      "name": "Hotel Reichshof",
+      "count": 1
+    },
+    {
       "id": "pmb462",
       "name": "Venedig",
-      "count": 4
+      "count": 3
     },
     {
       "id": "pmb465",
@@ -794,16 +799,16 @@
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 23
+      "count": 13
+    },
+    {
+      "id": "pmb50094",
+      "name": "Mayflower Hotel",
+      "count": 1
     },
     {
       "id": "pmb50112",
       "name": "Dahmsdorf",
-      "count": 1
-    },
-    {
-      "id": "pmb506",
-      "name": "Hamburg",
       "count": 1
     },
     {
@@ -922,8 +927,8 @@
       "count": 1
     },
     {
-      "id": "pmb53150",
-      "name": "Feldafing",
+      "id": "pmb53152",
+      "name": "Hotel Kaiserin Elisabeth [Feldafing]",
       "count": 1
     },
     {
@@ -1014,7 +1019,7 @@
     {
       "id": "pmb655",
       "name": "Hotel Kaiserkrone",
-      "count": 5
+      "count": 6
     },
     {
       "id": "pmb681",
@@ -1430,7 +1435,7 @@
     {
       "from": "pmb168815",
       "to": "pmb235251",
-      "weight": 10,
+      "weight": 15,
       "titles": [
         "Arthur Schnitzler an Richard Beer-Hofmann, 9. 10. 1910",
         "Arthur Schnitzler an Richard Beer-Hofmann, 23. 10. 1910",
@@ -1440,7 +1445,12 @@
         "Arthur Schnitzler an Richard Beer-Hofmann, 27. 12. 1910",
         "Arthur Schnitzler an Richard Beer-Hofmann, 15. 6. 1911",
         "Olga und Arthur Schnitzler an Richard Beer-Hofmann, 1. 12. 1911",
+        "Arthur Schnitzler an Richard Beer-Hofmann, 14. 2. 1912",
         "Arthur Schnitzler an Richard Beer-Hofmann, 12. 4. 1918",
+        "Arthur Schnitzler an Richard Beer-Hofmann, 29. 1. 1921",
+        "Arthur Schnitzler an Richard Beer-Hofmann, 14. 12. 1923",
+        "Arthur Schnitzler an Richard Beer-Hofmann, 21. 1. 1924",
+        "Arthur Schnitzler an Richard Beer-Hofmann, 27. 2. 1924",
         "Arthur Schnitzler an Richard Beer-Hofmann, 17. 7. 1927"
       ]
     },
@@ -1491,21 +1501,10 @@
     },
     {
       "from": "pmb168815",
-      "to": "pmb44053",
+      "to": "pmb50094",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Gabriel Beer-Hofmann, 14. 1. 1931"
-      ]
-    },
-    {
-      "from": "pmb168815",
-      "to": "pmb50",
-      "weight": 4,
-      "titles": [
-        "Arthur Schnitzler an Richard Beer-Hofmann, 14. 2. 1912",
-        "Arthur Schnitzler an Richard Beer-Hofmann, 14. 12. 1923",
-        "Arthur Schnitzler an Richard Beer-Hofmann, 21. 1. 1924",
-        "Arthur Schnitzler an Richard Beer-Hofmann, 27. 2. 1924"
       ]
     },
     {
@@ -1986,14 +1985,6 @@
     },
     {
       "from": "pmb213",
-      "to": "pmb213",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Richard Beer-Hofmann, [3. 8. 1915]"
-      ]
-    },
-    {
-      "from": "pmb213",
       "to": "pmb34401",
       "weight": 2,
       "titles": [
@@ -2232,7 +2223,7 @@
     },
     {
       "from": "pmb34050",
-      "to": "pmb462",
+      "to": "pmb310",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Richard Beer-Hofmann, 15. 5. 1912"
@@ -2901,8 +2892,8 @@
       ]
     },
     {
-      "from": "pmb53150",
-      "to": "pmb50",
+      "from": "pmb53152",
+      "to": "pmb235251",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Richard Beer-Hofmann, 28. 7. 1922"
@@ -2966,7 +2957,7 @@
     },
     {
       "from": "pmb58810",
-      "to": "pmb50",
+      "to": "pmb235251",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Richard Beer-Hofmann, 4. 5. 1922"
@@ -2996,6 +2987,14 @@
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Richard Beer-Hofmann, 5. 8. 1897"
+      ]
+    },
+    {
+      "from": "pmb655",
+      "to": "pmb263384",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Richard Beer-Hofmann, [3. 8. 1915]"
       ]
     },
     {
@@ -3497,8 +3496,16 @@
     },
     {
       "from": "pmb235251",
+      "to": "pmb147147",
+      "weight": 1,
+      "titles": [
+        "Richard Beer-Hofmann an Arthur Schnitzler, 28. 8. 1929"
+      ]
+    },
+    {
+      "from": "pmb235251",
       "to": "pmb168815",
-      "weight": 8,
+      "weight": 10,
       "titles": [
         "Richard Beer-Hofmann an Arthur Schnitzler, 23. 10. 1910",
         "Richard Beer-Hofmann an Arthur Schnitzler, 3. 11. 1910",
@@ -3507,7 +3514,9 @@
         "Richard Beer-Hofmann an Arthur Schnitzler, 5. 2. 1911",
         "Richard Beer-Hofmann an Arthur Schnitzler, 15. 6. 1911",
         "Richard Beer-Hofmann an Arthur Schnitzler, 9. 10. 1911",
-        "Richard Beer-Hofmann an Arthur Schnitzler, 14. 2. 1912"
+        "Richard Beer-Hofmann an Arthur Schnitzler, 14. 2. 1912",
+        "Richard Beer-Hofmann an Arthur Schnitzler, 23. 5. 1912",
+        "Richard Beer-Hofmann an Arthur Schnitzler, 17. 7. 1927"
       ]
     },
     {
@@ -3532,6 +3541,14 @@
         "Richard Beer-Hofmann an Arthur Schnitzler, 14. 5. 1910",
         "Richard Beer-Hofmann an Arthur Schnitzler, [17. 5. 1910]",
         "Richard Beer-Hofmann an Arthur Schnitzler, 19. 6. 1910"
+      ]
+    },
+    {
+      "from": "pmb235251",
+      "to": "pmb208",
+      "weight": 1,
+      "titles": [
+        "Richard und Paula Beer-Hofmann an Arthur Schnitzler, 29. 11. 1912"
       ]
     },
     {
@@ -4233,6 +4250,14 @@
       ]
     },
     {
+      "from": "pmb45924",
+      "to": "pmb168815",
+      "weight": 1,
+      "titles": [
+        "Gabriel Beer-Hofmann an Arthur Schnitzler, 12. 10. 1926"
+      ]
+    },
+    {
       "from": "pmb462",
       "to": "pmb168934",
       "weight": 1,
@@ -4278,22 +4303,6 @@
       ]
     },
     {
-      "from": "pmb506",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Gabriel Beer-Hofmann an Arthur Schnitzler, 12. 10. 1926"
-      ]
-    },
-    {
-      "from": "pmb50",
-      "to": "pmb147147",
-      "weight": 1,
-      "titles": [
-        "Richard Beer-Hofmann an Arthur Schnitzler, 28. 8. 1929"
-      ]
-    },
-    {
       "from": "pmb50",
       "to": "pmb167789",
       "weight": 2,
@@ -4305,19 +4314,9 @@
     {
       "from": "pmb50",
       "to": "pmb168",
-      "weight": 2,
+      "weight": 1,
       "titles": [
-        "Richard Beer-Hofmann an Arthur Schnitzler, [4. 11. 1896]",
-        "Richard und Paula Beer-Hofmann an Arthur Schnitzler, 29. 11. 1912"
-      ]
-    },
-    {
-      "from": "pmb50",
-      "to": "pmb168815",
-      "weight": 2,
-      "titles": [
-        "Richard Beer-Hofmann an Arthur Schnitzler, 23. 5. 1912",
-        "Richard Beer-Hofmann an Arthur Schnitzler, 17. 7. 1927"
+        "Richard Beer-Hofmann an Arthur Schnitzler, [4. 11. 1896]"
       ]
     },
     {
