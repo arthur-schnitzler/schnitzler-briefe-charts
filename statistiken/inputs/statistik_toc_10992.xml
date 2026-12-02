@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-11-30Z</date>
+            <date>2026-12-02Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_10992.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -2110,7 +2110,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1910-12-18" n="01">18. 12. 1910</date>
-                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb36300">Kopenhagen</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -2146,6 +2146,7 @@
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1911-01-19" notAfter="1911-01-23">[19. 1. 1911
                   – 23. 1. 1911?]</date>
+                     <placeName ref="#pmb36300">Kopenhagen</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2243,7 +2244,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1911-10-06" n="02">6. 10. 1911</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -2279,7 +2280,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1911-10-13" notAfter="1911-10-17">[13. 10. 1911 – 17. 10. 1911?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2304,7 +2305,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1911-10-19" n="01">19. 10. 1911</date>
-                     <placeName ref="#pmb43570">Dänemark</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -2334,13 +2335,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date notAfter="1911-12-02" when="1911-12-02" n="02">[2. 12.? 1911]</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1911-12-03" notAfter="1911-12-07">[3. 12. 1911
                   – 7. 12. 1911?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2425,7 +2426,8 @@
                      <ref subtype="next_letter"
                           type="withinCorrespondence"
                           source="correspondence_10992"
-                          target="L02100">Brandes an Schnitzler, [nach dem 16. 11. 1912]</ref>
+                          target="L02100">Brandes an Schnitzler, [nach dem
+                  16. 11. 1912]</ref>
                   </correspContext>
                </correspDesc>
                <objectType corresp="karte" ana="postkarte"/>
@@ -2437,12 +2439,14 @@
                <correspDesc>
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
-                     <date notBefore="1912-11-16" notAfter="1912-12-31" n="02">[nach dem 16. 11. 1912]</date>
+                     <date notBefore="1912-11-16" notAfter="1912-12-31" n="02">[nach dem
+                  16. 11. 1912]</date>
+                     <placeName ref="#pmb50" evidence="conjecture">Wien</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date notBefore="1912-11-16" notAfter="1912-12-31">[nach dem 16. 11. 1912]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb50" evidence="conjecture">Wien</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2472,16 +2476,18 @@
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1912-11-20" notAfter="1912-11-22">[20. 11. 1912 – 24. 11. 1912?]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb446" evidence="internal">Hotel Continental [Wien]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
-                     <ref subtype="previous_letter" type="withinCollection" target="L02100">Brandes an Schnitzler, [nach dem 16. 11. 1912]</ref>
+                     <ref subtype="previous_letter" type="withinCollection" target="L02100">Brandes an Schnitzler, [nach dem
+                  16. 11. 1912]</ref>
                      <ref subtype="next_letter" type="withinCollection" target="L02102">Brandes an Schnitzler, 20. 11. 1912</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
                           source="correspondence_10992"
-                          target="L02100">Brandes an Schnitzler, [nach dem 16. 11. 1912]</ref>
+                          target="L02100">Brandes an Schnitzler, [nach dem
+                  16. 11. 1912]</ref>
                      <ref subtype="next_letter"
                           type="withinCorrespondence"
                           source="correspondence_10992"
@@ -2497,12 +2503,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1912-11-20" n="02">20. 11. 1912</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb446" evidence="conjecture">Hotel Continental [Wien]</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1912-11-20" notAfter="1912-11-22">[20. 11. 1912 – 24. 11. 1912?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2532,12 +2538,12 @@
                   <correspAction type="redirected">
                      <date evidence="conjecture" notBefore="1913-02-28" notAfter="1913-03-04">[28. 2. 1913
                   – 4. 3. 1913?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1913-03-05" evidence="external">5. 3. 1913</date>
-                     <placeName ref="#pmb1135">Grand Hotel Metropol</placeName>
+                     <placeName ref="#pmb1135" evidence="external">Grand Hotel Metropol</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2601,9 +2607,8 @@
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
-                     <date evidence="conjecture" notBefore="1914-08-04" notAfter="1914-08-08">[4. 8. 1914
-                  – 8. 8. 1914?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <date evidence="external" when="1914-08-23">23. 8. 1914</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2628,13 +2633,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1914-08-23" n="01">23. 8. 1914</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="conjecture" notBefore="1914-08-24" notAfter="1914-08-28">[24. 8. 1914
-                  – 28. 8. 1914?]</date>
-                     <placeName evidence="conjecture" ref="#pmb213">Bad Ischl</placeName>
+                     <date evidence="external" when="1914-09-10">10. 9. 1914</date>
+                     <placeName ref="#pmb168815" evidence="external">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2698,6 +2702,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1914-10-20" notAfter="1914-10-24">[20. 10. 1914 – 24. 10. 1914?]</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2714,7 +2719,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="brief"/>
-               <measure unit="zeichenanzahl" quantity="4634"/>
+               <measure unit="zeichenanzahl" quantity="4633"/>
             </item>
             <item corresp="L02200">
                <title level="a">Arthur Schnitzler an Georg Brandes, 18. 12. 1914</title>
@@ -2825,13 +2830,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1915-12-04" n="01">4. 12. 1915</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="conjecture" notBefore="1915-12-05" notAfter="1915-12-09">[5. 12. 1915
-                  – 9. 12. 1915?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <date evidence="external" when="1915-12-08">9. 12. 1915</date>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2860,8 +2864,9 @@
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
-                     <date evidence="conjecture" notBefore="1915-12-09" notAfter="1915-12-13">[9. 12. 1915
+                     <date evidence="conjecture" notBefore="1915-12-10" notAfter="1915-12-13">[10. 12. 1915
                   – 13. 12. 1915?]</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2886,12 +2891,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1915-12-13" n="01">13. 12. 1915</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1915-12-14" notAfter="1915-12-18">[14. 12. 1915 – 18. 12. 1915?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -2920,7 +2925,8 @@
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
-                     <date evidence="conjecture" notBefore="1915-12-22" notAfter="1915-12-26">[22. 12. 1915 – 26. 12. 1915?]</date>
+                     <date evidence="conjecture" notBefore="1915-12-23" notAfter="1915-12-28">[23. 12. 1915 – 28. 12. 1915?]</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3020,7 +3026,7 @@
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1918-08-03" notAfter="1918-08-07">[3. 8. 1918
                   – 7. 8. 1918?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3045,6 +3051,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1918-09-18" n="01">18. 9. 1918</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -3075,13 +3082,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1918-11-30" n="01">30. 11. 1918</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1918-12-01" notAfter="1918-12-05">[1. 12. 1918
                   – 5. 12. 1918?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3107,13 +3114,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1920-06-13" n="01">13. 6. 1920</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1920-06-14" notAfter="1920-06-18">[14. 6. 1920
                   – 18. 6. 1920?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3144,7 +3151,7 @@
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1920-08-17" notAfter="1920-08-21">[17. 8. 1920
                   – 21. 8. 1920?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3239,12 +3246,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1921-12-28" n="01">28. 12. 1921</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1921-12-29" notAfter="1922-01-02">[29. 12. 1921 – 2. 1. 1922?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3269,6 +3276,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1922-01-05" n="01">5. 1. 1922</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -3299,13 +3307,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1922-01-30" n="01">30. 1. 1922</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1922-01-31" notAfter="1922-02-04">[31. 1. 1922
                   – 4. 2. 1922?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3330,12 +3338,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1922-05-15" n="03">15. 5. 1922</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" when="1922-05-19">[19. 5. 1922?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3359,13 +3367,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1922-06-07" n="01">7. 6. 1922</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1922-06-08" notAfter="1922-06-12">[8. 6. 1922
                   – 12. 6. 1922?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3396,7 +3404,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1923-05-11" notAfter="1923-05-12">[11. 5. 1923
                   – 12. 5. 1923?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb58094" evidence="conjecture">Hotel Phönix</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3529,12 +3537,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1924-12-10" n="01">10. 12. 1924</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1924-12-11" notAfter="1924-12-15">[11. 12. 1924 – 15. 12. 1924?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3563,7 +3571,8 @@
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
-                     <date evidence="conjecture" notBefore="1924-12-14" notAfter="1924-12-18">[14. 12. 1924 – 18. 12. 1924?]</date>
+                     <date evidence="conjecture" notBefore="1924-12-15" notAfter="1924-12-19">[15. 12. 1924 – 19. 12. 1924?]</date>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3588,13 +3597,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1925-02-11" n="01">11. 2. 1925</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1925-02-12" notAfter="1925-02-16">[12. 2. 1925
                   – 16. 2. 1925?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3625,7 +3634,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1925-02-18" notAfter="1925-02-22">[18. 2. 1925
                   – 22. 2. 1925?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3694,7 +3703,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1925-03-02" notAfter="1925-03-06">[2. 3. 1925
                   – 6. 3. 1925?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3754,13 +3763,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1925-05-22" n="01">22. 5. 1925</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb5558">Rung, Gertrud</persName>
                      <date evidence="conjecture" notBefore="1925-05-23" notAfter="1925-05-27">[23. 5. 1925
                   – 27. 5. 1925?]</date>
-                     <placeName ref="#pmb30">Salzburg</placeName>
+                     <placeName ref="#pmb230" evidence="external">Österreichischer Hof</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3785,13 +3794,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb5558">Rung, Gertrud</persName>
                      <date when="1925-05-24" n="01">24. 5. 1925</date>
-                     <placeName ref="#pmb30">Salzburg</placeName>
+                     <placeName ref="#pmb230">Österreichischer Hof</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1925-05-25" notAfter="1925-05-29">[25. 5. 1925
                   – 29. 5. 1925?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3851,15 +3860,15 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1925-06-21" n="01">21. 6. 1925</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="redirected">
                      <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="external" notBefore="1925-06-25" notAfter="1925-07-03">[25. 6. 1925 – 3. 7. 1925?]</date>
-                     <placeName ref="#pmb233170">Hotel Greif</placeName>
+                     <date evidence="external" when="1925-06-26">26. 6. 1925</date>
+                     <placeName ref="#pmb233170" evidence="external">Hotel Greif</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3884,12 +3893,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1925-07-07" n="01">7. 7. 1925</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1925-07-08" notAfter="1925-07-12">[8. 7. 1925 – 12. 7. 1925?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3914,13 +3923,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1925-07-12" n="01">12. 7. 1925</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1925-07-13" notAfter="1925-07-17">[13. 7. 1925
                   – 17. 7. 1925?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -3982,12 +3991,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1925-12-30" n="01">30. 12. 1925</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="conjecture" notBefore="1925-12-31" notAfter="1926-01-04">[31. 12. 1925 – 4. 1. 1926?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <date evidence="conjecture" notBefore="1925-12-31" notAfter="1926-01-03">[31. 12. 1925 – 3. 1. 1926?]</date>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -4049,13 +4058,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1926-01-03" n="01">3. 1. 1926</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date evidence="conjecture" notBefore="1926-01-04" notAfter="1926-01-08">[4. 1. 1926
                   – 8. 1. 1926?]</date>
-                     <placeName ref="#pmb36300">Kopenhagen</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -4080,15 +4089,15 @@
                   <correspAction type="sent">
                      <persName ref="#pmb10992">Brandes, Georg</persName>
                      <date when="1926-04-21" n="01">21. 4. 1926</date>
-                     <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+                     <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
                   </correspAction>
                   <correspAction type="redirected">
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb168815">Wien</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="external" when="1926-05-12">12. 5. 1926</date>
-                     <placeName ref="#pmb168">Berlin</placeName>
+                     <date evidence="external" when="1926-05-11">11. 5. 1926</date>
+                     <placeName ref="#pmb245" evidence="conjecture">Hotel Esplanade [Berlin]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>

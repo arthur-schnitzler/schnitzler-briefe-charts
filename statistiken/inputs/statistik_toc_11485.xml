@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-11-30Z</date>
+            <date>2026-12-02Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_11485.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -50,7 +50,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1888-12-10">10. 12. 1888</date>
-                     <placeName ref="#pmb168768">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
+                     <placeName ref="#pmb168768" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_4986">Mamroth, Fedor</ref>
@@ -82,7 +82,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-06-14" notAfter="1889-06-16">[14. 6. 1889
                   – 18. 6. 1889?]</date>
-                     <placeName ref="#pmb168768">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
+                     <placeName ref="#pmb168768" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -113,7 +113,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-06-18" notAfter="1889-06-20">[18. 6. 1889
                   – 22. 6. 1889?]</date>
-                     <placeName ref="#pmb168768">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
+                     <placeName ref="#pmb168768" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -144,7 +144,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-06-25" notAfter="1889-06-27">[25. 6. 1889
                   – 29. 6. 1889?]</date>
-                     <placeName ref="#pmb168768">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
+                     <placeName ref="#pmb168768" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -206,7 +206,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-08-06" notAfter="1889-08-08">[6. 8. 1889
                   – 10. 8. 1889?]</date>
-                     <placeName ref="#pmb715">Hotel Kaiserin Elisabeth [Bad Ischl]</placeName>
+                     <placeName ref="#pmb715" evidence="conjecture">Hotel Kaiserin Elisabeth [Bad Ischl]</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -236,7 +236,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-10-21" notAfter="1889-10-23">[21. 10. 1889 – 25. 10. 1889?]</date>
-                     <placeName ref="#pmb168768">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
+                     <placeName ref="#pmb168768" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Burgring 1</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -267,7 +267,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-12-06" notAfter="1889-12-08">[6. 12. 1889
                   – 10. 12. 1889?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -298,7 +298,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1889-12-07" notAfter="1889-12-03">[7. 12. 1889
                   – 9. 12. 1889?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -323,12 +323,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1890-04-27" n="01">[27. 4. 1890]</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb50" evidence="conjecture">Wien</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1890-04-27">[27. 4. 1890]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -358,7 +358,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1890-08-12" notAfter="1890-08-16">[12. 8. 1890 – 16. 8. 1890?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -389,7 +389,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1890-08-19" notAfter="1890-08-23">[19. 8. 1890
                   – 23. 8. 1890?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -420,7 +420,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1890-09-25" notAfter="1890-09-27">[25. 9. 1890
                   – 29. 9. 1890?]</date>
-                     <placeName ref="#pmb230">Österreichischer Hof</placeName>
+                     <placeName ref="#pmb230" evidence="conjecture">Österreichischer Hof</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -450,7 +450,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1890-10-02">2. 10. 1890</date>
-                     <placeName ref="#pmb30">Salzburg</placeName>
+                     <placeName ref="#pmb230" evidence="conjecture">Österreichischer Hof</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -475,12 +475,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1890-12-20" n="01">20. 12. 1890</date>
-                     <placeName ref="#pmb50">Wien</placeName>
+                     <placeName ref="#pmb302" evidence="internal">Mariahilfer Straße</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1890-12-20" notAfter="1890-12-22">[20. 12. 1890 – 24. 12. 1890?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -539,7 +539,7 @@
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1891-01-08">8. 1. 1891</date>
-                     <placeName ref="#pmb365357">1/1 Telegraphen-Central-Station C.R.</placeName>
+                     <placeName ref="#pmb290824">1/1 Telegraphen-Central-Station C.R.</placeName>
                   </correspAction>
                   <correspAction type="delivered">
                      <date when="1891-01-08">8. 1. 1891</date>
@@ -578,7 +578,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1891-04-08">8. 4. 1891</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -609,7 +609,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-04-28" notAfter="1891-05-02">[28. 4. 1891
                   – 2. 5. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -678,7 +678,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-05-17" notAfter="1891-05-21">[17. 5. 1891
                   – 21. 5. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -703,13 +703,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-06-09" n="01">9. 6. [1891]</date>
-                     <placeName ref="#pmb862">Brüssel</placeName>
+                     <placeName ref="#pmb630591">21, rue des Plantes</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-06-10" notAfter="1891-06-14">[10. 6. 1891
                   – 14. 6. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -848,13 +848,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-08-04" n="01">4. 8. 1891</date>
-                     <placeName ref="#pmb862">Brüssel</placeName>
+                     <placeName ref="#pmb630591" evidence="conjecture">21, rue des Plantes</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-08-05" notAfter="1891-08-09">[5. 8. 1891
                   – 9. 8. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -879,12 +879,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-10-27" n="01">27. 10. 1891</date>
-                     <placeName ref="#pmb862">Brüssel</placeName>
+                     <placeName ref="#pmb630591">21, rue des Plantes</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-10-28" notAfter="1891-11-01">[28. 10. 1891 – 1. 11. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -909,12 +909,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-11-15" n="01">15. 11. 1891</date>
-                     <placeName ref="#pmb862">Brüssel</placeName>
+                     <placeName ref="#pmb630591">21, rue des Plantes</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-11-16" notAfter="1891-11-20">[16. 11. 1891 – 20. 11. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -939,12 +939,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-11-22" n="01">22. 11. [1891]</date>
-                     <placeName ref="#pmb862">Brüssel</placeName>
+                     <placeName ref="#pmb630591">21, rue des Plantes</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-11-23" notAfter="1891-11-27">[23. 11. 1891 – 27. 11. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1007,7 +1007,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-12-03" n="02">3. 12. 1891</date>
-                     <placeName ref="#pmb40415">rue Vivienne</placeName>
+                     <placeName ref="#pmb630595">51, rue Vivienne</placeName>
                   </correspAction>
                   <correspAction type="transmitted">
                      <date when="1891-12-03">3. 12. 1891</date>
@@ -1045,12 +1045,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-12-12" n="02">12. 12. [1891]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630595">51, rue Vivienne</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-12-13" notAfter="1891-12-17">[13. 12. 1891 – 17. 12. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1075,12 +1075,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1891-12-18" n="01">18. 12. [1891]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb89588" evidence="internal">Café de la Paix</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-12-19" notAfter="1891-12-23">[19. 12. 1891 – 23. 12. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1110,7 +1110,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-12-19" notAfter="1891-12-23">[19. 12. 1891 – 23. 12. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1140,7 +1140,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1891-12-25" notAfter="1891-12-29">[25. 12. 1891 – 29. 12. 1891?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1166,13 +1166,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-04-23" n="01">23. 4. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-04-24" notAfter="1892-04-28">[24. 4. 1892
                   – 28. 4. 1892?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1197,12 +1197,12 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-06-24" n="01">24. 6. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1892-06-28">28. 6. 1892</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1227,13 +1227,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-06-27" n="01">27. 6. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-06-28" notAfter="1892-07-02">[28. 6. 1892
                   – 2. 7. 1892?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1258,13 +1258,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-07-19" n="02">19. 7. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-07-20" notAfter="1892-07-24">[20. 7. 1892
                   – 24. 7. 1892?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1327,13 +1327,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-08-15" n="01">5. 8. [1892]</date>
-                     <placeName ref="#pmb62045">Biarritz</placeName>
+                     <placeName ref="#pmb630629">Palais Bellevue</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-08-16" notAfter="1892-08-20">[16. 8. 1892
                   – 20. 8. 1892?]</date>
-                     <placeName ref="#pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
+                     <placeName ref="#pmb167789" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1358,7 +1358,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-10-09" n="01">9. 10. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -1388,13 +1388,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1892-11-02" n="01">2. 11. [1892]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-11-03" notAfter="1892-11-07">[3. 11. 1892
                   – 7. 11. 1892?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1424,7 +1424,7 @@
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1892-12-25" notAfter="1892-12-29">[25. 12. 1892 – 29. 12. 1892?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1449,13 +1449,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-02-06" n="01">6. 2. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-02-07" notAfter="1893-02-11">[7. 2. 1893
                   – 11. 2. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1480,13 +1480,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-02-25" n="01">25. 2. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-02-26" notAfter="1893-03-02">[26. 2. 1893
                   – 2. 3. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1511,13 +1511,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-05-04" n="01">4. 5. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-05-05" notAfter="1893-05-09">[5. 5. 1893
                   – 9. 5. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1542,7 +1542,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-05-09" n="01">9. 5. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -1573,13 +1573,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-05-17" n="01">17. 5. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-05-18" notAfter="1893-05-22">[18. 5. 1893
                   – 22. 5. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1610,7 +1610,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-06-04" notAfter="1893-06-08">[4. 6. 1893
                   – 8. 6. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1643,7 +1643,7 @@
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-06-05" notAfter="1893-06-09">[5. 6. 1893
                   – 9. 6. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1677,13 +1677,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-08-08" n="01">8. 8. 1893</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-08-09" notAfter="1893-08-13">[9. 8. 1893
                   – 13. 8. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1708,13 +1708,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-08-18" n="02">18. 8. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-08-19" notAfter="1893-08-23">[19. 8. 1893
                   – 23. 8. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1739,7 +1739,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-08-23" n="01">23. 8. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -1770,7 +1770,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-09-04" n="01">4. 9. [1893]</date>
-                     <placeName ref="#pmb89841">Isola Bella</placeName>
+                     <placeName ref="#pmb630658">Albergo Delfino</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
@@ -1839,13 +1839,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-09-14" n="01">14. 9. [1893]</date>
-                     <placeName ref="#pmb30">Salzburg</placeName>
+                     <placeName ref="#pmb93043">Hotel Goldenes Horn</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-09-15" notAfter="1893-09-19">[15. 9. 1893
                   – 19. 9. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -1870,13 +1870,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1893-09-27" n="01">27. 9. [1893]</date>
-                     <placeName ref="#pmb182">Paris</placeName>
+                     <placeName ref="#pmb630615">75, rue de Richelieu</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1893-09-28" notAfter="1893-10-02">[28. 9. 1893
                   – 2. 10. 1893?]</date>
-                     <placeName ref="#pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
+                     <placeName ref="#pmb167782" evidence="conjecture">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -2441,7 +2441,7 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11485">Goldmann, Paul</persName>
                      <date when="1894-05-01" n="01">1. 5. [1894]</date>
-                     <placeName ref="#pmb42671">Paris</placeName>
+                     <placeName ref="#pmb42671">24, rue Feydeau</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>

@@ -84,7 +84,7 @@
     {
       "id": "pmb168",
       "name": "Berlin",
-      "count": 2
+      "count": 1
     },
     {
       "id": "pmb168815",
@@ -107,14 +107,9 @@
       "count": 2
     },
     {
-      "id": "pmb213",
-      "name": "Bad Ischl",
-      "count": 1
-    },
-    {
       "id": "pmb230",
       "name": "Österreichischer Hof",
-      "count": 1
+      "count": 3
     },
     {
       "id": "pmb233170",
@@ -127,9 +122,14 @@
       "count": 41
     },
     {
+      "id": "pmb245",
+      "name": "Hotel Esplanade [Berlin]",
+      "count": 1
+    },
+    {
       "id": "pmb30",
       "name": "Salzburg",
-      "count": 3
+      "count": 1
     },
     {
       "id": "pmb333628",
@@ -139,7 +139,7 @@
     {
       "id": "pmb36300",
       "name": "Kopenhagen",
-      "count": 25
+      "count": 15
     },
     {
       "id": "pmb36456",
@@ -154,7 +154,7 @@
     {
       "id": "pmb405596",
       "name": "Strandboulevarden 27",
-      "count": 22
+      "count": 39
     },
     {
       "id": "pmb41010",
@@ -172,11 +172,6 @@
       "count": 1
     },
     {
-      "id": "pmb43570",
-      "name": "Dänemark",
-      "count": 1
-    },
-    {
       "id": "pmb44097",
       "name": "Las Palmas de Gran Canaria",
       "count": 1
@@ -187,6 +182,11 @@
       "count": 1
     },
     {
+      "id": "pmb446",
+      "name": "Hotel Continental [Wien]",
+      "count": 2
+    },
+    {
       "id": "pmb467",
       "name": "Villa Heufler",
       "count": 2
@@ -194,7 +194,12 @@
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 2
+      "count": 1
+    },
+    {
+      "id": "pmb58094",
+      "name": "",
+      "count": 1
     },
     {
       "id": "pmb640",
@@ -233,7 +238,7 @@
     },
     {
       "from": "pmb1138",
-      "to": "pmb36300",
+      "to": "pmb405596",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Georg Brandes, 3. 8. 1914"
@@ -258,53 +263,51 @@
     {
       "from": "pmb168815",
       "to": "pmb230",
-      "weight": 1,
+      "weight": 2,
       "titles": [
+        "Arthur Schnitzler an Gertrud Rung, 22. 5. 1925",
         "Arthur Schnitzler an Gertrud Rung, 2. 6. 1925"
       ]
     },
     {
       "from": "pmb168815",
-      "to": "pmb30",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Gertrud Rung, 22. 5. 1925"
-      ]
-    },
-    {
-      "from": "pmb168815",
       "to": "pmb36300",
-      "weight": 15,
+      "weight": 6,
       "titles": [
-        "Arthur Schnitzler an Georg Brandes, 12. 10. 1911",
+        "Arthur Schnitzler an Georg Brandes, 19. 1. 1911",
         "Arthur Schnitzler an Georg Brandes, 18. 12. 1914",
         "Arthur Schnitzler an Georg Brandes, 8. 1. 1915",
-        "Arthur Schnitzler an Georg Brandes, 2. 8. 1918",
-        "Arthur Schnitzler an Georg Brandes, 30. 11. 1918",
-        "Arthur Schnitzler an Georg Brandes, 16. 8. 1920",
         "Arthur Schnitzler an Georg Brandes, 21. 8. 1920",
-        "Arthur Schnitzler an Georg Brandes, 28. 12. 1921",
-        "Arthur Schnitzler an Georg Brandes, 30. 1. 1922",
-        "Arthur Schnitzler an Georg Brandes, 7. 6. 1922",
         "Arthur Schnitzler an Georg Brandes, 4. 1. 1924",
-        "Arthur Schnitzler an Georg Brandes, 11. 2. 1925",
-        "Arthur Schnitzler an Gertrud Rung, 9. 3. 1925",
-        "Arthur Schnitzler an Georg Brandes, 7. 7. 1925",
-        "Arthur Schnitzler an Georg Brandes, 3. 1. 1926"
+        "Arthur Schnitzler an Gertrud Rung, 9. 3. 1925"
       ]
     },
     {
       "from": "pmb168815",
       "to": "pmb405596",
-      "weight": 2,
+      "weight": 16,
       "titles": [
+        "Arthur Schnitzler an Georg Brandes, 12. 10. 1911",
+        "Arthur Schnitzler an Georg Brandes, 20. 10. 1914",
+        "Arthur Schnitzler an Georg Brandes, 9. 12. 1915",
+        "Arthur Schnitzler an Georg Brandes, 22. 12. 1915",
+        "Arthur Schnitzler an Georg Brandes, 2. 8. 1918",
+        "Arthur Schnitzler an Georg Brandes, 30. 11. 1918",
+        "Arthur Schnitzler an Georg Brandes, 16. 8. 1920",
+        "Arthur Schnitzler an Georg Brandes, 28. 12. 1921",
+        "Arthur Schnitzler an Georg Brandes, 30. 1. 1922",
+        "Arthur Schnitzler an Georg Brandes, 7. 6. 1922",
+        "Arthur Schnitzler an Georg Brandes, 14. 12. 1924",
+        "Arthur Schnitzler an Georg Brandes, 11. 2. 1925",
         "Arthur Schnitzler an Georg Brandes, 22. 2. 1925",
-        "Arthur Schnitzler an Georg Brandes, 2[7?]. 7. 1925"
+        "Arthur Schnitzler an Georg Brandes, 7. 7. 1925",
+        "Arthur Schnitzler an Georg Brandes, 2[7?]. 7. 1925",
+        "Arthur Schnitzler an Georg Brandes, 3. 1. 1926"
       ]
     },
     {
       "from": "pmb168815",
-      "to": "pmb50",
+      "to": "pmb446",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Georg Brandes, 20. 11. 1912"
@@ -526,7 +529,7 @@
     },
     {
       "from": "pmb1152",
-      "to": "pmb36300",
+      "to": "pmb58094",
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, [11. 5. 1923]"
@@ -538,6 +541,14 @@
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, 11. 6. 1923"
+      ]
+    },
+    {
+      "from": "pmb230",
+      "to": "pmb168815",
+      "weight": 1,
+      "titles": [
+        "Gertrud Rung an Arthur Schnitzler, 24. 5. 1925"
       ]
     },
     {
@@ -605,18 +616,11 @@
       ]
     },
     {
-      "from": "pmb30",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Gertrud Rung an Arthur Schnitzler, 24. 5. 1925"
-      ]
-    },
-    {
       "from": "pmb36300",
       "to": "pmb168815",
-      "weight": 3,
+      "weight": 4,
       "titles": [
+        "Georg Brandes an Arthur Schnitzler, 18. 12. 1910",
         "Gertrud Rung an Arthur Schnitzler, 17. 2. 1925",
         "Gertrud Rung an Arthur Schnitzler, 1. 3. 1925",
         "Gertrud Rung an Arthur Schnitzler, 30. 12. 1925"
@@ -642,28 +646,23 @@
     },
     {
       "from": "pmb405596",
-      "to": "pmb168",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 21. 4. 1926"
-      ]
-    },
-    {
-      "from": "pmb405596",
       "to": "pmb168815",
-      "weight": 16,
+      "weight": 19,
       "titles": [
-        "Georg Brandes an Arthur Schnitzler, 18. 12. 1910",
         "Georg Brandes an Arthur Schnitzler, 6. 10. 1911",
+        "Georg Brandes an Arthur Schnitzler, 19. 10. 1911",
         "Georg Brandes an Arthur Schnitzler, [2. 12.? 1911]",
+        "Georg Brandes an Arthur Schnitzler, 23. 8. 1914",
         "Georg Brandes an Arthur Schnitzler, 18. 10. 1914",
         "Georg Brandes an Arthur Schnitzler, 23. 12. 1914",
         "Georg Brandes an Arthur Schnitzler, 4. 12. 1915",
         "Georg Brandes an Arthur Schnitzler, 13. 12. 1915",
         "Georg Brandes an Arthur Schnitzler, 28. 9. 1917",
         "Georg Brandes an Arthur Schnitzler, 19. 12. 1917",
+        "Georg Brandes an Arthur Schnitzler, 18. 9. 1918",
         "Georg Brandes an Arthur Schnitzler, 13. 6. 1920",
         "Georg Brandes an Arthur Schnitzler, 17. 8. 1920",
+        "Georg Brandes an Arthur Schnitzler, 5. 1. 1922",
         "Georg Brandes an Arthur Schnitzler, 15. 5. 1922",
         "Georg Brandes an Arthur Schnitzler, 10. 12. 1924",
         "Georg Brandes an Arthur Schnitzler, 12. 7. 1925",
@@ -673,18 +672,18 @@
     },
     {
       "from": "pmb405596",
-      "to": "pmb213",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 23. 8. 1914"
-      ]
-    },
-    {
-      "from": "pmb405596",
       "to": "pmb233170",
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, 21. 6. 1925"
+      ]
+    },
+    {
+      "from": "pmb405596",
+      "to": "pmb245",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes an Arthur Schnitzler, 21. 4. 1926"
       ]
     },
     {
@@ -704,14 +703,6 @@
       ]
     },
     {
-      "from": "pmb43570",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Georg Brandes an Arthur Schnitzler, 19. 10. 1911"
-      ]
-    },
-    {
       "from": "pmb44328",
       "to": "pmb168815",
       "weight": 1,
@@ -720,11 +711,19 @@
       ]
     },
     {
-      "from": "pmb50",
+      "from": "pmb446",
       "to": "pmb168815",
       "weight": 1,
       "titles": [
         "Georg Brandes an Arthur Schnitzler, 20. 11. 1912"
+      ]
+    },
+    {
+      "from": "pmb50",
+      "to": "pmb50",
+      "weight": 1,
+      "titles": [
+        "Georg Brandes: Widmungsexemplar Armand Carrel für Arthur Schnitzler, [nach dem 16. 11. 1912]"
       ]
     },
     {

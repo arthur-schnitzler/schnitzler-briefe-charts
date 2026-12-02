@@ -1677,10 +1677,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Strandboulevarden 27",
-        "ref": "pmb405596",
-        "lat": 55.700269,
-        "lon": 12.589297
+        "name": "Kopenhagen",
+        "ref": "pmb36300",
+        "lat": 55.67594,
+        "lon": 12.56553
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -1708,7 +1708,12 @@
         "lat": 48.23188,
         "lon": 16.33716
       },
-      "to": null
+      "to": {
+        "name": "Kopenhagen",
+        "ref": "pmb36300",
+        "lat": 55.67594,
+        "lon": 12.56553
+      }
     },
     {
       "id": "L02016",
@@ -1808,10 +1813,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -1828,10 +1833,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Dänemark",
-        "ref": "pmb43570",
-        "lat": 56.0,
-        "lon": 10.0
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -1931,12 +1936,17 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
+      },
       "to": {
-        "name": "Sternwartestraße 71",
-        "ref": "pmb168815",
-        "lat": 48.23188,
-        "lon": 16.33716
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
       }
     },
     {
@@ -1959,10 +1969,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hotel Continental [Wien]",
+        "ref": "pmb446",
+        "lat": 48.2129,
+        "lon": 16.37971
       }
     },
     {
@@ -1979,10 +1989,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hotel Continental [Wien]",
+        "ref": "pmb446",
+        "lat": 48.2129,
+        "lon": 16.37971
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -2063,10 +2073,10 @@
         "lon": 9.85759
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2089,10 +2099,10 @@
         "lon": 12.589297
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Sternwartestraße 71",
+        "ref": "pmb168815",
+        "lat": 48.23188,
+        "lon": 16.33716
       }
     },
     {
@@ -2140,7 +2150,12 @@
         "lat": 48.23188,
         "lon": 16.33716
       },
-      "to": null
+      "to": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      }
     },
     {
       "id": "L02200",
@@ -2265,7 +2280,12 @@
         "lat": 48.23188,
         "lon": 16.33716
       },
-      "to": null
+      "to": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      }
     },
     {
       "id": "L02223",
@@ -2312,7 +2332,12 @@
         "lat": 48.23188,
         "lon": 16.33716
       },
-      "to": null
+      "to": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      }
     },
     {
       "id": "L02274",
@@ -2386,10 +2411,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2405,7 +2430,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      },
       "to": {
         "name": "Sternwartestraße 71",
         "ref": "pmb168815",
@@ -2433,10 +2463,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2485,10 +2515,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2563,10 +2593,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2582,7 +2612,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      },
       "to": {
         "name": "Sternwartestraße 71",
         "ref": "pmb168815",
@@ -2610,10 +2645,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2662,10 +2697,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2688,10 +2723,10 @@
         "lon": 12.53213
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "",
+        "ref": "pmb58094",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -2817,7 +2852,12 @@
         "lat": 48.23188,
         "lon": 16.33716
       },
-      "to": null
+      "to": {
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
+      }
     },
     {
       "id": "L02432",
@@ -2839,10 +2879,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -2969,10 +3009,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Salzburg",
-        "ref": "pmb30",
-        "lat": 47.80067,
-        "lon": 13.04532
+        "name": "Österreichischer Hof",
+        "ref": "pmb230",
+        "lat": 47.802045,
+        "lon": 13.043401
       }
     },
     {
@@ -2989,10 +3029,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Salzburg",
-        "ref": "pmb30",
-        "lat": 47.80067,
-        "lon": 13.04532
+        "name": "Österreichischer Hof",
+        "ref": "pmb230",
+        "lat": 47.802045,
+        "lon": 13.043401
       },
       "to": {
         "name": "Sternwartestraße 71",
@@ -3073,10 +3113,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -3203,10 +3243,10 @@
         "lon": 16.33716
       },
       "to": {
-        "name": "Kopenhagen",
-        "ref": "pmb36300",
-        "lat": 55.67594,
-        "lon": 12.56553
+        "name": "Strandboulevarden 27",
+        "ref": "pmb405596",
+        "lat": 55.700269,
+        "lon": 12.589297
       }
     },
     {
@@ -3229,10 +3269,10 @@
         "lon": 12.589297
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Esplanade [Berlin]",
+        "ref": "pmb245",
+        "lat": 52.51,
+        "lon": 13.374444
       }
     },
     {
