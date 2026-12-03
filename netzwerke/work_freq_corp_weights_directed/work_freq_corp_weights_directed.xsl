@@ -20,9 +20,9 @@
     <xsl:variable name="editions"
         select="collection('../../data/editions/?select=L*.xml')"/>
 
-    <!-- path to listwork.xml -->
+    <!-- path to listbibl.xml -->
     <xsl:variable name="listwork"
-        select="document('../../data/indices/listwork.xml')"/>
+        select="document('../../data/indices/listbibl.xml')"/>
 
     <!-- csv variables -->
     <xsl:variable name="quote" select="'&quot;'"/>
