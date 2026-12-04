@@ -7,6 +7,11 @@
       "count": 1
     },
     {
+      "id": "pmb1091",
+      "name": "Badehotellet",
+      "count": 1
+    },
+    {
       "id": "pmb1138",
       "name": "Cresta Palace",
       "count": 1
@@ -54,7 +59,7 @@
     {
       "id": "pmb168934",
       "name": "Frankgasse 1",
-      "count": 171
+      "count": 170
     },
     {
       "id": "pmb168940",
@@ -69,7 +74,7 @@
     {
       "id": "pmb182",
       "name": "Paris",
-      "count": 9
+      "count": 3
     },
     {
       "id": "pmb183",
@@ -89,7 +94,7 @@
     {
       "id": "pmb192623",
       "name": "Salesianergasse 12",
-      "count": 94
+      "count": 129
     },
     {
       "id": "pmb197",
@@ -104,7 +109,7 @@
     {
       "id": "pmb213",
       "name": "Bad Ischl",
-      "count": 12
+      "count": 4
     },
     {
       "id": "pmb230",
@@ -154,12 +159,12 @@
     {
       "id": "pmb30",
       "name": "Salzburg",
-      "count": 4
+      "count": 3
     },
     {
       "id": "pmb305739",
       "name": "Bad Fusch",
-      "count": 32
+      "count": 35
     },
     {
       "id": "pmb33",
@@ -219,7 +224,7 @@
     {
       "id": "pmb34401",
       "name": "Altaussee",
-      "count": 6
+      "count": 7
     },
     {
       "id": "pmb34860",
@@ -312,6 +317,11 @@
       "count": 1
     },
     {
+      "id": "pmb365625",
+      "name": "Postamt Salzburg Stadt",
+      "count": 1
+    },
+    {
       "id": "pmb36570",
       "name": "Sambir",
       "count": 1
@@ -332,11 +342,6 @@
       "count": 1
     },
     {
-      "id": "pmb40290",
-      "name": "Trondheim",
-      "count": 1
-    },
-    {
       "id": "pmb40297",
       "name": "Hofmannsthal-Schlössl",
       "count": 64
@@ -354,6 +359,11 @@
     {
       "id": "pmb405571",
       "name": "Hauptpostamt München I",
+      "count": 1
+    },
+    {
+      "id": "pmb405576",
+      "name": "Trondhjems postkontor",
       "count": 1
     },
     {
@@ -394,7 +404,7 @@
     {
       "id": "pmb414",
       "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
-      "count": 13
+      "count": 22
     },
     {
       "id": "pmb415",
@@ -479,7 +489,7 @@
     {
       "id": "pmb45274",
       "name": "Tschortkiw",
-      "count": 9
+      "count": 1
     },
     {
       "id": "pmb45896",
@@ -509,7 +519,7 @@
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 158
+      "count": 119
     },
     {
       "id": "pmb513",
@@ -544,7 +554,7 @@
     {
       "id": "pmb592",
       "name": "5, rue de Maubeuge",
-      "count": 1
+      "count": 6
     },
     {
       "id": "pmb608",
@@ -555,6 +565,21 @@
       "id": "pmb623",
       "name": "Hôtel Hassler",
       "count": 3
+    },
+    {
+      "id": "pmb623994",
+      "name": "10, rue de la bourse",
+      "count": 1
+    },
+    {
+      "id": "pmb630771",
+      "name": "",
+      "count": 7
+    },
+    {
+      "id": "pmb630774",
+      "name": "",
+      "count": 13
     },
     {
       "id": "pmb634",
@@ -604,7 +629,7 @@
     {
       "id": "pmb75",
       "name": "Hinterbrühl",
-      "count": 12
+      "count": 1
     },
     {
       "id": "pmb772",
@@ -667,11 +692,6 @@
       "count": 4
     },
     {
-      "id": "pmb958",
-      "name": "Skodsborg",
-      "count": 1
-    },
-    {
       "id": "pmb967",
       "name": "Luzern",
       "count": 3
@@ -698,6 +718,14 @@
     }
   ],
   "links_from_schnitzler": [
+    {
+      "from": "pmb1091",
+      "to": "pmb34401",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 7. 8. 1896"
+      ]
+    },
     {
       "from": "pmb1138",
       "to": "pmb415",
@@ -885,7 +913,7 @@
     {
       "from": "pmb168934",
       "to": "pmb192623",
-      "weight": 7,
+      "weight": 11,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, [15. 1. 1894]",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [18. 1. 1894]",
@@ -893,7 +921,19 @@
         "Arthur Schnitzler: Widmungsexemplar Das Märchen für Hugo von Hofmannsthal, [8. 5.?] 1894",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [15. 5. 1894?]",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [15. 6. 1894?]",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 27. 3. 1895"
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 27. 3. 1895",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 26. 11. 1895",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, [9. 2. 1897?]",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, [16. 11. 1897]",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, [29. 5. 1898?]"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb305739",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 29. 6. 1896"
       ]
     },
     {
@@ -906,24 +946,9 @@
     },
     {
       "from": "pmb168934",
-      "to": "pmb45274",
-      "weight": 2,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 5. 7. 1898",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 10. 7. 1898"
-      ]
-    },
-    {
-      "from": "pmb168934",
       "to": "pmb50",
-      "weight": 13,
+      "weight": 7,
       "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 26. 11. 1895",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 29. 6. 1896",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, [9. 2. 1897?]",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 4. 10. 1897",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, [16. 11. 1897]",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, [29. 5. 1898?]",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [10. 1. 1899]",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [18. 11. 1899?]",
         "Arthur Schnitzler: Widmungsexemplar Der Schleier der Beatrice für Hugo von Hofmannsthal, 28. 2. 1901",
@@ -944,19 +969,29 @@
     },
     {
       "from": "pmb168934",
-      "to": "pmb636",
-      "weight": 1,
+      "to": "pmb630771",
+      "weight": 2,
       "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 23. 5. 1896"
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 5. 7. 1898",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 10. 7. 1898"
       ]
     },
     {
       "from": "pmb168934",
-      "to": "pmb75",
-      "weight": 2,
+      "to": "pmb630774",
+      "weight": 3,
       "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 4. 10. 1897",
         "Arthur Schnitzler an Hugo von Hofmannsthal, [4. 6. 1898]",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 14. 10. 1898"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb636",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 23. 5. 1896"
       ]
     },
     {
@@ -1043,21 +1078,18 @@
     },
     {
       "from": "pmb168",
-      "to": "pmb50",
-      "weight": 2,
+      "to": "pmb192623",
+      "weight": 1,
       "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 31. 10. 1896",
-        "Arthur Schnitzler: Widmungsexemplar Ruf des Lebens für Hugo von Hofmannsthal, [21.?] 2. 1906"
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 31. 10. 1896"
       ]
     },
     {
-      "from": "pmb182",
+      "from": "pmb168",
       "to": "pmb50",
-      "weight": 3,
+      "weight": 1,
       "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 26. 4. 1897",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 28. 4. 1897",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 6. 5. 1897"
+        "Arthur Schnitzler: Widmungsexemplar Ruf des Lebens für Hugo von Hofmannsthal, [21.?] 2. 1906"
       ]
     },
     {
@@ -1078,36 +1110,10 @@
     },
     {
       "from": "pmb213",
-      "to": "pmb305739",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 21. 7. 1897"
-      ]
-    },
-    {
-      "from": "pmb213",
       "to": "pmb40256",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 8. 9. 1899"
-      ]
-    },
-    {
-      "from": "pmb213",
-      "to": "pmb49823",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 17. 8. 1895"
-      ]
-    },
-    {
-      "from": "pmb213",
-      "to": "pmb50",
-      "weight": 3,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 28. 7. 1895",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 9. 7. 1897",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 22. 7. 1897"
       ]
     },
     {
@@ -1120,7 +1126,7 @@
     },
     {
       "from": "pmb305739",
-      "to": "pmb45274",
+      "to": "pmb630771",
       "weight": 1,
       "titles": [
         "Anna von Hofmannsthal und Arthur Schnitzler an Hugo von Hofmannsthal, [19. 7. 1898]"
@@ -1136,7 +1142,7 @@
     },
     {
       "from": "pmb34014",
-      "to": "pmb45274",
+      "to": "pmb630774",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 23. 7. 1898"
@@ -1144,7 +1150,7 @@
     },
     {
       "from": "pmb34018",
-      "to": "pmb45274",
+      "to": "pmb630771",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 7. 1898"
@@ -1168,7 +1174,7 @@
     },
     {
       "from": "pmb34860",
-      "to": "pmb50",
+      "to": "pmb192623",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler und Richard Beer-Hofmann an Hugo von Hofmannsthal, 10. 6. 1898"
@@ -1184,7 +1190,7 @@
     },
     {
       "from": "pmb39752",
-      "to": "pmb75",
+      "to": "pmb630774",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 5. 8. 1898"
@@ -1192,13 +1198,32 @@
     },
     {
       "from": "pmb414",
+      "to": "pmb192623",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 17. 8. 1895"
+      ]
+    },
+    {
+      "from": "pmb414",
       "to": "pmb305739",
-      "weight": 4,
+      "weight": 7,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 5. 7. 1893",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 12. 7. 1893",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 8. 7. 1897",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 7. 1897"
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 9. 7. 1897",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 7. 1897",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 21. 7. 1897",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 22. 7. 1897"
+      ]
+    },
+    {
+      "from": "pmb414",
+      "to": "pmb49823",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 28. 7. 1895"
       ]
     },
     {
@@ -1299,7 +1324,7 @@
     },
     {
       "from": "pmb561",
-      "to": "pmb50",
+      "to": "pmb192623",
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 12. 3. 1897"
@@ -1308,8 +1333,11 @@
     {
       "from": "pmb592",
       "to": "pmb192623",
-      "weight": 1,
+      "weight": 4,
       "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 26. 4. 1897",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 28. 4. 1897",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 6. 5. 1897",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 20. 5. 1897"
       ]
     },
@@ -1386,6 +1414,14 @@
       "weight": 1,
       "titles": [
         "Hugo und Gerty von Hofmannsthal, Gerhart und Margarete Hauptmann an Arthur Schnitzler, 29. 1. 1905"
+      ]
+    },
+    {
+      "from": "pmb168934",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [6. 4. 1897]"
       ]
     },
     {
@@ -1575,7 +1611,7 @@
     {
       "from": "pmb192623",
       "to": "pmb168934",
-      "weight": 31,
+      "weight": 52,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 15. 12. 1893",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [16. 1. 1894]",
@@ -1591,14 +1627,35 @@
         "Hugo August von Hofmannsthal an Arthur Schnitzler, [30. 12. 1894?]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [9. oder 10]. 4. 1895",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [28. 4. 1895]",
+        "Hugo August von Hofmannsthal an Arthur Schnitzler, 2. 6. [1895]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 5. 6. 1895",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [23. 6. 1895]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [20. 2. 1896]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 13. 3. 1896",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 6. 1896",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 6. 10. 1896",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [15.? 10. 1896]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 9. 11. [1896]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [16. 1. 1897]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 9. 2. 1897",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [12. 3. 1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [22. 3. 1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 25. 3. 1897",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [13. 6. 1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [15. 11. 1897]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 12. 1897",
+        "Hugo August von Hofmannsthal an Arthur Schnitzler, 30. 12. 1897",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [10.? 1. 1898]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 14. 1. 1898",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 25. 1. 1898",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [30. 1. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 3. 1898",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [10. 3. 1898?]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [23. 3. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [31.? 3. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [19. 4. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [7. 5. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [18. 5. 1898]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 2. 1899",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [7. 2. 1899]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 8. 2. 1899",
@@ -1616,6 +1673,23 @@
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, [6. 12. 1891]"
+      ]
+    },
+    {
+      "from": "pmb192623",
+      "to": "pmb592",
+      "weight": 2,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 5. [1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 17. 5. [1897]"
+      ]
+    },
+    {
+      "from": "pmb192623",
+      "to": "pmb623994",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 24. 4. [1897]"
       ]
     },
     {
@@ -1705,10 +1779,9 @@
     {
       "from": "pmb305739",
       "to": "pmb168934",
-      "weight": 4,
+      "weight": 3,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 27. 6. [1896]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [20. 7. 1897]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 27. 7. 1897",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 27. 7. 1900"
       ]
@@ -1723,16 +1796,7 @@
     },
     {
       "from": "pmb305739",
-      "to": "pmb213",
-      "weight": 2,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 9. [7. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 16. [7. 1897]"
-      ]
-    },
-    {
-      "from": "pmb305739",
-      "to": "pmb40290",
+      "to": "pmb405576",
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 16. 7. [1896]"
@@ -1741,12 +1805,15 @@
     {
       "from": "pmb305739",
       "to": "pmb414",
-      "weight": 4,
+      "weight": 7,
       "titles": [
         "Hugo von Hofmannsthal an Richard Beer-Hofmann und Arthur Schnitzler, 8. 7. 1893",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 6. 7. [1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 9. [7. 1897]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [12.? 7. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [19. 7. 1897]"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 16. [7. 1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [19. 7. 1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [20. 7. 1897]"
       ]
     },
     {
@@ -1763,14 +1830,6 @@
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 24. 7. [1908]"
-      ]
-    },
-    {
-      "from": "pmb30",
-      "to": "pmb168934",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [9. 8. 1897]"
       ]
     },
     {
@@ -1985,6 +2044,14 @@
       "weight": 1,
       "titles": [
         "Hugo und Gerty von Hofmannsthal an Arthur Schnitzler, 11. 5. 1905"
+      ]
+    },
+    {
+      "from": "pmb365625",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [9. 8. 1897]"
       ]
     },
     {
@@ -2304,30 +2371,6 @@
       ]
     },
     {
-      "from": "pmb45274",
-      "to": "pmb168934",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 7. [1898]"
-      ]
-    },
-    {
-      "from": "pmb45274",
-      "to": "pmb34014",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. [7. 1898]"
-      ]
-    },
-    {
-      "from": "pmb45274",
-      "to": "pmb34018",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 7. [1898]"
-      ]
-    },
-    {
       "from": "pmb45896",
       "to": "pmb414",
       "weight": 1,
@@ -2364,17 +2407,10 @@
     },
     {
       "from": "pmb49823",
-      "to": "pmb213",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 17. [7. 1895]"
-      ]
-    },
-    {
-      "from": "pmb49823",
       "to": "pmb414",
-      "weight": 1,
+      "weight": 2,
       "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 17. [7. 1895]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 9. 8. [1895]"
       ]
     },
@@ -2439,30 +2475,9 @@
     {
       "from": "pmb50",
       "to": "pmb168934",
-      "weight": 50,
+      "weight": 29,
       "titles": [
-        "Hugo August von Hofmannsthal an Arthur Schnitzler, 2. 6. [1895]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [20. 2. 1896]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 13. 3. 1896",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [15.? 10. 1896]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 9. 11. [1896]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 23. 11. 1896",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [16. 1. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [12. 3. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [22. 3. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 25. 3. 1897",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [6. 4. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [13. 6. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [15. 11. 1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [10.? 1. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [30. 1. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 3. 1898",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [10. 3. 1898?]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [23. 3. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [31.? 3. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [19. 4. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [7. 5. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [18. 5. 1898]",
         "Hugo August von Hofmannsthal an Arthur Schnitzler, 15. 11. 1898",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 19. 11. 1898",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [30. 11. 1898]",
@@ -2515,16 +2530,6 @@
         "Hugo von Hofmannsthal an Arthur Schnitzler, 23. 2. 1907",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 11. 1907",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 11. 1909"
-      ]
-    },
-    {
-      "from": "pmb50",
-      "to": "pmb182",
-      "weight": 3,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 24. 4. [1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 5. [1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 17. 5. [1897]"
       ]
     },
     {
@@ -2593,6 +2598,52 @@
       ]
     },
     {
+      "from": "pmb630771",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 2. 7. [1898]"
+      ]
+    },
+    {
+      "from": "pmb630771",
+      "to": "pmb34014",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. [7. 1898]"
+      ]
+    },
+    {
+      "from": "pmb630771",
+      "to": "pmb34018",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 7. [1898]"
+      ]
+    },
+    {
+      "from": "pmb630774",
+      "to": "pmb168934",
+      "weight": 5,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 3. 10. [1897]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 10. 1897",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [3.? 6. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [21. 6. 1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 10. [1898]"
+      ]
+    },
+    {
+      "from": "pmb630774",
+      "to": "pmb39752",
+      "weight": 3,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 3. 8. [1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 6. 8. [1898]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 8. 1898"
+      ]
+    },
+    {
       "from": "pmb634",
       "to": "pmb168940",
       "weight": 1,
@@ -2638,28 +2689,6 @@
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, [14. 3. 1905]"
-      ]
-    },
-    {
-      "from": "pmb75",
-      "to": "pmb168934",
-      "weight": 5,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 3. 10. [1897]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 10. 1897",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [3.? 6. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [21. 6. 1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 10. [1898]"
-      ]
-    },
-    {
-      "from": "pmb75",
-      "to": "pmb39752",
-      "weight": 3,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 3. 8. [1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 6. 8. [1898]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 8. 1898"
       ]
     },
     {

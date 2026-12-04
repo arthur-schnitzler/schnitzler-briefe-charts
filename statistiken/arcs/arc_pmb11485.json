@@ -99,7 +99,7 @@
     {
       "id": "pmb146",
       "name": "Frankfurt am Main",
-      "count": 57
+      "count": 55
     },
     {
       "id": "pmb146883",
@@ -159,7 +159,7 @@
     {
       "id": "pmb182",
       "name": "Paris",
-      "count": 36
+      "count": 22
     },
     {
       "id": "pmb186",
@@ -179,7 +179,7 @@
     {
       "id": "pmb213",
       "name": "Bad Ischl",
-      "count": 16
+      "count": 10
     },
     {
       "id": "pmb224",
@@ -334,7 +334,7 @@
     {
       "id": "pmb414",
       "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
-      "count": 4
+      "count": 10
     },
     {
       "id": "pmb415",
@@ -349,7 +349,7 @@
     {
       "id": "pmb42671",
       "name": "24, rue Feydeau",
-      "count": 85
+      "count": 86
     },
     {
       "id": "pmb427",
@@ -364,6 +364,11 @@
     {
       "id": "pmb428",
       "name": "Welsberg-Taisten",
+      "count": 1
+    },
+    {
+      "id": "pmb43435",
+      "name": "Schweiz",
       "count": 1
     },
     {
@@ -419,6 +424,11 @@
     {
       "id": "pmb467",
       "name": "Villa Heufler",
+      "count": 2
+    },
+    {
+      "id": "pmb468",
+      "name": "Europa",
       "count": 2
     },
     {
@@ -489,7 +499,7 @@
     {
       "id": "pmb630615",
       "name": "",
-      "count": 15
+      "count": 28
     },
     {
       "id": "pmb630629",
@@ -498,6 +508,16 @@
     },
     {
       "id": "pmb630658",
+      "name": "",
+      "count": 1
+    },
+    {
+      "id": "pmb630672",
+      "name": "",
+      "count": 1
+    },
+    {
+      "id": "pmb630699",
       "name": "",
       "count": 1
     },
@@ -942,10 +962,8 @@
     {
       "from": "pmb146",
       "to": "pmb168934",
-      "weight": 36,
+      "weight": 34,
       "titles": [
-        "Josef Rosengart an Arthur Schnitzler, 5. 12. 1893",
-        "Paul Goldmann an Arthur Schnitzler, 8. 9. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 24. 4. [1895]",
         "Paul Goldmann an Arthur Schnitzler, 9. [4.] 1896",
         "Paul Goldmann an Arthur Schnitzler, 13. 9. 1897",
@@ -1144,11 +1162,9 @@
     {
       "from": "pmb182",
       "to": "pmb167782",
-      "weight": 3,
+      "weight": 1,
       "titles": [
-        "Paul Goldmann an Arthur Schnitzler, 24. 12. [1892]",
-        "Paul Goldmann an Arthur Schnitzler, [zwischen 29. 9. und 2. 10. 1893]",
-        "Paul Goldmann an Arthur Schnitzler, 4. 11. [1893]"
+        "Paul Goldmann an Arthur Schnitzler, 24. 12. [1892]"
       ]
     },
     {
@@ -1171,24 +1187,12 @@
     {
       "from": "pmb182",
       "to": "pmb168934",
-      "weight": 22,
+      "weight": 10,
       "titles": [
-        "Paul Goldmann an Arthur Schnitzler, 28. 11. [1893]",
         "Paul Goldmann an Arthur Schnitzler, 3. 12. [1893?]",
-        "Paul Goldmann an Arthur Schnitzler, 5. 12. [1893]",
-        "Paul Goldmann an Arthur Schnitzler, 6. 12. [1893]",
-        "Paul Goldmann an Arthur Schnitzler, 8. 12. [1893]",
-        "Paul Goldmann an Arthur Schnitzler, 23. 12. [1893]",
         "Paul Goldmann an Arthur Schnitzler, [28./29.?] 12. 1893",
-        "Paul Goldmann an Arthur Schnitzler, 8. 1. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 23. 1. 1894",
-        "Paul Goldmann an Arthur Schnitzler, 17. 2. [1894]",
-        "Paul Goldmann an Arthur Schnitzler, 28. 2. [1894]",
-        "Paul Goldmann an Arthur Schnitzler, 21. 3. [1894]",
-        "Paul Goldmann an Arthur Schnitzler, 3. 4. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 3. 7. 1894",
-        "Paul Goldmann an Arthur Schnitzler, 4. 12. 1894",
-        "Paul Goldmann an Arthur Schnitzler, 18. 12. [1894]",
         "Paul Goldmann an Arthur Schnitzler, [20. 1. 1895?]",
         "Paul Goldmann an Arthur Schnitzler, [10.? 10. 1895]",
         "Paul Goldmann an Arthur Schnitzler, [21. 12. 1895?]",
@@ -1769,9 +1773,8 @@
     {
       "from": "pmb42671",
       "to": "pmb168934",
-      "weight": 69,
+      "weight": 70,
       "titles": [
-        "Paul Goldmann an Arthur Schnitzler, 21. 4. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 1. 5. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 29. 5. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 1. 6. [1894]",
@@ -1783,6 +1786,8 @@
         "Paul Goldmann an Arthur Schnitzler, 3. 11. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 18. 11. 1894",
         "Paul Goldmann an Arthur Schnitzler, 28. 11. 1894",
+        "Paul Goldmann an Arthur Schnitzler, 4. 12. 1894",
+        "Paul Goldmann an Arthur Schnitzler, 18. 12. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 31. 12. [1894]",
         "Paul Goldmann an Arthur Schnitzler, 5. 1. [1895]",
         "Paul Goldmann an Arthur Schnitzler, 12. 1. [1895]",
@@ -1853,17 +1858,6 @@
     },
     {
       "from": "pmb42671",
-      "to": "pmb213",
-      "weight": 4,
-      "titles": [
-        "Paul Goldmann an Arthur Schnitzler, 9. 8. [1894]",
-        "Paul Goldmann an Arthur Schnitzler, 9. 7. 1895",
-        "Paul Goldmann an Arthur Schnitzler, 25. 7. [1895]",
-        "Paul Goldmann an Arthur Schnitzler, 29. 7. [1895]"
-      ]
-    },
-    {
-      "from": "pmb42671",
       "to": "pmb36296",
       "weight": 1,
       "titles": [
@@ -1884,6 +1878,17 @@
       "weight": 1,
       "titles": [
         "Paul Goldmann an Arthur Schnitzler, 1. 2. [1896]"
+      ]
+    },
+    {
+      "from": "pmb42671",
+      "to": "pmb414",
+      "weight": 4,
+      "titles": [
+        "Paul Goldmann an Arthur Schnitzler, 9. 8. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 9. 7. 1895",
+        "Paul Goldmann an Arthur Schnitzler, 25. 7. [1895]",
+        "Paul Goldmann an Arthur Schnitzler, 29. 7. [1895]"
       ]
     },
     {
@@ -1917,6 +1922,14 @@
       "titles": [
         "Paul Goldmann an Arthur Schnitzler, 25. 8. [1904]",
         "Paul Goldmann an Arthur Schnitzler, 31. 8. 1904"
+      ]
+    },
+    {
+      "from": "pmb43435",
+      "to": "pmb414",
+      "weight": 1,
+      "titles": [
+        "Paul Goldmann an Arthur Schnitzler, [22.? 8. 1894]"
       ]
     },
     {
@@ -2008,6 +2021,15 @@
       "weight": 1,
       "titles": [
         "Paul Goldmann und Theodore Rottenberg an Arthur Schnitzler, 18. 8. [1903]"
+      ]
+    },
+    {
+      "from": "pmb468",
+      "to": "pmb414",
+      "weight": 2,
+      "titles": [
+        "Paul Goldmann an Arthur Schnitzler, [Mitte? August 1894]",
+        "Paul Goldmann an Arthur Schnitzler, [16?. 8. 1894]"
       ]
     },
     {
@@ -2229,7 +2251,7 @@
     {
       "from": "pmb630615",
       "to": "pmb167782",
-      "weight": 9,
+      "weight": 11,
       "titles": [
         "Paul Goldmann an Arthur Schnitzler, 2. 11. [1892]",
         "Paul Goldmann an Arthur Schnitzler, 6. 2. [1893]",
@@ -2239,7 +2261,9 @@
         "Paul Goldmann an Arthur Schnitzler, 17. 5. [1893]",
         "Paul Goldmann an Arthur Schnitzler, 8. 8. 1893",
         "Paul Goldmann an Arthur Schnitzler, 18. 8. [1893]",
-        "Paul Goldmann an Arthur Schnitzler, 27. 9. [1893]"
+        "Paul Goldmann an Arthur Schnitzler, 27. 9. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, [zwischen 29. 9. und 2. 10. 1893]",
+        "Paul Goldmann an Arthur Schnitzler, 4. 11. [1893]"
       ]
     },
     {
@@ -2252,6 +2276,24 @@
         "Paul Goldmann an Arthur Schnitzler, 27. 6. [1892]",
         "Paul Goldmann an Arthur Schnitzler, 19. 7. [1892]",
         "Paul Goldmann an Arthur Schnitzler, 9. 10. [1892]"
+      ]
+    },
+    {
+      "from": "pmb630615",
+      "to": "pmb168934",
+      "weight": 11,
+      "titles": [
+        "Paul Goldmann an Arthur Schnitzler, 28. 11. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, 5. 12. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, 6. 12. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, 8. 12. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, 23. 12. [1893]",
+        "Paul Goldmann an Arthur Schnitzler, 8. 1. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 17. 2. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 28. 2. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 21. 3. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 3. 4. [1894]",
+        "Paul Goldmann an Arthur Schnitzler, 21. 4. [1894]"
       ]
     },
     {
@@ -2276,6 +2318,22 @@
       "weight": 1,
       "titles": [
         "Paul Goldmann an Arthur Schnitzler, 4. 9. [1893]"
+      ]
+    },
+    {
+      "from": "pmb630672",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Josef Rosengart an Arthur Schnitzler, 5. 12. 1893"
+      ]
+    },
+    {
+      "from": "pmb630699",
+      "to": "pmb168934",
+      "weight": 1,
+      "titles": [
+        "Paul Goldmann an Arthur Schnitzler, 8. 9. [1894]"
       ]
     },
     {
