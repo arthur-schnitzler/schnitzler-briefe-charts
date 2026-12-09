@@ -3060,10 +3060,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Bad Tölz",
-        "ref": "pmb424",
-        "lat": 47.76111,
-        "lon": 11.5589
+        "name": "Villa Carlo",
+        "ref": "pmb92982",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Salzburg",
@@ -3508,10 +3508,10 @@
         "lon": 2.340249
       },
       "to": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb199460",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -3528,16 +3528,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb630817",
+        "lat": null,
+        "lon": null
       },
       "to": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb199460",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -3683,7 +3683,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Paris",
+        "ref": "pmb182",
+        "lat": 48.85341,
+        "lon": 2.3488
+      },
       "to": {
         "name": "Berlin",
         "ref": "pmb168",
@@ -3809,10 +3814,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb630827",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -4146,7 +4151,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Paris",
+        "ref": "pmb182",
+        "lat": 48.85341,
+        "lon": 2.3488
+      },
       "to": {
         "name": "Berlin",
         "ref": "pmb168",
@@ -4402,16 +4412,16 @@
         "ref": "pmb11485"
       },
       "from": {
-        "name": "Frankgasse 1",
-        "ref": "pmb168934",
-        "lat": 48.21533,
-        "lon": 16.35736
+        "name": "9/3 Post- und Telegraphenamt 72",
+        "ref": "pmb365208",
+        "lat": 48.216197,
+        "lon": 16.356623
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "24, rue Feydeau",
+        "ref": "pmb42671",
+        "lat": 48.870011,
+        "lon": 2.340249
       }
     },
     {
@@ -4434,10 +4444,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "24, rue Feydeau",
+        "ref": "pmb42671",
+        "lat": 48.870011,
+        "lon": 2.340249
       }
     },
     {
@@ -4772,10 +4782,10 @@
         "lon": 2.340249
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "5, rue de Maubeuge",
+        "ref": "pmb592",
+        "lat": 48.876475,
+        "lon": 2.340852
       }
     },
     {
@@ -4792,16 +4802,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Hotel Deutscher Kaiser",
+        "ref": "pmb118464",
+        "lat": 50.10568,
+        "lon": 8.66567
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "5, rue de Maubeuge",
+        "ref": "pmb592",
+        "lat": 48.876475,
+        "lon": 2.340852
       }
     },
     {
@@ -4818,16 +4828,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Hotel Deutscher Kaiser",
+        "ref": "pmb118464",
+        "lat": 50.10568,
+        "lon": 8.66567
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "5, rue de Maubeuge",
+        "ref": "pmb592",
+        "lat": 48.876475,
+        "lon": 2.340852
       }
     },
     {
@@ -4844,10 +4854,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "5, rue de Maubeuge",
+        "ref": "pmb592",
+        "lat": 48.876475,
+        "lon": 2.340852
       },
       "to": {
         "name": "Paris",
@@ -4876,10 +4886,10 @@
         "lon": 2.340249
       },
       "to": {
-        "name": "Paris",
-        "ref": "pmb182",
-        "lat": 48.85341,
-        "lon": 2.3488
+        "name": "5, rue de Maubeuge",
+        "ref": "pmb592",
+        "lat": 48.876475,
+        "lon": 2.340852
       }
     },
     {
@@ -4980,10 +4990,10 @@
         "lon": 2.339369
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -5006,10 +5016,10 @@
         "lon": 2.339369
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -5032,10 +5042,10 @@
         "lon": 2.339369
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -5058,10 +5068,10 @@
         "lon": 2.339369
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -5182,10 +5192,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb630894",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -5208,10 +5218,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb630894",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -5754,10 +5764,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb630894",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -5910,10 +5920,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Hong Kong",
-        "ref": "pmb44086",
-        "lat": 22.27832,
-        "lon": 114.17469
+        "name": "Hongkong Hotel",
+        "ref": "pmb118802",
+        "lat": 22.2805,
+        "lon": 114.1581
       },
       "to": {
         "name": "Frankgasse 1",
@@ -5936,10 +5946,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Shanghai",
-        "ref": "pmb37885",
-        "lat": 31.22222,
-        "lon": 121.45806
+        "name": "Astor House Hotel [Shanghai]",
+        "ref": "pmb118788",
+        "lat": 31.24498,
+        "lon": 121.491
       },
       "to": {
         "name": "Frankgasse 1",
@@ -5994,10 +6004,10 @@
         "lon": 121.45806
       },
       "to": {
-        "name": "Salzburg",
-        "ref": "pmb30",
-        "lat": 47.80067,
-        "lon": 13.04532
+        "name": "Hotel Bristol Salzburg",
+        "ref": "pmb40384",
+        "lat": 47.80308,
+        "lon": 13.04367
       }
     },
     {
@@ -6118,10 +6128,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Tianjin",
-        "ref": "pmb118682",
-        "lat": 39.03839,
-        "lon": 117.17994
+        "name": "Astor House Hotel [Tianjin]",
+        "ref": "pmb118844",
+        "lat": 39.12007,
+        "lon": 117.21027
       },
       "to": {
         "name": "Frankgasse 1",
@@ -6274,10 +6284,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Yokohama",
-        "ref": "pmb53977",
-        "lat": 35.43333,
-        "lon": 139.65
+        "name": "The Oriental Hotel",
+        "ref": "pmb118859",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -6378,10 +6388,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Central-Hotel",
+        "ref": "pmb88597",
+        "lat": 50.11036,
+        "lon": 8.67595
       },
       "to": {
         "name": "Frankgasse 1",
@@ -6404,10 +6414,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Central-Hotel",
+        "ref": "pmb88597",
+        "lat": 50.11036,
+        "lon": 8.67595
       },
       "to": {
         "name": "Frankgasse 1",
@@ -6430,10 +6440,10 @@
         "ref": "pmb11485"
       },
       "from": {
-        "name": "Frankgasse 1",
-        "ref": "pmb168934",
-        "lat": 48.21533,
-        "lon": 16.35736
+        "name": "Wien",
+        "ref": "pmb50",
+        "lat": 48.208333,
+        "lon": 16.373056
       },
       "to": {
         "name": "Frankfurt am Main",
@@ -6540,10 +6550,10 @@
         "lon": 8.68417
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Savoy [Berlin]",
+        "ref": "pmb545",
+        "lat": 52.521572,
+        "lon": 13.388194
       }
     },
     {
@@ -6566,10 +6576,10 @@
         "lon": 8.68417
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Savoy [Berlin]",
+        "ref": "pmb545",
+        "lat": 52.521572,
+        "lon": 13.388194
       }
     },
     {
@@ -6774,10 +6784,10 @@
         "lon": 8.68417
       },
       "to": {
-        "name": "Velden am Wörthersee",
-        "ref": "pmb909",
-        "lat": 46.61901,
-        "lon": 14.03129
+        "name": "Pension Pundschu",
+        "ref": "pmb36282",
+        "lat": 46.610344,
+        "lon": 14.057955
       }
     },
     {
@@ -6800,10 +6810,10 @@
         "lon": 11.57893
       },
       "to": {
-        "name": "Villach",
-        "ref": "pmb40454",
-        "lat": 46.61254,
-        "lon": 13.8529
+        "name": "Hotel Mosser",
+        "ref": "pmb43062",
+        "lat": 46.616526,
+        "lon": 13.849003
       }
     },
     {
@@ -6826,10 +6836,10 @@
         "lon": 8.68417
       },
       "to": {
-        "name": "Toblach",
-        "ref": "pmb987",
-        "lat": 46.72493,
-        "lon": 12.22109
+        "name": "Südbahnhotel [Toblach]",
+        "ref": "pmb36284",
+        "lat": 46.723101,
+        "lon": 12.225656
       }
     },
     {
@@ -6976,16 +6986,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Mailand",
-        "ref": "pmb886",
-        "lat": 45.46427,
-        "lon": 9.18951
+        "name": "Hôtel National",
+        "ref": "pmb134993",
+        "lat": null,
+        "lon": null
       },
       "to": {
-        "name": "Wiesbaden",
-        "ref": "pmb883",
-        "lat": 50.08258,
-        "lon": 8.24932
+        "name": "Hôtel du Parc & Bristol",
+        "ref": "pmb43055",
+        "lat": 50.08161,
+        "lon": 8.24473
       }
     },
     {
@@ -7002,16 +7012,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Florenz",
-        "ref": "pmb263",
-        "lat": 43.77925,
-        "lon": 11.24626
+        "name": "Hôtel Pension Barbensi",
+        "ref": "pmb134998",
+        "lat": 43.7693,
+        "lon": 11.24819
       },
       "to": {
-        "name": "Wiesbaden",
-        "ref": "pmb883",
-        "lat": 50.08258,
-        "lon": 8.24932
+        "name": "Hôtel du Parc & Bristol",
+        "ref": "pmb43055",
+        "lat": 50.08161,
+        "lon": 8.24473
       }
     },
     {
@@ -7028,16 +7038,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Florenz",
-        "ref": "pmb263",
-        "lat": 43.77925,
-        "lon": 11.24626
+        "name": "Hôtel Pension Barbensi",
+        "ref": "pmb134998",
+        "lat": 43.7693,
+        "lon": 11.24819
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Savoy [Berlin]",
+        "ref": "pmb545",
+        "lat": 52.521572,
+        "lon": 13.388194
       }
     },
     {
@@ -7054,10 +7064,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Venedig",
-        "ref": "pmb462",
-        "lat": 45.43713,
-        "lon": 12.33265
+        "name": "Hôtel de Rome et Pension Suisse",
+        "ref": "pmb135005",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7236,10 +7246,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631003",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7262,10 +7272,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631003",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7288,10 +7298,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631003",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7314,10 +7324,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631003",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7340,10 +7350,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631003",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7366,10 +7376,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Saxonia",
+        "ref": "pmb40853",
+        "lat": 52.50743,
+        "lon": 13.37904
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7418,10 +7428,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Saxonia",
+        "ref": "pmb40853",
+        "lat": 52.50743,
+        "lon": 13.37904
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7444,10 +7454,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Saxonia",
+        "ref": "pmb40853",
+        "lat": 52.50743,
+        "lon": 13.37904
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7470,10 +7480,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Saxonia",
+        "ref": "pmb40853",
+        "lat": 52.50743,
+        "lon": 13.37904
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7522,10 +7532,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7808,10 +7818,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Passauerstraße 37",
+        "ref": "pmb365593",
+        "lat": 52.50105537898337,
+        "lon": 13.339962447891704
       },
       "to": {
         "name": "Frankgasse 1",
@@ -7918,10 +7928,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Altaussee",
-        "ref": "pmb34401",
-        "lat": 47.639444,
-        "lon": 13.763333
+        "name": "Gasthaus Brunnthaler",
+        "ref": "pmb40256",
+        "lat": 47.6417738,
+        "lon": 13.7682587
       }
     },
     {
@@ -7970,10 +7980,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Reichenau an der Rax",
-        "ref": "pmb483",
-        "lat": 47.7,
-        "lon": 15.83333
+        "name": "Kurhaus Rudolfsbad",
+        "ref": "pmb44982",
+        "lat": 47.69852,
+        "lon": 15.84453
       }
     },
     {
@@ -7996,10 +8006,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Reichenau an der Rax",
-        "ref": "pmb483",
-        "lat": 47.7,
-        "lon": 15.83333
+        "name": "Kurhaus Rudolfsbad",
+        "ref": "pmb44982",
+        "lat": 47.69852,
+        "lon": 15.84453
       }
     },
     {
@@ -8022,10 +8032,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Bad Aussee",
-        "ref": "pmb415",
-        "lat": 47.60998,
-        "lon": 13.78243
+        "name": "Gasthaus Post",
+        "ref": "pmb49309",
+        "lat": 47.61105,
+        "lon": 13.78655
       }
     },
     {
@@ -8042,16 +8052,16 @@
         "ref": "pmb11485"
       },
       "from": {
-        "name": "Bad Aussee",
-        "ref": "pmb415",
-        "lat": 47.60998,
-        "lon": 13.78243
+        "name": "Gasthaus Post",
+        "ref": "pmb49309",
+        "lat": 47.61105,
+        "lon": 13.78655
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       }
     },
     {
@@ -8074,10 +8084,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -8100,10 +8110,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Bad Ischl",
-        "ref": "pmb213",
-        "lat": 47.71109,
-        "lon": 13.61893
+        "name": "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+        "ref": "pmb414",
+        "lat": 47.706537,
+        "lon": 13.609575
       }
     },
     {
@@ -8172,10 +8182,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8198,10 +8208,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8276,10 +8286,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8328,16 +8338,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
-        "name": "Baden bei Wien",
-        "ref": "pmb662",
-        "lat": 48.00543,
-        "lon": 16.23264
+        "name": "Julienhof",
+        "ref": "pmb34067",
+        "lat": 48.010324,
+        "lon": 16.238308
       }
     },
     {
@@ -8438,10 +8448,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Adlon",
+        "ref": "pmb1090",
+        "lat": 52.515833,
+        "lon": 13.380556
       }
     },
     {
@@ -8464,10 +8474,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Breslau",
-        "ref": "pmb677",
-        "lat": 51.10773,
-        "lon": 17.03533
+        "name": "",
+        "ref": "pmb145415",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -8484,10 +8494,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8510,10 +8520,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Dessauer Straße 19",
+        "ref": "pmb405854",
+        "lat": 52.502776,
+        "lon": 13.377566
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8594,10 +8604,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231146",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -8614,10 +8624,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631049",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8640,16 +8650,16 @@
         "ref": "pmb2173"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631049",
+        "lat": null,
+        "lon": null
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231146",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -8666,10 +8676,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631049",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8880,10 +8890,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231302",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -8958,10 +8968,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231302",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -8984,10 +8994,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231302",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9062,10 +9072,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231302",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9114,10 +9124,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb231302",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9374,10 +9384,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Vahrn",
-        "ref": "pmb946",
-        "lat": 46.73901,
-        "lon": 11.63749
+        "name": "Gasthof und Pension Waldsacker",
+        "ref": "pmb333628",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9420,16 +9430,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Pörtschach am Wörthersee",
-        "ref": "pmb44278",
-        "lat": 46.635556,
-        "lon": 14.1425
+        "name": "Etablissement Werzer",
+        "ref": "pmb144276",
+        "lat": 46.63546,
+        "lon": 14.14069
       },
       "to": {
-        "name": "Vahrn",
-        "ref": "pmb946",
-        "lat": 46.73901,
-        "lon": 11.63749
+        "name": "Gasthof und Pension Waldsacker",
+        "ref": "pmb333628",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9446,16 +9456,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Pörtschach am Wörthersee",
-        "ref": "pmb44278",
-        "lat": 46.635556,
-        "lon": 14.1425
+        "name": "Etablissement Werzer",
+        "ref": "pmb144276",
+        "lat": 46.63546,
+        "lon": 14.14069
       },
       "to": {
-        "name": "Vahrn",
-        "ref": "pmb946",
-        "lat": 46.73901,
-        "lon": 11.63749
+        "name": "Gasthof und Pension Waldsacker",
+        "ref": "pmb333628",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9504,10 +9514,10 @@
         "lon": 12.2322
       },
       "to": {
-        "name": "Vahrn",
-        "ref": "pmb946",
-        "lat": 46.73901,
-        "lon": 11.63749
+        "name": "Gasthof und Pension Waldsacker",
+        "ref": "pmb333628",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -9784,10 +9794,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Dessauer Straße 19",
-        "ref": "pmb405854",
-        "lat": 52.502776,
-        "lon": 13.377566
+        "name": "Dessauer Straße",
+        "ref": "pmb40583",
+        "lat": 52.504956,
+        "lon": 13.378587
       },
       "to": {
         "name": "Frankgasse 1",
@@ -9868,10 +9878,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Pension Powolny",
+        "ref": "pmb231633",
+        "lat": 48.216499,
+        "lon": 16.362406
       }
     },
     {
@@ -10024,10 +10034,10 @@
         "lon": 13.377566
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "?? [Unterkunft von Olga Schnitzler, Dezember 1901 – 3.2.1902, Garnisonsgasse?]",
+        "ref": "pmb182265",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -10122,16 +10132,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Central-Hotel",
+        "ref": "pmb88597",
+        "lat": 50.11036,
+        "lon": 8.67595
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Bristol Berlin",
+        "ref": "pmb127",
+        "lat": 52.516152,
+        "lon": 13.383456
       }
     },
     {
@@ -10148,16 +10158,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Central-Hotel",
+        "ref": "pmb88597",
+        "lat": 50.11036,
+        "lon": 8.67595
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Bristol Berlin",
+        "ref": "pmb127",
+        "lat": 52.516152,
+        "lon": 13.383456
       }
     },
     {
@@ -10174,16 +10184,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "Central-Hotel",
+        "ref": "pmb88597",
+        "lat": 50.11036,
+        "lon": 8.67595
       },
       "to": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "Hotel Bristol Berlin",
+        "ref": "pmb127",
+        "lat": 52.516152,
+        "lon": 13.383456
       }
     },
     {
@@ -10538,10 +10548,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Prag",
-        "ref": "pmb652",
-        "lat": 50.08333,
-        "lon": 14.46667
+        "name": "Hotel Blauer Stern",
+        "ref": "pmb93",
+        "lat": 50.086417,
+        "lon": 14.428996
       },
       "to": {
         "name": "Frankgasse 1",
@@ -13190,10 +13200,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Frankfurt am Main",
-        "ref": "pmb146",
-        "lat": 50.11552,
-        "lon": 8.68417
+        "name": "",
+        "ref": "pmb631049",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
