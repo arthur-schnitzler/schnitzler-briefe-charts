@@ -25,7 +25,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities and Cultural
                                     Heritage (ACDH-CH)</publisher>
-            <date>2026-12-09Z</date>
+            <date>2026-12-16Z</date>
             <idno type="URI">https://id.acdh.oeaw.ac.at/schnitzler-briefe/tocs/statistik_toc_2167.xml</idno>
          </publicationStmt>
          <sourceDesc>
@@ -7402,9 +7402,12 @@
                      <date when="1903-09-17" n="02">17. 9. 1903</date>
                      <placeName ref="#pmb232398">Wien</placeName>
                   </correspAction>
+                  <correspAction type="redirected">
+                     <placeName ref="#pmb168934">Frankgasse 1</placeName>
+                  </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-                     <date evidence="conjecture" notBefore="1903-09-17" notAfter="1903-09-20">[17. 9. 1903
+                     <date evidence="conjecture" notBefore="1903-09-18" notAfter="1903-09-20">[18. 9. 1903
                   – 20. 9. 1903?]</date>
                      <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
@@ -8439,7 +8442,7 @@
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_2167">Salten, Felix</ref>
                      <ref subtype="previous_letter" type="withinCollection" target="L03447">Goldmann an Schnitzler, 2. 7. 1904</ref>
-                     <ref subtype="next_letter" type="withinCollection" target="L04552">Preuschen an Schnitzler, 4. 7. 1904</ref>
+                     <ref subtype="next_letter" type="withinCollection" target="L01415">Beer-Hofmann an Schnitzler, 4. 7. 1904</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
                           source="correspondence_2167"

@@ -5296,10 +5296,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Hinterbrühl",
-        "ref": "pmb75",
-        "lat": 48.08611,
-        "lon": 16.24809
+        "name": "",
+        "ref": "pmb630774",
+        "lat": null,
+        "lon": null
       },
       "to": {
         "name": "Hotel Post [Tegernsee]",
@@ -8026,10 +8026,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8051,7 +8051,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Frankgasse 1",
         "ref": "pmb168934",
@@ -8124,7 +8129,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Frankgasse 1",
         "ref": "pmb168934",
@@ -8172,10 +8182,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8276,10 +8286,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rom",
-        "ref": "pmb445",
-        "lat": 41.89193,
-        "lon": 12.51133
+        "name": "Hôtel Hassler",
+        "ref": "pmb623",
+        "lat": 41.90627,
+        "lon": 12.4829
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8302,10 +8312,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8334,10 +8344,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -8354,10 +8364,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8464,10 +8474,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -8484,10 +8494,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8594,10 +8604,10 @@
         "lon": 16.35736
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -8640,10 +8650,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Cortina d’Ampezzo",
-        "ref": "pmb34199",
-        "lat": 46.5369,
-        "lon": 12.13903
+        "name": "Hôtel und Pension Faloria",
+        "ref": "pmb44409",
+        "lat": 46.532042,
+        "lon": 12.146962
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8671,7 +8681,12 @@
         "lat": 48.21533,
         "lon": 16.35736
       },
-      "to": null
+      "to": {
+        "name": "Hôtel und Pension Faloria",
+        "ref": "pmb44409",
+        "lat": 46.532042,
+        "lon": 12.146962
+      }
     },
     {
       "id": "L01301",
@@ -8687,10 +8702,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Brenner",
-        "ref": "pmb608",
-        "lat": 47.00528,
-        "lon": 11.50836
+        "name": "Gasthof Post",
+        "ref": "pmb36493",
+        "lat": 47.038253,
+        "lon": 11.478284
       },
       "to": {
         "name": "Frankgasse 1",
@@ -8712,7 +8727,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Frankgasse 1",
         "ref": "pmb168934",
@@ -8811,7 +8831,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -8838,7 +8863,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      }
     },
     {
       "id": "L01321",
@@ -8880,10 +8910,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -8964,10 +8994,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9010,10 +9040,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9036,10 +9066,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9068,10 +9098,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9087,7 +9117,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9109,10 +9144,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9160,7 +9195,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9332,7 +9372,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9379,7 +9424,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9400,7 +9450,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9422,10 +9477,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Elisabethstraße 6",
+        "ref": "pmb257071",
+        "lat": 48.202076,
+        "lon": 16.367961
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9448,10 +9503,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Elisabethstraße 6",
+        "ref": "pmb257071",
+        "lat": 48.202076,
+        "lon": 16.367961
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9473,7 +9528,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9494,7 +9554,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9574,10 +9639,10 @@
         "lon": 12.51133
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9646,10 +9711,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9678,10 +9743,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9723,7 +9788,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9751,10 +9821,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9770,7 +9840,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -9798,10 +9873,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -9922,10 +9997,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Bad Aussee",
-        "ref": "pmb415",
-        "lat": 47.60998,
-        "lon": 13.78243
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -9953,7 +10028,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
+      }
     },
     {
       "id": "L01426",
@@ -9969,10 +10049,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Bad Aussee",
-        "ref": "pmb415",
-        "lat": 47.60998,
-        "lon": 13.78243
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10026,7 +10106,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
+      }
     },
     {
       "id": "L01431",
@@ -10042,10 +10127,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Bad Aussee",
-        "ref": "pmb415",
-        "lat": 47.60998,
-        "lon": 13.78243
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10073,7 +10158,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Ramgut",
+        "ref": "pmb656",
+        "lat": 47.614945,
+        "lon": 13.784316
+      }
     },
     {
       "id": "L01441",
@@ -10121,10 +10211,10 @@
         "lon": 13.36667
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "",
+        "ref": "pmb649196",
+        "lat": null,
+        "lon": null
       }
     },
     {
@@ -10271,10 +10361,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10303,10 +10393,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -10322,7 +10412,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -10396,10 +10491,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Salesianergasse 12",
+        "ref": "pmb192623",
+        "lat": 48.198484,
+        "lon": 16.380905
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10558,10 +10653,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -10656,10 +10751,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Dubrovnik",
-        "ref": "pmb682",
-        "lat": 42.64807,
-        "lon": 18.09216
+        "name": "Grand Hotel Imperial [Dubrovnik]",
+        "ref": "pmb365",
+        "lat": 42.64262,
+        "lon": 18.10491
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10786,10 +10881,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10838,10 +10933,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10864,10 +10959,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10896,10 +10991,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -10942,10 +11037,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -10974,10 +11069,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       }
     },
     {
@@ -11026,10 +11121,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -11098,12 +11193,17 @@
         "ref": "pmb11740"
       },
       "from": {
-        "name": "Berlin",
-        "ref": "pmb168",
-        "lat": 52.52437,
-        "lon": 13.41053
+        "name": "",
+        "ref": "pmb235295",
+        "lat": null,
+        "lon": null
       },
-      "to": null
+      "to": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      }
     },
     {
       "id": "L01571",
@@ -11151,10 +11251,10 @@
         "lon": 13.41053
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -11171,10 +11271,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11254,7 +11354,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      }
     },
     {
       "id": "L01596",
@@ -11322,10 +11427,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Semmering",
-        "ref": "pmb189",
-        "lat": 47.64224,
-        "lon": 15.8241
+        "name": "Südbahnhotel [Semmering]",
+        "ref": "pmb413",
+        "lat": 47.647222,
+        "lon": 15.83
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11426,10 +11531,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11458,10 +11563,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       }
     },
     {
@@ -11478,16 +11583,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       },
       "to": {
-        "name": "Semmering",
-        "ref": "pmb189",
-        "lat": 47.64224,
-        "lon": 15.8241
+        "name": "Südbahnhotel [Semmering]",
+        "ref": "pmb413",
+        "lat": 47.647222,
+        "lon": 15.83
       }
     },
     {
@@ -11510,10 +11615,10 @@
         "lon": 13.36667
       },
       "to": {
-        "name": "Semmering",
-        "ref": "pmb189",
-        "lat": 47.64224,
-        "lon": 15.8241
+        "name": "Südbahnhotel [Semmering]",
+        "ref": "pmb413",
+        "lat": 47.647222,
+        "lon": 15.83
       }
     },
     {
@@ -11530,16 +11635,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "St. Gilgen",
-        "ref": "pmb33",
-        "lat": 47.76667,
-        "lon": 13.36667
+        "name": "Lueg",
+        "ref": "pmb186",
+        "lat": 47.754041,
+        "lon": 13.372211
       },
       "to": {
-        "name": "Semmering",
-        "ref": "pmb189",
-        "lat": 47.64224,
-        "lon": 15.8241
+        "name": "Südbahnhotel [Semmering]",
+        "ref": "pmb413",
+        "lat": 47.647222,
+        "lon": 15.83
       }
     },
     {
@@ -11588,10 +11693,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -11660,10 +11765,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11712,10 +11817,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Gerngroß",
-        "ref": "pmb183",
-        "lat": 48.199904627721,
-        "lon": 16.354007973149
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11770,10 +11875,10 @@
         "lon": 16.33472
       },
       "to": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       }
     },
     {
@@ -11789,7 +11894,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "",
+        "ref": "pmb257434",
+        "lat": null,
+        "lon": null
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -11837,10 +11947,10 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Rodaun",
-        "ref": "pmb173",
-        "lat": 48.132793312328,
-        "lon": 16.256152195922
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
@@ -11862,7 +11972,12 @@
         "name": "Schnitzler, Arthur",
         "ref": "pmb2121"
       },
-      "from": null,
+      "from": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      },
       "to": {
         "name": "Edmund-Weiß-Gasse 7",
         "ref": "pmb168940",
@@ -11889,7 +12004,12 @@
         "lat": 48.2304,
         "lon": 16.33472
       },
-      "to": null
+      "to": {
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
+      }
     },
     {
       "id": "L01680",
@@ -11905,16 +12025,16 @@
         "ref": "pmb2121"
       },
       "from": {
-        "name": "Wien",
-        "ref": "pmb50",
-        "lat": 48.208333,
-        "lon": 16.373056
+        "name": "Hofmannsthal-Schlössl",
+        "ref": "pmb40297",
+        "lat": 48.133611,
+        "lon": 16.255556
       },
       "to": {
-        "name": "Hinterbrühl",
-        "ref": "pmb75",
-        "lat": 48.08611,
-        "lon": 16.24809
+        "name": "Hotel Radetzky",
+        "ref": "pmb44510",
+        "lat": 48.090788,
+        "lon": 16.241739
       }
     },
     {
