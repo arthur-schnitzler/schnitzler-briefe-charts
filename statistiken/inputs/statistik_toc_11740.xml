@@ -12622,7 +12622,7 @@
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
-                     <ref subtype="previous_letter" type="withinCollection" target="L04552">Preuschen an Schnitzler, 4. 7. 1904</ref>
+                     <ref subtype="previous_letter" type="withinCollection" target="L01415">Beer-Hofmann an Schnitzler, 4. 7. 1904</ref>
                      <ref subtype="next_letter" type="withinCollection" target="L04206">Schnitzler an Schwarzkopf, [10. 7. 1904?]</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
@@ -15091,17 +15091,13 @@
                      <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
                   </correspAction>
                   <correspContext>
-                     <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo
-                  von</ref>
-                     <ref subtype="previous_letter" type="withinCollection" target="L01650">Bahr an
-                  Schnitzler, 11. 1. 1907</ref>
-                     <ref subtype="next_letter" type="withinCollection" target="L01652">Schnitzler an
-                  Beer-Hofmann, [Mitte Januar 1907?]</ref>
+                     <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
+                     <ref subtype="previous_letter" type="withinCollection" target="L01650">Bahr an Schnitzler, 11. 1. 1907</ref>
+                     <ref subtype="next_letter" type="withinCollection" target="L01652">Schnitzler an Beer-Hofmann, [Mitte Januar 1907?]</ref>
                      <ref subtype="previous_letter"
                           type="withinCorrespondence"
                           source="correspondence_11740"
-                          target="L01646">Hofmannsthal an Schnitzler,
-                  28. 12. 1906</ref>
+                          target="L01646">Hofmannsthal an Schnitzler, 28. 12. 1906</ref>
                      <ref subtype="next_letter"
                           type="withinCorrespondence"
                           source="correspondence_11740"
@@ -17310,12 +17306,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date when="1910-07-30" n="01">30. 7. 1910</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                      <date evidence="conjecture" notBefore="1910-07-30" notAfter="1910-08-03">[30. 7. 1910
                   – 3. 8. 1910?]</date>
+                     <placeName ref="#pmb40307" evidence="external">Canazei</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -17381,13 +17378,13 @@
                   <correspAction type="sent">
                      <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                      <date when="1910-09-30" n="02">30. 9. [1910]</date>
-                     <placeName ref="#pmb45258">München</placeName>
+                     <placeName ref="#pmb401" evidence="internal">Hotel Marienbad [München]</placeName>
                   </correspAction>
                   <correspAction type="received">
                      <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                      <date evidence="conjecture" notBefore="1910-10-01" notAfter="1910-10-05">[1. 10. 1910
                   – 5. 10. 1910?]</date>
-                     <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+                     <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -17404,7 +17401,7 @@
                   </correspContext>
                </correspDesc>
                <objectType corresp="brief"/>
-               <measure unit="zeichenanzahl" quantity="986"/>
+               <measure unit="zeichenanzahl" quantity="985"/>
             </item>
             <item corresp="L01962">
                <title level="a">Arthur Schnitzler an Hugo von Hofmannsthal, 4. 10. 1910</title>
@@ -17418,7 +17415,7 @@
                      <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                      <date evidence="conjecture" notBefore="1910-10-05" notAfter="1910-10-09">[5. 10. 1910
                   – 9. 10. 1910?]</date>
-                     <placeName ref="#pmb33996">Neubeuern</placeName>
+                     <placeName ref="#pmb649248" evidence="external">Neubeuern</placeName>
                   </correspAction>
                   <correspContext>
                      <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>

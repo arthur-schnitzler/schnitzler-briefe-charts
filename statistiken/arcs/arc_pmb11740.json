@@ -199,7 +199,7 @@
     {
       "id": "pmb33996",
       "name": "Neubeuern",
-      "count": 3
+      "count": 2
     },
     {
       "id": "pmb34014",
@@ -382,6 +382,11 @@
       "count": 1
     },
     {
+      "id": "pmb401",
+      "name": "Hotel Marienbad [München]",
+      "count": 1
+    },
+    {
       "id": "pmb40256",
       "name": "Gasthaus Brunnthaler",
       "count": 6
@@ -399,6 +404,11 @@
     {
       "id": "pmb40302",
       "name": "Sterzing",
+      "count": 1
+    },
+    {
+      "id": "pmb40307",
+      "name": "Canazei",
       "count": 1
     },
     {
@@ -524,7 +534,7 @@
     {
       "id": "pmb45258",
       "name": "München",
-      "count": 5
+      "count": 4
     },
     {
       "id": "pmb45260",
@@ -659,6 +669,11 @@
     {
       "id": "pmb649196",
       "name": "Fondaco dei Tedeschi",
+      "count": 1
+    },
+    {
+      "id": "pmb649248",
+      "name": "",
       "count": 1
     },
     {
@@ -877,19 +892,19 @@
     },
     {
       "from": "pmb168815",
-      "to": "pmb33996",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 4. 10. 1910"
-      ]
-    },
-    {
-      "from": "pmb168815",
       "to": "pmb40297",
       "weight": 2,
       "titles": [
         "Arthur Schnitzler an Hugo Hofmannsthal, 23. 12. 1924",
         "Arthur Schnitzler an Hugo Hofmannsthal, 26. 2. 1927"
+      ]
+    },
+    {
+      "from": "pmb168815",
+      "to": "pmb40307",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 30. 7. 1910"
       ]
     },
     {
@@ -922,6 +937,14 @@
         "Arthur Schnitzler an Hugo Hofmannsthal, 21. 7. 1928",
         "Arthur Schnitzler: Widmungsexemplar Spiel im Morgengrauen für Hugo Hofmannsthal, 11. 6. 1929",
         "Arthur Schnitzler an Hugo Hofmannsthal, 15. 7. 1929"
+      ]
+    },
+    {
+      "from": "pmb168815",
+      "to": "pmb649248",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 4. 10. 1910"
       ]
     },
     {
@@ -2176,6 +2199,14 @@
       ]
     },
     {
+      "from": "pmb401",
+      "to": "pmb168815",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 30. 9. [1910]"
+      ]
+    },
+    {
       "from": "pmb40256",
       "to": "pmb36284",
       "weight": 1,
@@ -2515,14 +2546,6 @@
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 8. 1. 190[8?]"
-      ]
-    },
-    {
-      "from": "pmb45258",
-      "to": "pmb168815",
-      "weight": 1,
-      "titles": [
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 30. 9. [1910]"
       ]
     },
     {
