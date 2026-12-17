@@ -64,12 +64,12 @@
     {
       "id": "pmb168940",
       "name": "Edmund-Weiß-Gasse 7",
-      "count": 151
+      "count": 153
     },
     {
       "id": "pmb173",
       "name": "Rodaun",
-      "count": 29
+      "count": 22
     },
     {
       "id": "pmb186",
@@ -150,6 +150,11 @@
       "id": "pmb263",
       "name": "Florenz",
       "count": 1
+    },
+    {
+      "id": "pmb264727",
+      "name": "",
+      "count": 2
     },
     {
       "id": "pmb266172",
@@ -282,6 +287,11 @@
       "count": 1
     },
     {
+      "id": "pmb36406",
+      "name": "Hotel Alpenrose [Sils]",
+      "count": 1
+    },
+    {
       "id": "pmb36443",
       "name": "Avignon",
       "count": 1
@@ -384,16 +394,11 @@
     {
       "id": "pmb40297",
       "name": "Hofmannsthal-Schlössl",
-      "count": 125
+      "count": 145
     },
     {
       "id": "pmb40302",
       "name": "Sterzing",
-      "count": 1
-    },
-    {
-      "id": "pmb40516",
-      "name": "Sils im Engadin/Segl",
       "count": 1
     },
     {
@@ -449,7 +454,7 @@
     {
       "id": "pmb415",
       "name": "Bad Aussee",
-      "count": 26
+      "count": 24
     },
     {
       "id": "pmb4231",
@@ -519,7 +524,7 @@
     {
       "id": "pmb45258",
       "name": "München",
-      "count": 6
+      "count": 5
     },
     {
       "id": "pmb45260",
@@ -549,11 +554,16 @@
     {
       "id": "pmb467",
       "name": "Villa Heufler",
-      "count": 1
+      "count": 3
     },
     {
       "id": "pmb48393",
       "name": "Kremsmünster",
+      "count": 1
+    },
+    {
+      "id": "pmb485",
+      "name": "Hotel Vier Jahreszeiten",
       "count": 1
     },
     {
@@ -564,7 +574,7 @@
     {
       "id": "pmb50",
       "name": "Wien",
-      "count": 69
+      "count": 61
     },
     {
       "id": "pmb513",
@@ -659,7 +669,7 @@
     {
       "id": "pmb656",
       "name": "Ramgut",
-      "count": 7
+      "count": 8
     },
     {
       "id": "pmb677",
@@ -740,11 +750,6 @@
       "id": "pmb968",
       "name": "Mödling",
       "count": 1
-    },
-    {
-      "id": "pmb988",
-      "name": "Seis am Schlern",
-      "count": 2
     },
     {
       "id": "pmb996",
@@ -1086,7 +1091,7 @@
     {
       "from": "pmb168940",
       "to": "pmb40297",
-      "weight": 17,
+      "weight": 26,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 29. 9. 1903",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 4. 11. 1903",
@@ -1104,19 +1109,24 @@
         "Arthur Schnitzler an Hugo von Hofmannsthal, 27. 11. 1906",
         "Arthur Schnitzler: Widmungsexemplar Dämmerseelen für Hugo von Hofmannsthal, [2.?] 3. 1907",
         "Arthur Schnitzler an Gerty von Hofmannsthal, 26. 5. 1907",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 11. [1907]",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 25. 1. 1908",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 26. 11. 1908",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, [15. 1. 1909?]",
+        "Arthur Schnitzler: Widmungsexemplar Ruf des Lebens für Hugo von Hofmannsthal, 21. 3. 1909",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 25. 3. 1909",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 21. 2. 1910",
+        "Arthur Schnitzler: Widmungsexemplar Lebendige Stunden für Hugo von Hofmannsthal, 10. 4. 1910",
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 21. 4. 1910",
         "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 5. 1910"
       ]
     },
     {
       "from": "pmb168940",
-      "to": "pmb50",
-      "weight": 5,
+      "to": "pmb415",
+      "weight": 1,
       "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 16. 9. 1907",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 15. 11. [1907]",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 25. 1. 1908",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 25. 3. 1909",
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 21. 2. 1910"
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 16. 9. 1907"
       ]
     },
     {
@@ -1385,6 +1395,14 @@
       ]
     },
     {
+      "from": "pmb467",
+      "to": "pmb36406",
+      "weight": 1,
+      "titles": [
+        "Arthur Schnitzler an Hugo von Hofmannsthal, 6. 8. 1908"
+      ]
+    },
+    {
       "from": "pmb545",
       "to": "pmb34050",
       "weight": 1,
@@ -1457,14 +1475,6 @@
       "weight": 1,
       "titles": [
         "Arthur Schnitzler an Hugo von Hofmannsthal, 22. 8. 1898"
-      ]
-    },
-    {
-      "from": "pmb988",
-      "to": "pmb40516",
-      "weight": 1,
-      "titles": [
-        "Arthur Schnitzler an Hugo von Hofmannsthal, 6. 8. 1908"
       ]
     },
     {
@@ -1544,17 +1554,10 @@
     {
       "from": "pmb173",
       "to": "pmb168940",
-      "weight": 9,
+      "weight": 2,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 16. 12. 1904",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 1. 11. [1907]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 16. 11. 1907",
-        "Hugo und Gerty von Hofmannsthal an Arthur Schnitzler, 31. 10. 1908",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [23. 11. 1908]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. 3. [1909]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 1. 4. [1909]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [27. 10. 1909]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 13. 7. [1910]"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [27. 10. 1909]"
       ]
     },
     {
@@ -1835,6 +1838,14 @@
       ]
     },
     {
+      "from": "pmb264727",
+      "to": "pmb168940",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. 9. [1909]"
+      ]
+    },
+    {
       "from": "pmb266172",
       "to": "pmb168815",
       "weight": 1,
@@ -1912,7 +1923,7 @@
     },
     {
       "from": "pmb305739",
-      "to": "pmb988",
+      "to": "pmb467",
       "weight": 1,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 24. 7. [1908]"
@@ -2255,7 +2266,7 @@
     {
       "from": "pmb40297",
       "to": "pmb168940",
-      "weight": 49,
+      "weight": 59,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 27. 9. [1903]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 30. 9. 1903",
@@ -2301,11 +2312,21 @@
         "Hugo von Hofmannsthal an Arthur Schnitzler, [zwischen 3. – 7. 2. 1907]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 29. 4. 1907",
         "Hugo von Hofmannsthal an Arthur Schnitzler mit Beilage Christiane Thun an Hofmannsthal, [25. 5. 1907]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 1. 11. [1907]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 16. 11. 1907",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 16. [11. 1907?]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 25. 12. 1907",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [17. 1. 1908]",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 4. 1908",
         "Hugo von Hofmannsthal an Arthur Schnitzler, [11. oder 12]. 6. 1908",
+        "Hugo und Gerty von Hofmannsthal an Arthur Schnitzler, 31. 10. 1908",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [23. 11. 1908]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. 3. [1909]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 1. 4. [1909]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 11. 1909",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 9. 11. [1909]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 22. 4. 1910"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 22. 4. 1910",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 13. 7. [1910]"
       ]
     },
     {
@@ -2425,12 +2446,10 @@
     {
       "from": "pmb415",
       "to": "pmb168940",
-      "weight": 4,
+      "weight": 2,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 18. 8. 1904",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 18. 9. [1907]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 14. 9. [1908]",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 19. 9. [1909]"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 18. 9. [1907]"
       ]
     },
     {
@@ -2509,10 +2528,9 @@
     {
       "from": "pmb45258",
       "to": "pmb168940",
-      "weight": 3,
+      "weight": 2,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 29. 11. 1906",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, [11. 6. 1909]",
         "Hugo von Hofmannsthal u. a. an Arthur Schnitzler, 23. 7. 1910"
       ]
     },
@@ -2549,6 +2567,14 @@
       "weight": 1,
       "titles": [
         "Hugo und Gerty von Hofmannsthal an Arthur Schnitzler, [16. 7. 1905?]"
+      ]
+    },
+    {
+      "from": "pmb485",
+      "to": "pmb168940",
+      "weight": 1,
+      "titles": [
+        "Hugo von Hofmannsthal an Arthur Schnitzler, [11. 6. 1909]"
       ]
     },
     {
@@ -2634,7 +2660,7 @@
     {
       "from": "pmb50",
       "to": "pmb168940",
-      "weight": 11,
+      "weight": 10,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 10. 1903",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 4. 1. 1904",
@@ -2645,8 +2671,7 @@
         "Hugo von Hofmannsthal an Arthur Schnitzler, 11. [8.?] 1905",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 14. 10. 1906",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 23. 2. 1907",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 11. 1907",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 7. 11. 1909"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 11. 1907"
       ]
     },
     {
@@ -2794,11 +2819,12 @@
     {
       "from": "pmb656",
       "to": "pmb168940",
-      "weight": 3,
+      "weight": 4,
       "titles": [
         "Hugo von Hofmannsthal an Arthur Schnitzler, 8. 8. 1904",
         "Hugo von Hofmannsthal an Arthur Schnitzler, 12. 8. 1904",
-        "Hugo von Hofmannsthal an Arthur Schnitzler, 21. 8. [1904]"
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 21. 8. [1904]",
+        "Hugo von Hofmannsthal an Arthur Schnitzler, 14. 9. [1908]"
       ]
     },
     {
