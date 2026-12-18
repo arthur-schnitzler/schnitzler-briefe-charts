@@ -19,7 +19,7 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Friedrich Michael Fels",13,Directed
 "Hofmannsthal, Hugo von","Paula Beer-Hofmann",13,Directed
 "Hofmannsthal, Hugo von","Lili Cappellini",13,Directed
-"Hofmannsthal, Hugo von","Gerhart Hauptmann",12,Directed
+"Hofmannsthal, Hugo von","Gerhart Hauptmann",11,Directed
 "Hofmannsthal, Hugo von","Josef Kainz",11,Directed
 "Hofmannsthal, Hugo von","Louise Schnitzler",11,Directed
 "Hofmannsthal, Hugo von","Georg Hirschfeld",11,Directed
@@ -27,16 +27,15 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Franziska Schlesinger",11,Directed
 "Hofmannsthal, Hugo von","Franz von Hofmannsthal",11,Directed
 "Hofmannsthal, Hugo von","Raimund von Hofmannsthal",11,Directed
+"Hofmannsthal, Hugo von","Richard Strauss",10,Directed
 "Hofmannsthal, Hugo von","Hermine von Schaffgotsch",9,Directed
 "Hofmannsthal, Hugo von","Paul Schlenther",8,Directed
 "Hofmannsthal, Hugo von","Julius Schnitzler",8,Directed
 "Hofmannsthal, Hugo von","Elisabeth Steinrück",8,Directed
 "Hofmannsthal, Hugo von","Christiane von Thun-Hohenstein-Salm-Reifferscheidt",8,Directed
 "Hofmannsthal, Hugo von","Max Reinhardt",8,Directed
-"Hofmannsthal, Hugo von","William Shakespeare",7,Directed
 "Hofmannsthal, Hugo von","Hans Bernhard Schlesinger",7,Directed
-"Hofmannsthal, Hugo von","Richard Strauss",7,Directed
-"Hofmannsthal, Hugo von","Max Eugen Burckhard",6,Directed
+"Hofmannsthal, Hugo von","Max Burckhard",6,Directed
 "Hofmannsthal, Hugo von","Wolfgang Amadeus Mozart",6,Directed
 "Hofmannsthal, Hugo von","Marie Herzfeld",6,Directed
 "Hofmannsthal, Hugo von","Maurice Maeterlinck",6,Directed
@@ -46,32 +45,33 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Clemens von Franckenstein",6,Directed
 "Hofmannsthal, Hugo von","Friedrich Nietzsche",5,Directed
 "Hofmannsthal, Hugo von","Friedrich Hebbel",5,Directed
+"Hofmannsthal, Hugo von","William Shakespeare",5,Directed
 "Hofmannsthal, Hugo von","Gisela Hajek",5,Directed
 "Hofmannsthal, Hugo von","Louis Loeb",5,Directed
 "Hofmannsthal, Hugo von","Regina Loeb",5,Directed
-"Hofmannsthal, Hugo von","Sophokles",5,Directed
 "Hofmannsthal, Hugo von","Franz Schalk",5,Directed
 "Hofmannsthal, Hugo von","Berta Zuckerkandl",5,Directed
 "Hofmannsthal, Hugo von","Eduard Michael Kafka",4,Directed
 "Hofmannsthal, Hugo von","Ferry Bératon",4,Directed
 "Hofmannsthal, Hugo von","Emanuel Reicher",4,Directed
-"Hofmannsthal, Hugo von","Ludwig Fulda",4,Directed
 "Hofmannsthal, Hugo von","Wilhelm Bölsche",4,Directed
 "Hofmannsthal, Hugo von","Friedrich von Schiller",4,Directed
 "Hofmannsthal, Hugo von","Alfred von Berger",4,Directed
 "Hofmannsthal, Hugo von","Karl Kraus",4,Directed
 "Hofmannsthal, Hugo von","Clara Katharina Pollaczek",4,Directed
+"Hofmannsthal, Hugo von","Sophokles",4,Directed
 "Hofmannsthal, Hugo von","Carl Reinhard",4,Directed
 "Hofmannsthal, Hugo von","Agnes Sorma",4,Directed
 "Hofmannsthal, Hugo von","Julie Wassermann",4,Directed
 "Hofmannsthal, Hugo von","Dora Michaelis",4,Directed
 "Hofmannsthal, Hugo von","Agnes Ulmann",4,Directed
-"Hofmannsthal, Hugo von","Maximilian Harden",4,Directed
 "Hofmannsthal, Hugo von","Louise Dumont",4,Directed
+"Hofmannsthal, Hugo von","Maximilian Harden",4,Directed
 "Hofmannsthal, Hugo von","Albert Heine",4,Directed
 "Hofmannsthal, Hugo von","Alfred von Winterstein",4,Directed
 "Hofmannsthal, Hugo von","Gotthold Ephraim Lessing",3,Directed
 "Hofmannsthal, Hugo von","Robert Hirschfeld",3,Directed
+"Hofmannsthal, Hugo von","Ludwig Fulda",3,Directed
 "Hofmannsthal, Hugo von","Eleonora Duse",3,Directed
 "Hofmannsthal, Hugo von","Johann Schnitzler",3,Directed
 "Hofmannsthal, Hugo von","Theodor Herzl",3,Directed
@@ -88,6 +88,7 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Marie von Ebner-Eschenbach",3,Directed
 "Hofmannsthal, Hugo von","Robert Gilbert Vansittart",3,Directed
 "Hofmannsthal, Hugo von","Ida Grünwald",3,Directed
+"Hofmannsthal, Hugo von","Otto Tressler",3,Directed
 "Hofmannsthal, Hugo von","Albert Steinrück",3,Directed
 "Hofmannsthal, Hugo von","Louis Philipp Friedmann",3,Directed
 "Hofmannsthal, Hugo von","Heinrich Zimmer",3,Directed
@@ -108,7 +109,6 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Jean Mounet-Sully",2,Directed
 "Hofmannsthal, Hugo von","Adolf von Sonnenthal",2,Directed
 "Hofmannsthal, Hugo von","Fedor Mamroth",2,Directed
-"Hofmannsthal, Hugo von","Henrik Ibsen",2,Directed
 "Hofmannsthal, Hugo von","Heinrich Kanner",2,Directed
 "Hofmannsthal, Hugo von","Isidor Singer",2,Directed
 "Hofmannsthal, Hugo von","Marianne Benedict",2,Directed
@@ -141,7 +141,6 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Ottilie Salten",2,Directed
 "Hofmannsthal, Hugo von","Pedro Calderón de la Barca",2,Directed
 "Hofmannsthal, Hugo von","Gustav Lindemann",2,Directed
-"Hofmannsthal, Hugo von","Otto Tressler",2,Directed
 "Hofmannsthal, Hugo von","Albert Bassermann",2,Directed
 "Hofmannsthal, Hugo von","Willy Grunwald",2,Directed
 "Hofmannsthal, Hugo von","Friedrich Mitterwurzer",2,Directed
@@ -228,26 +227,18 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Rudolf Schwarzkopf",1,Directed
 "Hofmannsthal, Hugo von","Bernhard Wetzler",1,Directed
 "Hofmannsthal, Hugo von","Henri Albert",1,Directed
-"Hofmannsthal, Hugo von","Otto Julius Bierbaum",1,Directed
 "Hofmannsthal, Hugo von","Richard Muther",1,Directed
 "Hofmannsthal, Hugo von","Elsa Cantacuzène",1,Directed
 "Hofmannsthal, Hugo von","Julius Stern",1,Directed
 "Hofmannsthal, Hugo von","Friedrich Schmidt",1,Directed
 "Hofmannsthal, Hugo von","Bronisław Huberman",1,Directed
-"Hofmannsthal, Hugo von","Rudolf von Österreich-Ungarn",1,Directed
-"Hofmannsthal, Hugo von","Josef von Bezecný",1,Directed
-"Hofmannsthal, Hugo von","Moritz Broda",1,Directed
-"Hofmannsthal, Hugo von","Wilhelmine Sandrock",1,Directed
-"Hofmannsthal, Hugo von","Antonín Dvořák",1,Directed
 "Hofmannsthal, Hugo von","Ernst Hartmann",1,Directed
 "Hofmannsthal, Hugo von","Anna Kallina",1,Directed
-"Hofmannsthal, Hugo von","Engelbert Humperdinck",1,Directed
-"Hofmannsthal, Hugo von","Adelheid Wette",1,Directed
-"Hofmannsthal, Hugo von","Carl Millöcker",1,Directed
-"Hofmannsthal, Hugo von","Hugo Wittmann",1,Directed
-"Hofmannsthal, Hugo von","Julius Bauer",1,Directed
-"Hofmannsthal, Hugo von","August Förster",1,Directed
-"Hofmannsthal, Hugo von","Henri Meilhac",1,Directed
+"Hofmannsthal, Hugo von","Wilhelmine Sandrock",1,Directed
+"Hofmannsthal, Hugo von","Josef von Bezecný",1,Directed
+"Hofmannsthal, Hugo von","Moritz Broda",1,Directed
+"Hofmannsthal, Hugo von","Rudolf von Österreich-Ungarn",1,Directed
+"Hofmannsthal, Hugo von","Antonín Dvořák",1,Directed
 "Hofmannsthal, Hugo von","Arthur Schopenhauer",1,Directed
 "Hofmannsthal, Hugo von","Ernst Otto Lindner",1,Directed
 "Hofmannsthal, Hugo von","Julius Frauenstädt",1,Directed
@@ -262,16 +253,17 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Pindaros",1,Directed
 "Hofmannsthal, Hugo von","Hippolyte Taine",1,Directed
 "Hofmannsthal, Hugo von","Olga Waissnix",1,Directed
+"Hofmannsthal, Hugo von","Henrik Ibsen",1,Directed
 "Hofmannsthal, Hugo von","Peter Nansen",1,Directed
 "Hofmannsthal, Hugo von","?? [Leuchtturmwärter]",1,Directed
 "Hofmannsthal, Hugo von","?? [Teenagertochter eines Leuchtturmwärters]",1,Directed
 "Hofmannsthal, Hugo von","?? [Frau des Leuchtturmwärters]",1,Directed
 "Hofmannsthal, Hugo von","Adrienne Wärndorfer",1,Directed
 "Hofmannsthal, Hugo von","August Wärndorfer",1,Directed
-"Hofmannsthal, Hugo von","Paul Ernest Hervieu",1,Directed
 "Hofmannsthal, Hugo von","Maurice Donnay",1,Directed
 "Hofmannsthal, Hugo von","Abel Hermant",1,Directed
 "Hofmannsthal, Hugo von","Gustave Guiches",1,Directed
+"Hofmannsthal, Hugo von","Paul Ernest Hervieu",1,Directed
 "Hofmannsthal, Hugo von","Moritz Markus Benedict",1,Directed
 "Hofmannsthal, Hugo von","Rosa Papier",1,Directed
 "Hofmannsthal, Hugo von","Felix Markbreiter",1,Directed
@@ -314,11 +306,8 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Adolf Pichler",1,Directed
 "Hofmannsthal, Hugo von","Eduard Klingebeil",1,Directed
 "Hofmannsthal, Hugo von","Anatole France",1,Directed
-"Hofmannsthal, Hugo von","Auguste Rodin",1,Directed
 "Hofmannsthal, Hugo von","Theofrastus Bombastus Paracelsus",1,Directed
-"Hofmannsthal, Hugo von","Eduard Bacher",1,Directed
-"Hofmannsthal, Hugo von","Moriz Benedikt",1,Directed
-"Hofmannsthal, Hugo von","Ernst Benedikt",1,Directed
+"Hofmannsthal, Hugo von","Auguste Rodin",1,Directed
 "Hofmannsthal, Hugo von","Josef Redlich",1,Directed
 "Hofmannsthal, Hugo von","Oskar Mayer",1,Directed
 "Hofmannsthal, Hugo von","Albert Speyer",1,Directed
@@ -379,12 +368,9 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Philipp von Haas-Teichen",1,Directed
 "Hofmannsthal, Hugo von","Wilhelm zu Castell-Rüdenhausen",1,Directed
 "Hofmannsthal, Hugo von","Lucie Höflich",1,Directed
-"Hofmannsthal, Hugo von","Arno Holz",1,Directed
-"Hofmannsthal, Hugo von","Oskar Jerschke",1,Directed
-"Hofmannsthal, Hugo von","Ludwig Tieck",1,Directed
 "Hofmannsthal, Hugo von","Anna Bahr-Mildenburg",1,Directed
-"Hofmannsthal, Hugo von","Else Bassermann",1,Directed
 "Hofmannsthal, Hugo von","Rudolf Rittner",1,Directed
+"Hofmannsthal, Hugo von","Else Bassermann",1,Directed
 "Hofmannsthal, Hugo von","Xerxes I.",1,Directed
 "Hofmannsthal, Hugo von","Commodus",1,Directed
 "Hofmannsthal, Hugo von","Irene Triesch",1,Directed
@@ -421,7 +407,6 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Heinrich Heine",1,Directed
 "Hofmannsthal, Hugo von","Thomas Mann",1,Directed
 "Hofmannsthal, Hugo von","Oskar Bie",1,Directed
-"Hofmannsthal, Hugo von","Gustav Wied",1,Directed
 "Hofmannsthal, Hugo von","Karl Glossy",1,Directed
 "Hofmannsthal, Hugo von","Felix von Oppenheimer",1,Directed
 "Hofmannsthal, Hugo von","Siegfried Trebitsch",1,Directed
@@ -448,8 +433,6 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Clara Jonas",1,Directed
 "Hofmannsthal, Hugo von","Alfred Gerasch",1,Directed
 "Hofmannsthal, Hugo von","Georg Reimers",1,Directed
-"Hofmannsthal, Hugo von","Paul Heyse",1,Directed
-"Hofmannsthal, Hugo von","Franz Neumann",1,Directed
 "Hofmannsthal, Hugo von","Hedwig Bleibtreu",1,Directed
 "Hofmannsthal, Hugo von","Mechtilde Lichnowsky",1,Directed
 "Hofmannsthal, Hugo von","Karl Max Lichnowsky",1,Directed
@@ -494,6 +477,5 @@ Source,Target,Weight,Type
 "Hofmannsthal, Hugo von","Rudolf Kayser",1,Directed
 "Hofmannsthal, Hugo von","Leonhard Weinmann",1,Directed
 "Hofmannsthal, Hugo von","Erhard Buschbeck",1,Directed
-"Hofmannsthal, Hugo von","Ruth Schnitzler",1,Directed
 "Hofmannsthal, Hugo von","Andreas Zimmer",1,Directed
 "Hofmannsthal, Hugo von","Christoph Zimmer",1,Directed
